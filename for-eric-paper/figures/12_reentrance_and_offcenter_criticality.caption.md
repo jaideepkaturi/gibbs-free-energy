@@ -1,0 +1,3 @@
+# Figure 12. Reentrant gaps and off-center criticality
+
+Phase topology versus A fraction x, with absolute temperature T (K) shown in (a) the 12–75 K window and (b) the 155–225 K window. Filled dots are resolved binodal endpoints. Open stars mark globally supported ordinary critical points; open diamonds mark center curvature zeros with negative fourth derivative (local thresholds); open triangles mark all three coexisting compositions at each three-phase event. Marker outline color identifies the model: R-S orange, U-S purple, U-C green. A diamond is not an equilibrium critical point. Low-temperature intervals limited by the composition cutoff are omitted. Unless an energy scan is specified, z = 6 and ε/R = 100 K; R is the molar gas constant.

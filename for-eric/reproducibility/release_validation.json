@@ -1,23 +1,23 @@
 {
   "status": "PASS",
-  "edition": "Research paper presentation v2",
+  "edition": "Self-contained research paper v3",
+  "date": "2026-12-08",
   "equation_set": "WM-1",
-  "PDF_pages": 19,
-  "body_font": "Times New Roman",
-  "math_font": "STIX",
+  "PDF_pages": 25,
   "equation_groups": 30,
   "rendered_math_lines": 69,
   "figure_families": 14,
-  "separate_figure_files": 42,
+  "defined_equation_groups": 30,
+  "expanded_captions": 14,
   "CSV_rows": {
     "binodal.csv": 2840,
+    "slope_validation.csv": 30,
     "critical_and_triple_events.csv": 16,
-    "epsilon_temperature_scaling.csv": 3888,
     "free_energy_components_and_equilibrium.csv": 75950,
     "phase_census.csv": 1785,
-    "slope_validation.csv": 30,
     "spinodal.csv": 3368,
-    "validation_benchmarks.csv": 15
+    "validation_benchmarks.csv": 15,
+    "epsilon_temperature_scaling.csv": 3888
   },
   "CSV_SHA256": {
     "binodal.csv": "5a9b0fbe3fc11c642d5607a8b957f65aafd26445c7a8c6babbf6847ddf740737",
@@ -29,10 +29,17 @@
     "spinodal.csv": "bdab85d47af512aeaed95c958e9f6207b0df85aa0a3bc7b51225c2db8a1ac626",
     "validation_benchmarks.csv": "d1cef19d35f556bffdb37f004f4851903b177c90f51d89bd0c79a7c484ee2e96"
   },
-  "data_integrity": "All eight CSV files are byte-for-byte identical to v1",
-  "engine_integrity": "Numerical engine byte-for-byte identical to v1",
-  "equation_integrity": "All 64 previously supplied mathematical lines preserved; five explanatory coordinate/comparison identities added",
-  "scientific_validation": "Existing validated numerical results retained for unchanged engine and data",
-  "presentation_validation": "All 19 PDF pages reviewed; no clipped text or missing text glyphs; browser checks pass",
-  "LaTeX_source": "Generated from the same content; not compiled in this environment"
+  "data_integrity": "All eight CSVs byte-identical to v2",
+  "engine_integrity": "Numerical engine and offline widget byte-identical to v2",
+  "equation_integrity": "All 69 mathematical lines unchanged",
+  "scientific_validation": "Existing validation results retained for unchanged engine, data and widget; no numerical recalculation required",
+  "presentation_validation": "All 25 rendered pages visually reviewed; text bounds and glyph checks pass; 11 report browser checks pass",
+  "figure_changes": [
+    "Panel letters and mathematical axis labels",
+    "Model definitions and units on each standalone figure",
+    "Expanded independent captions",
+    "Figure 1 correctly describes 40, 100 and 250 K",
+    "Figure 12 uses separate critical/threshold/triple markers and shows all three triple compositions"
+  ],
+  "LaTeX_source": "Generated from the same manuscript content; not compiled here"
 }

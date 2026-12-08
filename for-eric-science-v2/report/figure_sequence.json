@@ -1,0 +1,72 @@
+[
+  {
+    "number": 1,
+    "file": "01_contact_balance_and_dilute_limits",
+    "caption": "Contact balance and dilute conditional behavior at 100 K. R satisfies both composition marginals and reciprocity. U normalizes each column but generally changes the neighbor marginal away from equimolar composition. The ratio P_AB/x equals C_B|A only for reciprocal contacts."
+  },
+  {
+    "number": 2,
+    "file": "02_free_energy_and_convex_envelopes",
+    "caption": "Homogeneous free energies (solid) and their lower convex envelopes (dashed) at six temperatures, from 40 to 330 K. All curves share the same pure-component reference and energy calibration. Straight equilibrium segments describe coexistence. Low-temperature envelopes use the finite composition domain stated in the numerical methods."
+  },
+  {
+    "number": 3,
+    "file": "03_phase_diagrams_linear",
+    "caption": "Phase boundaries at z = 6 and \u03b5/R = 100 K. Filled points are globally supported coexistence endpoints; faint crosses are spinodals. All resolved coexistence intervals are included. The five models share the same interaction parameters, so their separation measures the effect of the specified contact and entropy functions."
+  },
+  {
+    "number": 4,
+    "file": "04_phase_diagrams_logit",
+    "caption": "The coexistence and spinodal data of Figure 3 on the natural-logit composition axis. Reflection about u = 0 corresponds to exchanging A and B. The numerical domain is 10\u207b\u00b9\u2070 \u2264 x \u2264 1 \u2212 10\u207b\u00b9\u2070; all mirrored compositions are explicitly included in the data."
+  },
+  {
+    "number": 5,
+    "file": "05_reduced_energy_temperature",
+    "caption": "Phase boundaries in reduced energy temperature r = RT/\u03b5. The rescaling is common to all five models and preserves every relative temperature shift seen in Figure 3."
+  },
+  {
+    "number": 6,
+    "file": "06_each_model_critical_scaling",
+    "caption": "Coexistence boundaries relative to each model\u2019s own upper T_c. Aligning the upper critical temperatures leaves differences in composition, branch shape and lower-temperature topology. R-S and U-C retain paired off-center critical endpoints."
+  },
+  {
+    "number": 7,
+    "file": "07_epsilon_temperature_scaling",
+    "caption": "Effect of \u03b5/R = 50, 100 and 200 K. The physical-temperature curves expand horizontally in direct proportion to \u03b5 (left), and collapse when plotted in r (right). The displayed scaling follows exactly from the specified potentials."
+  },
+  {
+    "number": 8,
+    "file": "08_thermodynamic_components",
+    "caption": "Thermodynamic g, h and s at 100 and 250 K. Solid curves represent homogeneous states; dashed curves show equilibrium phase averages. Every triplet satisfies g = h \u2212 Ts, and the temperature derivative includes the contact response."
+  },
+  {
+    "number": 9,
+    "file": "09_formula_thermodynamic_consistency",
+    "caption": "Thermodynamic-minus-inserted enthalpy and entropy at 40, 100 and 250 K. MF gives zero difference. The four local-composition models produce nonzero differences because their internal contact populations vary with temperature."
+  },
+  {
+    "number": 10,
+    "file": "10_binodal_slopes",
+    "caption": "Slopes of each smooth coexistence branch in composition and natural-logit coordinates. The right panel is restricted to \u00b1150 K to resolve its central structure; the CSV includes the full values. Exact critical coalescences and three-phase degeneracies are excluded from the smooth-branch comparison."
+  },
+  {
+    "number": 11,
+    "file": "11_dilute_wings_and_asymptote",
+    "caption": "Resolved dilute coexistence endpoints with x < 0.02, together with the MF logarithmic asymptote. No common low-temperature asymptote is imposed on the other models. Composition-cutoff flags are retained in the supplied phase census."
+  },
+  {
+    "number": 12,
+    "file": "12_reentrance_and_offcenter_criticality",
+    "caption": "Resolved reentrant intervals and off-center critical regions. Stars mark ordinary critical points; diamonds mark the center thresholds or three-phase events listed in the event data. A center curvature zero with negative fourth derivative is a local stability threshold, rather than an ordinary critical point."
+  },
+  {
+    "number": 13,
+    "file": "13_pairwise_model_comparisons",
+    "caption": "Pairwise phase-boundary comparisons. R-S versus R-C and U-S versus U-C isolate the entropy choice within a fixed closure. R versus U at fixed S or C isolates the effect of the contact rule within that entropy convention."
+  },
+  {
+    "number": 14,
+    "file": "14_components_low_and_high_temperature",
+    "caption": "Thermodynamic free energy, enthalpy and entropy at 40 K (top) and 330 K (bottom). Solid curves are homogeneous; dashed curves are phase averages. Low-temperature intervals limited by the composition cutoff use the truncated domain and remain flagged in the CSV."
+  }
+]

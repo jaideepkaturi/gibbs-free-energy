@@ -10,11 +10,12 @@ matplotlib.use('Agg')
 from matplotlib.mathtext import math_to_image
 from matplotlib.font_manager import FontProperties
 from svglib.svglib import svg2rlg
-from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,KeepTogether,Image,Table,TableStyle
+from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,PageBreak,CondPageBreak,KeepTogether,Image,Table,TableStyle
 from reportlab.lib.styles import getSampleStyleSheet,ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import letter
 from PIL import Image as PILImage
+from report_definitions import EQUATION_NOTES, CAPTIONS, SYMBOL_ROWS, MODEL_ROWS
 HERE=Path(__file__).resolve().parent;OUT=HERE.parent;REPORT=OUT/'report';EQ=REPORT/'equations';EQ.mkdir(exist_ok=True)
 summary=json.loads((HERE/'results_summary.json').read_text());figs=json.loads((OUT/'figures/manifest.json').read_text())
 maths={
@@ -80,17 +81,25 @@ styles.add(ParagraphStyle(name='H2S',fontName=bold,fontSize=13,leading=16,spaceB
 styles.add(ParagraphStyle(name='SmallS',fontName=roman,fontSize=9.2,leading=11.4,spaceAfter=5))
 styles.add(ParagraphStyle(name='CaptionS',fontName=roman,fontSize=9.4,leading=11.8,spaceAfter=10,alignment=TA_JUSTIFY))
 styles.add(ParagraphStyle(name='AbstractS',fontName=roman,fontSize=10.4,leading=13,spaceAfter=9,alignment=TA_JUSTIFY))
+for name in ['BodyS','SmallS','CaptionS','AbstractS']:styles[name].allowWidows=0
 story=[];ht=[];eqn=0;used=[];events=[];figure_sequence=[]
 SUPERSCRIPTS=str.maketrans('⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺','0123456789-+')
 def esc(text):
+ files={}
+ def protect(m):
+  key='FILETOKEN'+str(len(files))+'END';files[key]=m.group();return key
+ text=re.sub(r'\b[\w./-]+\.(?:csv|json|html|py|md|pdf)\b',protect,text)
  text=re.sub(r'[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+',lambda m:'<sup>'+m.group().translate(SUPERSCRIPTS)+'</sup>',html.escape(text))
- return re.sub(r'\b([FTrxJ])_([xcRU])\b',lambda m:'<i>'+m[1]+'</i><sub>'+m[2]+'</sub>',text)
+ text=re.sub(r'\bC_([A-Za-z])\|([A-Za-z])',lambda m:'<i>C</i><sub>'+m[1]+'|'+m[2]+'</sub>',text)
+ text=re.sub(r'\b([A-Za-zμσεΩλ]+)_([A-Za-z0-9]+)\b',lambda m:'<i>'+m[1]+'</i><sub>'+m[2]+'</sub>',text)
+ for key,value in files.items():text=text.replace(key,html.escape(value))
+ return text
 
 def p(text,small=False):
  story.append(Paragraph(esc(text),styles['SmallS' if small else 'BodyS']));ht.append('<p'+(' class="small"' if small else '')+'>'+esc(text)+'</p>');events.append(('p',text))
 def h(text):
  story.append(Paragraph(esc(text),styles['H2S']));ht.append('<h2>'+esc(text)+'</h2>');events.append(('h',text))
-def page():story.append(PageBreak())
+def page():story.append(CondPageBreak(170))
 def eq(group):
  global eqn
  assert group not in used,group
@@ -100,14 +109,17 @@ def eq(group):
   drawing.scale(factor,factor);drawing.width*=factor;drawing.height*=factor
   items.append([drawing,Paragraph('('+str(eqn)+')' if j==0 else '',styles['SmallS'])])
  t=Table(items,colWidths=[474,30],hAlign='CENTER');t.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'MIDDLE'),('ALIGN',(0,0),(0,-1),'CENTER'),('ALIGN',(1,0),(1,-1),'RIGHT'),('LEFTPADDING',(0,0),(-1,-1),0),('RIGHTPADDING',(0,0),(-1,-1),0),('TOPPADDING',(0,0),(-1,-1),3.5),('BOTTOMPADDING',(0,0),(-1,-1),3.5)]))
- story.append(KeepTogether([t,Spacer(1,7)]))
+ story.extend([t,Spacer(1,7)])
  ht.append('<div class="mathblock" id="eq-'+str(eqn)+'"><span class="eqno">('+str(eqn)+')</span>'+''.join('<div class="mathline" role="img" aria-label="'+html.escape(l)+'">'+s+'</div>' for l,s in zip(maths[group],svgs[group]))+'</div>');events.append(('eq',group))
+ p(EQUATION_NOTES[group],small=True)
+ story[-3:]=[KeepTogether(story[-3:])]
 def table(headers,rows,widths=None):
  data=[[Paragraph(('<b>'+esc(str(v))+'</b>') if i==0 else esc(str(v)),styles['SmallS']) for v in r] for i,r in enumerate([headers]+rows)]
  t=Table(data,colWidths=widths or [504/len(headers)]*len(headers),repeatRows=1,hAlign='CENTER')
  t.setStyle(TableStyle([('LINEABOVE',(0,0),(-1,0),.7,colors.black),('LINEBELOW',(0,0),(-1,0),.5,colors.black),('LINEBELOW',(0,-1),(-1,-1),.7,colors.black),('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),5),('RIGHTPADDING',(0,0),(-1,-1),5),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
- story.extend([t,Spacer(1,10)]);ht.append('<table><thead><tr>'+''.join('<th>'+esc(str(v))+'</th>' for v in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+esc(str(v))+'</td>' for v in r)+'</tr>' for r in rows)+'</tbody></table>');events.append(('table',(headers,rows)))
+ story.extend([t,Spacer(1,10)] if len(rows)>8 else [KeepTogether([t,Spacer(1,10)])]);ht.append('<table><thead><tr>'+''.join('<th>'+esc(str(v))+'</th>' for v in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+esc(str(v))+'</td>' for v in r)+'</tr>' for r in rows)+'</tbody></table>');events.append(('table',(headers,rows)))
 def figure(n,caption,max_height=380):
+ caption=CAPTIONS[n]
  f=figs[n-1];assert int(f['id'][:2])==n
  path=OUT/'figures'/f"{f['id']}.png";w0,h0=PILImage.open(path).size;scale=min(496/w0,max_height/h0)
  im=Image(str(path),width=w0*scale,height=h0*scale)
@@ -121,7 +133,7 @@ def footer(c,d):
 
 title='Contact statistics, entropy and phase equilibria in symmetric binary mixtures'
 story.append(Paragraph(title,styles['TitleS']));ht.append('<h1>'+title+'</h1>')
-author='Jaideep Katuri';date='7 December 2026'
+author='Jaideep Katuri';date='8 December 2026'
 story.append(Paragraph(author,styles['AuthorS']));story.append(Paragraph(date,styles['AuthorS']));story.append(Spacer(1,8));ht.append('<p class="author">'+author+'<br>'+date+'</p>')
 abstract=('Five symmetric binary-mixture free energies are compared by varying the local-contact rule and entropy expression at fixed interaction energy. Reciprocal contacts and independently normalized local fractions are combined with either ideal single-site or conditional-neighbor entropy, alongside a mean-field reference. Global convexification gives coexistence boundaries, while free-energy derivatives determine spinodals and critical points. Contact renormalization changes the upper critical temperature from 222.151 to 163.743 K for the single-site models and produces off-center criticality. The conditional-entropy models instead have nearly equal upper critical temperatures near 200 K but different phase topology. Three-phase events, reentrance and dilute wings show why a single critical temperature does not characterize the comparison. Temperature-dependent contacts also distinguish the energy and entropy terms inserted into the potential from the thermodynamic quantities obtained by differentiation. Each result is developed together with its figure and governing equations; numerical data and an interactive parameter explorer accompany the paper.')
 story.append(Paragraph('<b>Abstract.</b> '+esc(abstract),styles['AbstractS']));ht.append('<div class="abstract"><b>Abstract.</b> '+esc(abstract)+'</div>')
@@ -133,7 +145,18 @@ p('The unlike-contact energy ε is positive and temperature independent, with ze
 eq('parameters')
 p('Figure 1 compares reciprocal contacts (R) with independently normalized local fractions (U). They coincide at equimolar composition but differ in the wings. U is the explicitly defined two-fluid construction, distinct from the conventional NRTL excess-Gibbs parameterization. These populations become thermodynamic models once an entropy functional is specified.')
 
-page();h('1. Reciprocal and independently normalized contacts')
+h('Model labels and reading the figures')
+table(['Label','Color','Contact population','Inserted entropy'],MODEL_ROWS,[48,59,221,176])
+p('R means reciprocal contacts and U means independently normalized contacts. S means ideal single-site entropy and C means one conditional-neighbor entropy per site, without an extra factor z. These labels specify the equations actually compared, including the U construction; they do not assume a conventional NRTL parameterization.')
+p('A binodal endpoint is a composition of a globally coexisting phase, obtained from a supporting common tangent. A spinodal is a composition with zero local free-energy curvature. An ordinary critical point is a globally stable merger of coexistence endpoints satisfying the second-, third- and fourth-derivative criteria. A three-phase event has three compositions on the same supporting tangent. A local center threshold is a change of curvature at x = 1/2 and need not be a critical point.')
+p('Across the figures, color identifies the model. On phase diagrams, filled dots show calculated binodal endpoints and faint crosses show spinodals where included. In energy/component figures, solid lines are homogeneous functions and dashed lines their equilibrium phase averages. Figure 1 instead uses line style for temperature; Figure 7 uses marker shape for energy scale; Figure 12 uses distinct event symbols. Each caption states its own convention and explains every panel. Panel letters follow reading order, left to right and then top to bottom.')
+p('All fractions, probabilities, reduced quantities and logarithmic axes are dimensionless. T is in kelvin; g and h are in J per mole of sites, and s is in J per mole of sites per kelvin. Default parameters are z = 6 and ε/R = 100 K. Plotted points are calculations, not measurements; no error-bar interpretation is intended.')
+p('The notation preserves several conventional context-dependent symbols. The gas constant R is distinct from the model prefix R. Species B is distinct from the pair logarithmic sum B. The endpoint b in common-tangent equations is distinct from inverse reduced temperature b = 1/r in contact-response equations. A in the lever rule is a generic property, distinct from species A. The logit u is distinct from unlike-neighbor fractions u_A and u_B. Appendix A identifies its local Taylor-series and grid indices separately.')
+
+story.append(PageBreak());h('Notation and model key')
+p('All energies and entropies are mixing contributions relative to the zero pure-component reference. The symbol definitions below apply throughout the manuscript; additional numerical auxiliaries are defined beside their equations. A mole refers to sites unless contacts are explicitly specified.')
+table(['Symbol','Definition and units'],SYMBOL_ROWS,[122,382])
+story.append(PageBreak());h('1. Reciprocal and independently normalized contacts')
 p('The reciprocal construction (R) uses one unlike-contact variable q. The odds relation fixes its temperature dependence, while its two composition marginals remain equal to the bulk fractions:')
 eq('rcontacts')
 p('The independently normalized construction (U) instead applies the Boltzmann weight within each central-species population:')
@@ -205,7 +228,7 @@ page();h('9. Contact terms and thermodynamic derivatives')
 p('Write the potential as a contact-energy term H plus r times a logarithmic entropy function, denoted by calligraphic J. Here H is the inserted energy divided by ε, and the logarithmic function is L, J_R or J_U. The component difference is fixed by the contact response:')
 eq('mismatch')
 figure(9,'Thermodynamic-minus-inserted enthalpy and entropy at 40, 100 and 250 K. MF gives zero difference. The four local-composition models produce nonzero differences because their internal contact populations vary with temperature.',max_height=310)
-p('The relation between the two panels is exact: the enthalpy difference equals T times the entropy difference. This distinguishes the thermodynamic derivatives of the specified potential from a direct interpretation of its contact and entropy ingredients.')
+p('The relation between the two rows is exact: the enthalpy difference equals T times the entropy difference. This distinguishes the thermodynamic derivatives of the specified potential from a direct interpretation of its contact and entropy ingredients.')
 p('For reciprocal contacts the reason can also be seen by differentiating the potential with respect to its internal variable q and then applying the odds relation:')
 eq('stationarity')
 p('Thus the R-C contact closure is stationary for this particular functional at z = 2, whereas the comparison uses z = 6. The internal response consequently contributes to h and s and cannot be discarded by a stationarity argument. The same full-derivative convention is used in every component figure and data column.')
@@ -289,6 +312,8 @@ eq('ad')
 p('The following MF values are independent scalar checks at z = 6 and ε/R = 100 K. The first line compares binodal and spinodal temperatures at x = 0.1; the remaining lines give thermodynamic components at equimolar composition and 300 K:')
 eq('benchmarks')
 p('The supplied validation_benchmarks.csv and slope_validation.csv provide machine-readable checks, including units, parameters and expected values. These permit direct comparison with an independent implementation without digitizing any plotted curve.')
+for item in figs:item['caption']=CAPTIONS[int(item['id'][:2])]
+(OUT/'figures/manifest.json').write_text(json.dumps(figs,indent=2))
 assert set(used)==set(maths),(set(maths)-set(used))
 assert [f['number'] for f in figure_sequence]==list(range(1,15))
 SimpleDocTemplate(str(REPORT/'binary_mixture_report.pdf'),pagesize=letter,leftMargin=54,rightMargin=54,topMargin=45,bottomMargin=49,title=title,author=author,pageCompression=1).build(story,onFirstPage=footer,onLaterPages=footer)
@@ -311,5 +336,15 @@ for kind,value in events:
   f,caption=value;latex.extend([r'\begin{figure}[H]\centering',r'\includegraphics[width=\linewidth]{../figures/'+f['id']+'.pdf}',r'\caption{'+tex(caption)+'}',r'\end{figure}'])
  elif kind=='table':
   headers,rows=value;latex.extend([r'\begin{center}\small\begin{tabularx}{\linewidth}{'+'X'*len(headers)+'}',r'\toprule',' & '.join(tex(str(v)) for v in headers)+r' \\ \midrule',*[' & '.join(tex(str(v)) for v in r)+r' \\' for r in rows],r'\bottomrule\end{tabularx}\end{center}'])
+md=['# '+title,author+' — '+date,'## Abstract',abstract]
+for kind,value in events:
+ if kind=='p':md.append(value)
+ elif kind=='h':md.append('## '+value)
+ elif kind=='eq':md.extend('$$\n'+line+'\n$$' for line in maths[value])
+ elif kind=='figure':
+  f,caption=value;md.extend(['!['+f['title']+'](../figures/'+f['id']+'.png)', 'Figure '+str(int(f['id'][:2]))+'. '+caption])
+ elif kind=='table':
+  headers,rows=value;clean=lambda v:str(v).replace('|',r'\|');md.extend(['| '+' | '.join(map(clean,headers))+' |','| '+' | '.join(['---']*len(headers))+' |',*['| '+' | '.join(map(clean,row))+' |' for row in rows]])
+(REPORT/'binary_mixture_report.md').write_text('\n\n'.join(md)+'\n')
 latex.append(r'\end{document}');(REPORT/'binary_mixture_report.tex').write_text('\n'.join(latex)+'\n')
 print(f'Research paper built: {len(used)} numbered equation groups, {len(manifest)} mathematical lines, {len(figure_sequence)} integrated figures.')

@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "comparison_count": 135,
+  "max_scaled_error": 1.4788170688007085e-13,
+  "tolerance": 1e-10,
+  "topology": [
+    {
+      "model": "R-S",
+      "T": 40,
+      "gaps": 2
+    },
+    {
+      "model": "R-S",
+      "T": 100,
+      "gaps": 1
+    },
+    {
+      "model": "R-S",
+      "T": 163,
+      "gaps": 2
+    },
+    {
+      "model": "R-S",
+      "T": 164,
+      "gaps": 0
+    },
+    {
+      "model": "U-C",
+      "T": 170,
+      "gaps": 2
+    },
+    {
+      "model": "U-S",
+      "T": 40,
+      "gaps": 2
+    }
+  ]
+}

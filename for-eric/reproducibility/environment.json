@@ -8,6 +8,5 @@
   "reportlab": "5.0.0",
   "Pillow": "11.2.1",
   "equation_set": "WM-1",
-  "svglib": "2.0.2",
-  "entry_point": "python3 reproduce.py [--from-csv]"
+  "external_research_used": false
 }

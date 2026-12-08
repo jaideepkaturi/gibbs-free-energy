@@ -2,13 +2,13 @@
 
 ## Current research paper for Eric
 
-- [Research paper (PDF, 19 pages)](for-eric/report/binary_mixture_report.pdf)
+- [Research paper (PDF, 25 pages)](for-eric/report/binary_mixture_report.pdf)
 - [Research paper (offline HTML)](for-eric/report/binary_mixture_report.html)
 - [Editable LaTeX manuscript](for-eric/report/binary_mixture_report.tex)
 - [Interactive parameter explorer](for-eric/widgets/index.html)
 - [Separate numbered figures](for-eric/figures/)
 - [CSV data and dictionary](for-eric/data/DATA_DICTIONARY.md)
-- [Complete v2 package ZIP](deliverables/eric-science-v2.zip)
+- [Complete v3 package ZIP](deliverables/eric-science-v3.zip)
 - [Continuation status](PAPER_REVISION_STATUS.md)
 - [Draft clarification email (not sent)](eric-clarification-email.md)
 
@@ -58,3 +58,12 @@ Inserted energy/entropy and thermodynamic derivative components are distinct. Of
 Read AGENTS.md, WORKING_MODEL_DEFINITIONS.md and IMPLEMENTATION_PLAN.md. The complete portable release is in `deliverables/eric-research-v1/`. Enter its `reproducibility/` folder and run `python3 reproduce.py --from-csv` to redraw the delivered figures/report; omit the flag to recalculate the datasets first. Required versions are recorded in environment.json and requirements.txt. The project-root layout also contains the same report/data/figures/widgets/reproducibility directories; the copies under `data/processed/` are for convenience. Run build commands from reproducibility/, not src/.
 
 After changing equations, assign a new version and regenerate all linked assets and validation records. Preserve the WM-1 release as the reviewable record of the current assumptions.
+
+## GitHub backup
+
+The project was uploaded on 8 December 2026 to the private repository [https://github.com/jaideepkaturi/gibbs-free-energy](https://github.com/jaideepkaturi/gibbs-free-energy). All reports, data, plots, widgets and learning materials are included. Original photos are excluded from both loose files and ZIP contents. Local originals remain unchanged. See [upload record](GITHUB_UPLOAD.md).
+
+
+## Self-contained report revision, 8 December 2026
+
+The current `for-eric/` report now contains complete notation, local equation definitions, explicit figure panels, axes, legends and independent captions. The report has 25 pages; the previous version is in `for-eric-science-v2/`. Numerical results are unchanged. See [revision status](PAPER_REVISION_STATUS.md).

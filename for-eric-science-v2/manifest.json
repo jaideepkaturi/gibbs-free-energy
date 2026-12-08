@@ -1,0 +1,769 @@
+{
+  "release": "Research paper edition v2",
+  "date": "2026-12-07",
+  "equation_set": "WM-1",
+  "report_pages": 19,
+  "figure_families": 14,
+  "CSV_tables": {
+    "binodal.csv": 2840,
+    "critical_and_triple_events.csv": 16,
+    "epsilon_temperature_scaling.csv": 3888,
+    "free_energy_components_and_equilibrium.csv": 75950,
+    "phase_census.csv": 1785,
+    "slope_validation.csv": 30,
+    "spinodal.csv": 3368,
+    "validation_benchmarks.csv": 15
+  },
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 4316,
+      "sha256": "112ee1a240e7a7bc71bf622dec8086cb5f45e3546d907ff652d8ce1846a97781"
+    },
+    {
+      "file": "data/DATA_DICTIONARY.md",
+      "bytes": 8690,
+      "sha256": "a00649afa8c765250e0edde42d995882fbb45ae8644ab44479c4d326995dc07b"
+    },
+    {
+      "file": "data/binodal.csv",
+      "bytes": 853693,
+      "sha256": "5a9b0fbe3fc11c642d5607a8b957f65aafd26445c7a8c6babbf6847ddf740737"
+    },
+    {
+      "file": "data/critical_and_triple_events.csv",
+      "bytes": 2979,
+      "sha256": "74dd83903b9d8b58f829b0a02e2c3d923f2066e9f75776173cc09f6717f7c4bb"
+    },
+    {
+      "file": "data/epsilon_temperature_scaling.csv",
+      "bytes": 512494,
+      "sha256": "31b001e79dac19df71d69261e0e026f2642fc00bab2131f48869445b84c46e1e"
+    },
+    {
+      "file": "data/free_energy_components_and_equilibrium.csv",
+      "bytes": 29112767,
+      "sha256": "68e6c09dd4a9201adbbc6036d48f52b6fd57484d545c8309e79eb4cd8b49350a"
+    },
+    {
+      "file": "data/metadata.json",
+      "bytes": 3236,
+      "sha256": "29c118a05ec4557f7c851a17afc526151d2e2d64494db332216637283277804e"
+    },
+    {
+      "file": "data/phase_census.csv",
+      "bytes": 127856,
+      "sha256": "92e4b9257de33edbdd170e1d82ef7d5ed3b699689217457693d1fa797bf8f060"
+    },
+    {
+      "file": "data/slope_validation.csv",
+      "bytes": 6830,
+      "sha256": "459a6f4c97ae2c7cbad08598f7653dac844bbcc4155c7bab28fb8d5da44532ba"
+    },
+    {
+      "file": "data/spinodal.csv",
+      "bytes": 507069,
+      "sha256": "bdab85d47af512aeaed95c958e9f6207b0df85aa0a3bc7b51225c2db8a1ac626"
+    },
+    {
+      "file": "data/validation_benchmarks.csv",
+      "bytes": 3247,
+      "sha256": "d1cef19d35f556bffdb37f004f4851903b177c90f51d89bd0c79a7c484ee2e96"
+    },
+    {
+      "file": "figures/01_contact_balance_and_dilute_limits.pdf",
+      "bytes": 57634,
+      "sha256": "7798d1da52022eb3a4e99452c4acccb31d740b80309fe0add86f6caf1ab3e1db"
+    },
+    {
+      "file": "figures/01_contact_balance_and_dilute_limits.png",
+      "bytes": 451837,
+      "sha256": "7783a3caa42404677d11239943178dbc8847256930e2963e884091c0c3c921bd"
+    },
+    {
+      "file": "figures/01_contact_balance_and_dilute_limits.svg",
+      "bytes": 66968,
+      "sha256": "20a599a2b02afe0cb1d697415aec8dfdbc6ae63b5e89c1109f210151088a4994"
+    },
+    {
+      "file": "figures/02_free_energy_and_convex_envelopes.pdf",
+      "bytes": 68841,
+      "sha256": "1979de0e04b09527d338836b21bbf834879fa9edd3eef57bcafc2bae37ceb302"
+    },
+    {
+      "file": "figures/02_free_energy_and_convex_envelopes.png",
+      "bytes": 611359,
+      "sha256": "b945507d34821064684fba38d764e882b6c395006cd1a0e974007876991f1f17"
+    },
+    {
+      "file": "figures/02_free_energy_and_convex_envelopes.svg",
+      "bytes": 141113,
+      "sha256": "7006d0af03085401a34fdf156b1b1566589f45e8d24b5381f78739e00669d5f8"
+    },
+    {
+      "file": "figures/03_phase_diagrams_linear.pdf",
+      "bytes": 101782,
+      "sha256": "103083325d3fb54cf12ea00d529724ba09d8a8b3e063441cf975794e0ba77bcc"
+    },
+    {
+      "file": "figures/03_phase_diagrams_linear.png",
+      "bytes": 335937,
+      "sha256": "7cc26358c2e370ea61b20e33af3d819d09767e7fe02d0918df00a101a2dcc998"
+    },
+    {
+      "file": "figures/03_phase_diagrams_linear.svg",
+      "bytes": 859012,
+      "sha256": "b8418e94867e851e0b72e50ff0be719fff0b9a4b7b98c1de25c893cd3a92ef6b"
+    },
+    {
+      "file": "figures/04_phase_diagrams_logit.pdf",
+      "bytes": 101354,
+      "sha256": "137af4b05a6d48f4abad5347e857c84651470d9f2aa708f335b24f5e0bc2cb15"
+    },
+    {
+      "file": "figures/04_phase_diagrams_logit.png",
+      "bytes": 337439,
+      "sha256": "fe6c8a755a2fed60bfda4d6551b2e76c99f7f689287054ca6e43bd925c90e3a7"
+    },
+    {
+      "file": "figures/04_phase_diagrams_logit.svg",
+      "bytes": 860155,
+      "sha256": "2d75c966108704bec903fe8e91f4e72af5503bd005b982d8e16bc0bd2743fa3a"
+    },
+    {
+      "file": "figures/05_reduced_energy_temperature.pdf",
+      "bytes": 100888,
+      "sha256": "c88e97810b266a46ea50ed6904918cf6376fa7f89546742df5b2dc6390b596d2"
+    },
+    {
+      "file": "figures/05_reduced_energy_temperature.png",
+      "bytes": 340771,
+      "sha256": "38c59dd3bdb6c7e97d5a5e12568b8dd780f6ccac3be301aaf6cf8489e26f8fc2"
+    },
+    {
+      "file": "figures/05_reduced_energy_temperature.svg",
+      "bytes": 859160,
+      "sha256": "a876ce0c48d3dffd16c3518f72442d13e7bfe51ad25773a724f16c6ddecdcf7e"
+    },
+    {
+      "file": "figures/06_each_model_critical_scaling.pdf",
+      "bytes": 71500,
+      "sha256": "496488b866a3e26a4bc2b8230278e67a5579c60db452209521d12258e569fcd1"
+    },
+    {
+      "file": "figures/06_each_model_critical_scaling.png",
+      "bytes": 237939,
+      "sha256": "efd5c1baf080917140c906c9e7bbc9801867030bc6dd3fa6566a9305bbde7492"
+    },
+    {
+      "file": "figures/06_each_model_critical_scaling.svg",
+      "bytes": 290732,
+      "sha256": "14f54e097c3f596dcf757459d793f945dbef3fafdc333b62b46290bf206a7b0f"
+    },
+    {
+      "file": "figures/07_epsilon_temperature_scaling.pdf",
+      "bytes": 100435,
+      "sha256": "b1c63670dbbe504d3824715e0bbb230cccba90a518262de93433fba7653a7bd1"
+    },
+    {
+      "file": "figures/07_epsilon_temperature_scaling.png",
+      "bytes": 301196,
+      "sha256": "71a7cab3708258ea696001922d9602ba4af5203aee3d93561722aba1dcb9ad29"
+    },
+    {
+      "file": "figures/07_epsilon_temperature_scaling.svg",
+      "bytes": 615020,
+      "sha256": "c6125d0e1091f6038ad50726a70d6d65c4d05b49280427ec1c8fa7549fc7cceb"
+    },
+    {
+      "file": "figures/08_thermodynamic_components.pdf",
+      "bytes": 63464,
+      "sha256": "9dc95040aaeedba024fb4b27585b7449da039affc12aaa8458426a207b9e04a9"
+    },
+    {
+      "file": "figures/08_thermodynamic_components.png",
+      "bytes": 617533,
+      "sha256": "1c1f6142583e53a5b44476848afd8bff2a7bc0295b58af47e28df9beffef5f7b"
+    },
+    {
+      "file": "figures/08_thermodynamic_components.svg",
+      "bytes": 139569,
+      "sha256": "eb939857d68bc0e90b5579d70a90421984c3a9bc226d97117a30115d2f95ce49"
+    },
+    {
+      "file": "figures/09_formula_thermodynamic_consistency.pdf",
+      "bytes": 65237,
+      "sha256": "bdf1839fc8c2561af1374c1749cca7d51f3e72fa0e43e4c23772ca8a4ad79856"
+    },
+    {
+      "file": "figures/09_formula_thermodynamic_consistency.png",
+      "bytes": 669032,
+      "sha256": "ca48824f5667502818d74dd0188c8eb7dc2de5e413f88d363279530d912b79b3"
+    },
+    {
+      "file": "figures/09_formula_thermodynamic_consistency.svg",
+      "bytes": 103192,
+      "sha256": "7a8fc6ff71e4852e847ae1aba77448bcea2c9199385a7a135f962d31b787fc1b"
+    },
+    {
+      "file": "figures/10_binodal_slopes.pdf",
+      "bytes": 85556,
+      "sha256": "85a273bc7f60c63b384d5c37b0f73b6b84dedb43ace2b11e57d2e4c82ba634cf"
+    },
+    {
+      "file": "figures/10_binodal_slopes.png",
+      "bytes": 209574,
+      "sha256": "61b172432dd2a43f3771da4ea9e93b565d840536d1f0f05aa2584a7b5911a374"
+    },
+    {
+      "file": "figures/10_binodal_slopes.svg",
+      "bytes": 306363,
+      "sha256": "5f1692a2a1cf078eb738d36cf8a3696251728c5e9d7776779fc3e174e6e0084c"
+    },
+    {
+      "file": "figures/11_dilute_wings_and_asymptote.pdf",
+      "bytes": 67379,
+      "sha256": "36ff1c1ab3e2a02da38c41579206ad610ef1062cb885304206248b247199e634"
+    },
+    {
+      "file": "figures/11_dilute_wings_and_asymptote.png",
+      "bytes": 255611,
+      "sha256": "6512252a1ec10ba9b5ab2b30d35ddfe8a51880585bdd29d1201a94c9c95f71d9"
+    },
+    {
+      "file": "figures/11_dilute_wings_and_asymptote.svg",
+      "bytes": 181010,
+      "sha256": "162f94fa306a7c00fb5c5d2eb9a89e1ffe9652f4832cf643db79c0f9fb7e1631"
+    },
+    {
+      "file": "figures/12_reentrance_and_offcenter_criticality.pdf",
+      "bytes": 53716,
+      "sha256": "568bb2662b58899ea4e3eb256172012b3a48f2796eb92ece65870ea07e80fa7d"
+    },
+    {
+      "file": "figures/12_reentrance_and_offcenter_criticality.png",
+      "bytes": 169435,
+      "sha256": "689723d0f07e97c087ffe0dfc7890510c6a1b32e7a765d7d321a3d908d4ade47"
+    },
+    {
+      "file": "figures/12_reentrance_and_offcenter_criticality.svg",
+      "bytes": 248011,
+      "sha256": "c1119c45b299da61f538495737c5af79dfee879f6389b250238b3eb4961efde0"
+    },
+    {
+      "file": "figures/13_pairwise_model_comparisons.pdf",
+      "bytes": 80688,
+      "sha256": "1c2810604e3b1da260a72f33cc0c33f83c77f368c258cb4ca5260b3586f4d1ba"
+    },
+    {
+      "file": "figures/13_pairwise_model_comparisons.png",
+      "bytes": 332089,
+      "sha256": "b70f59a506f1e0429769a0c5b3986c7b45786c36313223a089ed27c22f3283f5"
+    },
+    {
+      "file": "figures/13_pairwise_model_comparisons.svg",
+      "bytes": 463476,
+      "sha256": "dd42e9715a722bfb13c16759362cb36bf6ef1ccf795e12cd9998a6d71275f2e5"
+    },
+    {
+      "file": "figures/14_components_low_and_high_temperature.pdf",
+      "bytes": 67107,
+      "sha256": "0fb1b119c857cbbd50eec68c17481c47d7388cf7dc27720ed6eb1e008ae776e2"
+    },
+    {
+      "file": "figures/14_components_low_and_high_temperature.png",
+      "bytes": 622372,
+      "sha256": "c7f153a90bae8faf2b4371247e0f702ce695e339f24ca79d4e5168e62086d096"
+    },
+    {
+      "file": "figures/14_components_low_and_high_temperature.svg",
+      "bytes": 138841,
+      "sha256": "764ba17ef371679c2a2f09700be3739f2f30e121f1dbc2ddb0091d98863d4f3b"
+    },
+    {
+      "file": "figures/manifest.json",
+      "bytes": 8558,
+      "sha256": "392837b894be4be972da3a77d9799774fc2954447e21298a03b73e235d375cb1"
+    },
+    {
+      "file": "report/binary_mixture_report.html",
+      "bytes": 8111350,
+      "sha256": "0c278b069af0f7ac1e8adc921230a096254bbb2a1baa10e4008474d0f0036763"
+    },
+    {
+      "file": "report/binary_mixture_report.pdf",
+      "bytes": 6172995,
+      "sha256": "1bff7d7da24b3c16682d6f2000ef2f556050cbd17a6f7b99f463bba128f45341"
+    },
+    {
+      "file": "report/binary_mixture_report.tex",
+      "bytes": 33769,
+      "sha256": "218a11d6410460ec2f4829232d470bae29f036b64f7705ae9122f20d95cce802"
+    },
+    {
+      "file": "report/equation_manifest.json",
+      "bytes": 11311,
+      "sha256": "4fc852899c582b537b19ee56e0c50a2d6607b5971d676835e31a87e55b67758d"
+    },
+    {
+      "file": "report/equations/ad_01.svg",
+      "bytes": 9255,
+      "sha256": "08b3711548666d46e6d3ea9459353bb9c75050bbc8206a42d2e1988d724054b9"
+    },
+    {
+      "file": "report/equations/ad_02.svg",
+      "bytes": 9797,
+      "sha256": "b7a43ac1571ea9cc291afc08554f47f1eea5e9b265f568e7487feec159665e10"
+    },
+    {
+      "file": "report/equations/ad_03.svg",
+      "bytes": 8954,
+      "sha256": "6b8454628bd62606b1c1fae166505cd5b0fab1156b50cb314f6866659a796d77"
+    },
+    {
+      "file": "report/equations/ad_04.svg",
+      "bytes": 9842,
+      "sha256": "4c6ef4121798dacaa30e9db48cfe888dbd0ce6342d90ff4bd3cf9f392bf4d82d"
+    },
+    {
+      "file": "report/equations/benchmarks_01.svg",
+      "bytes": 17854,
+      "sha256": "1dadf9262e02841aa0394b82498509b60d5a7d6adc513b0cbe81c0bb98c07322"
+    },
+    {
+      "file": "report/equations/benchmarks_02.svg",
+      "bytes": 15253,
+      "sha256": "b5dd946b409da75d97d8a294ecf64d7a5caf614fe8fa259932474b56768df06e"
+    },
+    {
+      "file": "report/equations/benchmarks_03.svg",
+      "bytes": 15998,
+      "sha256": "5bae57368703857bdf022dbeb998e988f8de144b5e7d13fcbc7b4e2c41bf0e27"
+    },
+    {
+      "file": "report/equations/centercurvature_01.svg",
+      "bytes": 10152,
+      "sha256": "e275b09cc1d2b2a6ba15a75bcee24ea222b8e4ee42185e80863d683cc9697ff7"
+    },
+    {
+      "file": "report/equations/centercurvature_02.svg",
+      "bytes": 13380,
+      "sha256": "43522b90dfd47715be8142a96ab16a8115e20d3f4d1b57beebd3818bdf634f80"
+    },
+    {
+      "file": "report/equations/centercurvature_03.svg",
+      "bytes": 12766,
+      "sha256": "fa2fd4c5a38a598dc526c3df4ff300cc6fb5e49173d4754f696845d73f04b936"
+    },
+    {
+      "file": "report/equations/centercurvature_04.svg",
+      "bytes": 13981,
+      "sha256": "3b4c120ca74a6d13a86ba5d2fecd08ce4da4c4db9ddaa1ca092e48e9b7a9b4e4"
+    },
+    {
+      "file": "report/equations/chemical_01.svg",
+      "bytes": 8336,
+      "sha256": "ecae10cc1789455d54f70618ad9bf8b938bfaa5fbe1116cc3c7505322f57e634"
+    },
+    {
+      "file": "report/equations/components_01.svg",
+      "bytes": 11044,
+      "sha256": "b39db460d5466bb06393c0e783490ffd1c4dd0b5fe0d6d635353586a3e9afdcc"
+    },
+    {
+      "file": "report/equations/components_02.svg",
+      "bytes": 9126,
+      "sha256": "8a15ea6deb2573a320dd530dfed8b9f52930533423d8ab3583c40139ec136b35"
+    },
+    {
+      "file": "report/equations/constraints_01.svg",
+      "bytes": 8267,
+      "sha256": "70524ef70e0545a38ee7c7056ad8f78848499b62e3aa2fac6da035b8cbe9e6fd"
+    },
+    {
+      "file": "report/equations/contact_derivatives_01.svg",
+      "bytes": 9924,
+      "sha256": "af95eaf5d7ee08e84bcb45489994b5684adc3ac7415c7d099553419504b23f83"
+    },
+    {
+      "file": "report/equations/contact_derivatives_02.svg",
+      "bytes": 11613,
+      "sha256": "052f5713e553b4325ee046efff2be6e667c8e77ebec2285c0c6498ebe799dfa8"
+    },
+    {
+      "file": "report/equations/critical_01.svg",
+      "bytes": 10161,
+      "sha256": "e0d9e1739fbe096aa4e22962c110903bbb611a6649eb97e2631f8b0aebaf040f"
+    },
+    {
+      "file": "report/equations/critical_02.svg",
+      "bytes": 13670,
+      "sha256": "35e3e9c305d058f52ddf85ebe9c9606059b6f831dfef4df4f6ac9f7627c10819"
+    },
+    {
+      "file": "report/equations/critical_scale_01.svg",
+      "bytes": 4890,
+      "sha256": "8fcef81da2381fad75036facc0e592c165e7828f36cb34acc6ba8051c192e182"
+    },
+    {
+      "file": "report/equations/entropy_01.svg",
+      "bytes": 14617,
+      "sha256": "d3c302d58a091106927ba7c15c36ffefcf55f67ded5efe7a5f86dad583377b62"
+    },
+    {
+      "file": "report/equations/entropy_02.svg",
+      "bytes": 6102,
+      "sha256": "f08f166f4bfb5b4bf68ec40e25a5981a533686e9551a4a34e25a06a3beb0eba2"
+    },
+    {
+      "file": "report/equations/equilibrium_01.svg",
+      "bytes": 7512,
+      "sha256": "0354e8ff303c682ce66a77e346f6c1769be276f5eda3eafb1e3b155108326547"
+    },
+    {
+      "file": "report/equations/equilibrium_02.svg",
+      "bytes": 8532,
+      "sha256": "1a211259faec54a4b2be39d5a18185a1b62becc34bc149dba9f79130ec179adf"
+    },
+    {
+      "file": "report/equations/fd_01.svg",
+      "bytes": 11232,
+      "sha256": "8cd39a3c786785522c53a4f2c6c2769a80d9610c59335b45ae992a29be915c3f"
+    },
+    {
+      "file": "report/equations/fd_02.svg",
+      "bytes": 8931,
+      "sha256": "e4e155ced7b59f653f15eb0f946a6406b98ba3f4b8e48be50d218ee394e5bc53"
+    },
+    {
+      "file": "report/equations/grid_curvature_01.svg",
+      "bytes": 11526,
+      "sha256": "1cd7dce966bb7e80a81429658f44b3b89e33dc1aad9db490bef33a8e1a62e5f0"
+    },
+    {
+      "file": "report/equations/lever_01.svg",
+      "bytes": 10313,
+      "sha256": "35c92277f6e1151bad077bdfa03565e6f0ab95f9dca7537631d104c0240db4d0"
+    },
+    {
+      "file": "report/equations/lever_02.svg",
+      "bytes": 5870,
+      "sha256": "f9ef3b7f3995398ed2a980d45b16f9dad46352ef9fdd603629113e7ec7418179"
+    },
+    {
+      "file": "report/equations/logit_01.svg",
+      "bytes": 9443,
+      "sha256": "b4f925b324a4fa6aca30bb02246c98d7b1163e107463e6c909e8cf0887792bab"
+    },
+    {
+      "file": "report/equations/mf_01.svg",
+      "bytes": 12280,
+      "sha256": "420ad8b9f5b15d44346b1280f36582f265f514e0879d556f35919607316b605c"
+    },
+    {
+      "file": "report/equations/mf_02.svg",
+      "bytes": 9534,
+      "sha256": "9ee255428b8d8038c18795f159ad4596bc3c1008c844b46a159f490535b49809"
+    },
+    {
+      "file": "report/equations/mf_03.svg",
+      "bytes": 12858,
+      "sha256": "9845e1d7deb9b2d961f328982c1bc964d4b0a443446d0f605caaf0fdae3b1333"
+    },
+    {
+      "file": "report/equations/mismatch_01.svg",
+      "bytes": 12289,
+      "sha256": "5e719f3f03ea0538f5449ab6973ee88d49c61e3756a379b218fcd9d834139560"
+    },
+    {
+      "file": "report/equations/mismatch_02.svg",
+      "bytes": 12495,
+      "sha256": "ece650c4701be8d2a64c5b455c9240beb0c620c965541b60ceffe771e6606959"
+    },
+    {
+      "file": "report/equations/notation_01.svg",
+      "bytes": 9553,
+      "sha256": "fce7e9f17f5f9e6e63286feea9a758bb4f7162004d255abcd1f711156a84d691"
+    },
+    {
+      "file": "report/equations/notation_02.svg",
+      "bytes": 10724,
+      "sha256": "7a914fdf0a349f07155475ab014beb878ad770528ab72a83f8d1adab8b63dc2e"
+    },
+    {
+      "file": "report/equations/notation_03.svg",
+      "bytes": 13430,
+      "sha256": "82a3189753e51ad47dfc81604d620acac88d7876c71ba88f1c534d336c9a822f"
+    },
+    {
+      "file": "report/equations/offcenter_01.svg",
+      "bytes": 10436,
+      "sha256": "d430e00db6ba6b5a752c9a2b1993f9f82168ae59383bf48563135f5e14e95a8c"
+    },
+    {
+      "file": "report/equations/offcenter_02.svg",
+      "bytes": 10253,
+      "sha256": "9a1cd6494838f193747c10f06931f0c84fafb680a9c53c6cbc0ecd3534c892ff"
+    },
+    {
+      "file": "report/equations/pairwise_01.svg",
+      "bytes": 11710,
+      "sha256": "181d6ee93e1d56ebec30e234b2f24d447fc05be5f3fd079fd0e41d79b3c88284"
+    },
+    {
+      "file": "report/equations/pairwise_02.svg",
+      "bytes": 11734,
+      "sha256": "a087d4a95b6e7490af28e86f7e6ef9543b40c5059473b51cda6e42f9e045a585"
+    },
+    {
+      "file": "report/equations/pairwise_03.svg",
+      "bytes": 10439,
+      "sha256": "4e40c9850e9254b18165376af984bd2a3b6f988661f3a223e99523a77fd53cc4"
+    },
+    {
+      "file": "report/equations/parameters_01.svg",
+      "bytes": 14760,
+      "sha256": "2fc56f9abd56c2e2b9b010fabbe4f1cd1118391514fb65fcc790f4e76acab76e"
+    },
+    {
+      "file": "report/equations/parameters_02.svg",
+      "bytes": 10698,
+      "sha256": "fb50efc4226bfb629cced64e5dc3363f9846b05358e90673dc7c1827b77bf589"
+    },
+    {
+      "file": "report/equations/potentials_01.svg",
+      "bytes": 7208,
+      "sha256": "ce6020b1f3490ef4b1339f61938ab0dd88eac2e51a40f151fb793f74af70dc6d"
+    },
+    {
+      "file": "report/equations/potentials_02.svg",
+      "bytes": 9905,
+      "sha256": "b567d540c8aa024d67d4309298e3fd81ed17223b61cfa93df8fb998b05d4f2b2"
+    },
+    {
+      "file": "report/equations/potentials_03.svg",
+      "bytes": 10914,
+      "sha256": "c5522b307d66dbc159235ee06c65afb9114cc519b1fec49c85ea8910e3edcbc8"
+    },
+    {
+      "file": "report/equations/potentials_04.svg",
+      "bytes": 10770,
+      "sha256": "e7390f84a37c47cf680833d92971e564ba669c608f663293b33fdd21c71eead1"
+    },
+    {
+      "file": "report/equations/rcontacts_01.svg",
+      "bytes": 8054,
+      "sha256": "a125b9880f3086186ace183e5712f033286917c079f8c6422c42b3eb73c0d111"
+    },
+    {
+      "file": "report/equations/rcontacts_02.svg",
+      "bytes": 12212,
+      "sha256": "50892687c22ba354bf10f1382abae9abbd8e4379b6b83154b3637351b3591ada"
+    },
+    {
+      "file": "report/equations/rcontacts_03.svg",
+      "bytes": 11628,
+      "sha256": "d5f2fa1c717c7f105ff1383c6f43fc5269f83528c52c7031f25486cc71ba1863"
+    },
+    {
+      "file": "report/equations/scaling_01.svg",
+      "bytes": 8226,
+      "sha256": "08282863b1fd4e7d179e9873b64854e3cb5336234769233bd30d3b607b02ed48"
+    },
+    {
+      "file": "report/equations/slopes_01.svg",
+      "bytes": 9485,
+      "sha256": "6c0d0258100ba93b7f8f5d0139ad0d1e15163c14133b06eb16fb3ebb79b3aff5"
+    },
+    {
+      "file": "report/equations/slopes_02.svg",
+      "bytes": 12481,
+      "sha256": "db0d9648c966b4b1c67fc1c85d30fe0de06064a492ddf11574230f4104e2cb45"
+    },
+    {
+      "file": "report/equations/slopes_03.svg",
+      "bytes": 12695,
+      "sha256": "e8e1e103f83ee607ef57267284c780ac72e33524df6b50ec7e895e0d70a23256"
+    },
+    {
+      "file": "report/equations/stable_01.svg",
+      "bytes": 8775,
+      "sha256": "e050eea1156cd4182e816817b30cfb4cefea4cfbcb3d301ce556edc68840d586"
+    },
+    {
+      "file": "report/equations/stable_02.svg",
+      "bytes": 12291,
+      "sha256": "4dd18bbe90b29b3b4bb1152b95183654616b73de90394a43763c52109880511c"
+    },
+    {
+      "file": "report/equations/stable_03.svg",
+      "bytes": 10981,
+      "sha256": "1952cb3d41a7136eef0a6d62dbcb9287ffc1efefb17e0bb167c1bb63a5c3cec6"
+    },
+    {
+      "file": "report/equations/stationarity_01.svg",
+      "bytes": 14282,
+      "sha256": "7e80a1ebbc8ba2a9f9bfd1d9c2b98a388c61cde6641c9691a3a32d6a890bfbb0"
+    },
+    {
+      "file": "report/equations/stationarity_02.svg",
+      "bytes": 9063,
+      "sha256": "2b0c6c5435ae14b9f68ae9f9981ced372a5d4ab137c1aad51cc4a29e4cb71741"
+    },
+    {
+      "file": "report/equations/tails_01.svg",
+      "bytes": 10758,
+      "sha256": "2fb8d26e0ffd439f3e88922f1c66c0724a6e45600ab5ffe3640ef15a4e217055"
+    },
+    {
+      "file": "report/equations/tails_02.svg",
+      "bytes": 12504,
+      "sha256": "7db51bac198c001bed28fc51f334f115a8d0ff2b3cf519fb596b4a82497d34ed"
+    },
+    {
+      "file": "report/equations/tails_03.svg",
+      "bytes": 11679,
+      "sha256": "5ac81a2b6be878c998e702a7824deab3dfaf5de62728b5995445d7864f7f23a1"
+    },
+    {
+      "file": "report/equations/ucontacts_01.svg",
+      "bytes": 9405,
+      "sha256": "a3d408c8bf1ad9bb95c47337655aad74873dd39982ca4af00897b24f028b1df7"
+    },
+    {
+      "file": "report/equations/ucontacts_02.svg",
+      "bytes": 12751,
+      "sha256": "80248576892b305ec202138f2284d294c2008442f36f458cae30522b49e2e00a"
+    },
+    {
+      "file": "report/equations/widget_thermo_01.svg",
+      "bytes": 10322,
+      "sha256": "2e20ecf9f555a64e2089c51360fc7d09310b88cc7b7ac0365609d4cea4b414ca"
+    },
+    {
+      "file": "report/equations/widget_thermo_02.svg",
+      "bytes": 10173,
+      "sha256": "151a67c6160039e3287d1ca1b2934c80e146ad083b759e3de15918b23c2d0eb8"
+    },
+    {
+      "file": "report/equations/widget_thermo_03.svg",
+      "bytes": 10287,
+      "sha256": "21201956df213892d98e944bd24bd0a5871bbd24015d15fd4b04e66a93a9f8f4"
+    },
+    {
+      "file": "report/equations.tex",
+      "bytes": 5658,
+      "sha256": "5354d60337860ad38edc2933fc926957a0f81fa3dce55cfe0c2148bd97fa589d"
+    },
+    {
+      "file": "report/figure_sequence.json",
+      "bytes": 4943,
+      "sha256": "5927424f34afdd37a07de58846395b47adcd319fd672f9b09bb0e3a9dd1ca627"
+    },
+    {
+      "file": "reproducibility/add_components_figure.py",
+      "bytes": 2778,
+      "sha256": "a32a5936f91fc08e38cf68395031b4dd3a4554d5ea0384205ce18a78be1ddefd"
+    },
+    {
+      "file": "reproducibility/browser_validation.json",
+      "bytes": 1381,
+      "sha256": "0953a291d3ad25ed62314c0c1db4508780106e86907224bf969b5b0e385c56b2"
+    },
+    {
+      "file": "reproducibility/build_assets.py",
+      "bytes": 23174,
+      "sha256": "67a471e78ced2905996c1fbc1e144cf9b9ba08811b5d3ae38e355ba96fcd8170"
+    },
+    {
+      "file": "reproducibility/build_report.py",
+      "bytes": 42975,
+      "sha256": "1613cf3ea1397ca92ef03a290c5db6cc3c53148dd399e3fd890b8af568226886"
+    },
+    {
+      "file": "reproducibility/check_widget.cjs",
+      "bytes": 1465,
+      "sha256": "961a32e9e78f8ec606b9c8593d95a017386271ba8f589207b169e2f42d381d32"
+    },
+    {
+      "file": "reproducibility/engine.py",
+      "bytes": 7572,
+      "sha256": "8aae52af93336f21d6fd6e80357079a8f70f3334c3dc1296c4caff737e9f83eb"
+    },
+    {
+      "file": "reproducibility/environment.json",
+      "bytes": 403,
+      "sha256": "e1564d4d8c5b8e3b87039f54145fe900392f6ac41a59a493db825ceae9d7e24b"
+    },
+    {
+      "file": "reproducibility/equation_groups.json",
+      "bytes": 801952,
+      "sha256": "69c0a9252b821f26fd986c41f6fe4626f1305289ea2e12dc6bc2492a4ae383fe"
+    },
+    {
+      "file": "reproducibility/release_validation.json",
+      "bytes": 2013,
+      "sha256": "9c715625fb337dbfe4a6dadcd5b6526dd426fefc026676977983d512480b4dfd"
+    },
+    {
+      "file": "reproducibility/reproduce.py",
+      "bytes": 603,
+      "sha256": "0645350c4e36cf2125e2f3e269f6059f4f9bb0a3fea82378dcadfb19103d3fdb"
+    },
+    {
+      "file": "reproducibility/requirements.txt",
+      "bytes": 91,
+      "sha256": "ac31149da44a0d2073446720b9a866036c7a837172c3da3193f6232ea066cdd3"
+    },
+    {
+      "file": "reproducibility/results_summary.json",
+      "bytes": 6575,
+      "sha256": "e15de194ce06d1432e4f9c201c2805b4e7baec4216b08374d0162d0bfc2a93f4"
+    },
+    {
+      "file": "reproducibility/slope_validation.json",
+      "bytes": 606,
+      "sha256": "79f407ef60469363c7340cbb2aa818fca4fd17ab8f2a727882f8ca6d7817d395"
+    },
+    {
+      "file": "reproducibility/update_widget_equations.py",
+      "bytes": 436,
+      "sha256": "eec3e3e9e9b5d7156e3991b3ec3804cb5a3055341c405f22f6077efdb5044fd0"
+    },
+    {
+      "file": "reproducibility/validate.py",
+      "bytes": 6403,
+      "sha256": "f5796ed5095c34822af77b1283bb82837d3ee9adf75126c9d15bc32556cc49da"
+    },
+    {
+      "file": "reproducibility/validate_slopes.py",
+      "bytes": 2351,
+      "sha256": "8854a49db84e7c475d4d6025b3851a31ed736e93de2ab434e7e8b2606e570f74"
+    },
+    {
+      "file": "reproducibility/validation.json",
+      "bytes": 19540,
+      "sha256": "f02f37e0c04465374c7eeb303b99741be4c51529032e3aa945e9c90399961868"
+    },
+    {
+      "file": "reproducibility/validation.txt",
+      "bytes": 3260,
+      "sha256": "f321b20025a3b0753237805d6bee716dc94cb5a3120b7b6eb26f007e7743986f"
+    },
+    {
+      "file": "reproducibility/widget_fixtures.json",
+      "bytes": 6821,
+      "sha256": "c732edb2d858490daf1f19d74e6abddd3fea466b88d1ee3f6037517f68502b0c"
+    },
+    {
+      "file": "reproducibility/widget_validation.json",
+      "bytes": 537,
+      "sha256": "d5e5112464691487dc9c942b9c4021d2ef9d3523b83813251cc90a6b74326797"
+    },
+    {
+      "file": "widgets/index.html",
+      "bytes": 841673,
+      "sha256": "889fe75d95adb7ec115d873877325e538f6684a68538369a6cc171c6cb4cf86e"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   {
     "id": "01_contact_balance_and_dilute_limits",
     "title": "Contact balance and dilute conditional behavior",
-    "caption": "R closure satisfies reciprocity and both marginals. U normalization fixes center fractions but generally violates neighbor balance and reciprocity. P_AB/x is a diagnostic ratio; for R only it equals C_B|A because reciprocity holds.",
+    "caption": "Contact statistics at 40, 100 and 250 K. Panels (a)\u2013(c) use x, the A mole fraction; panel (d) uses u = ln[x/(1 \u2212 x)] for x \u2264 1/2. All ordinates are dimensionless. (a) P_AB is the oriented probability of an A neighbor of a B center. (b) P_AB \u2212 P_BA tests reciprocity. (c) \u03a3_j P_Aj \u2212 x tests whether the neighbor A fraction equals its bulk value. Zero is the passing value in (b) and (c). (d) P_AB/x is a diagnostic ratio; it equals C_B|A only when contacts are reciprocal. Teal denotes R, green U; R-C and U-C are representative labels because S and C share the same contacts within each rule. Solid, dashed and dotted lines mean 40, 100 and 250 K, respectively; they do not denote phase averaging in this figure. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "free_energy_components_and_equilibrium.csv"
     ],
@@ -15,7 +15,7 @@
   {
     "id": "02_free_energy_and_convex_envelopes",
     "title": "Homogeneous free energy and equilibrium convex envelopes",
-    "caption": "Solid: homogeneous g. Dashed: sampled globally convexified equilibrium g. Low-temperature censored gaps use the truncated numerical domain and are flagged in CSV. All functions share zero pure-component reference.",
+    "caption": "Molar mixing Gibbs energy g (J mol\u207b\u00b9 of sites) versus A fraction x. Panels (a)\u2013(f) are 40, 100, 160, 200, 250 and 330 K in reading order. Solid curves are homogeneous g; same-color dashed curves are the lower convex envelope g_eq, with straight segments representing coexistence. Coincident curves indicate equality of homogeneous and equilibrium values. Pure-component references are zero. Low-temperature cutoff-limited envelopes approximate equilibrium on the truncated composition domain. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "free_energy_components_and_equilibrium.csv"
     ],
@@ -28,7 +28,7 @@
   {
     "id": "03_phase_diagrams_linear",
     "title": "Global coexistence and local stability",
-    "caption": "Filled points: globally supported coexistence endpoints. Faint crosses: spinodals. Multiple gaps are retained. Censored and unrefined endpoints excluded; absence below the cutoff is not a claim of no coexistence.",
+    "caption": "Phase boundaries in absolute temperature T (K) versus A mole fraction x. Filled colored dots are refined, globally supporting common-tangent endpoints (binodal compositions), not experimental observations. Only endpoints resolved within 10\u207b\u00b9\u2070 \u2264 x \u2264 1 \u2212 10\u207b\u00b9\u2070 are shown; a missing tail does not establish complete miscibility. Faint same-color crosses are spinodals, where g_xx = 0. They diagnose local stability and need not coincide with equilibrium coexistence. More than one interval can coexist at one temperature. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "spinodal.csv",
@@ -43,7 +43,7 @@
   {
     "id": "04_phase_diagrams_logit",
     "title": "Dilute wings on the natural-logit axis",
-    "caption": "Same data and conventions as Figure 3. The composition domain is 10^-10 to 1\u221210^-10; all mirror compositions are explicitly exported.",
+    "caption": "Absolute temperature T (K) versus the dimensionless logit u = ln[x/(1 \u2212 x)]. Negative u is A-poor, u = 0 equimolar and positive u A-rich; reflection about zero exchanges the species. Filled colored dots are refined, globally supporting common-tangent endpoints (binodal compositions), not experimental observations. Only endpoints resolved within 10\u207b\u00b9\u2070 \u2264 x \u2264 1 \u2212 10\u207b\u00b9\u2070 are shown; a missing tail does not establish complete miscibility. Faint same-color crosses are spinodals (g_xx = 0). Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "spinodal.csv"
@@ -57,7 +57,7 @@
   {
     "id": "05_reduced_energy_temperature",
     "title": "Dimensionless temperature comparison",
-    "caption": "Common energy calibration \u03b5/R=100 K makes T=100r K. Comparing at equal r holds the contact-energy scale fixed.",
+    "caption": "Dimensionless reduced temperature r = RT/\u03b5 versus A fraction x. One unit of r corresponds to 100 K for this calibration. Filled colored dots are refined, globally supporting common-tangent endpoints (binodal compositions), not experimental observations. Only endpoints resolved within 10\u207b\u00b9\u2070 \u2264 x \u2264 1 \u2212 10\u207b\u00b9\u2070 are shown; a missing tail does not establish complete miscibility. Faint same-color crosses are spinodals (g_xx = 0). This single rescaling applies to every model; it is not normalization by a separate critical temperature for each. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "spinodal.csv"
@@ -71,7 +71,7 @@
   {
     "id": "06_each_model_critical_scaling",
     "title": "Comparison relative to each highest ordinary critical temperature",
-    "caption": "Tc uses the highest globally supported ordinary critical candidate. R-S and U-C have two mirrored off-center critical compositions, and other transitions; scaling does not remove topology differences.",
+    "caption": "Fractional temperature t = (T \u2212 T_c)/T_c versus A fraction x; both axes are dimensionless. Each model uses its own highest globally supported ordinary T_c, listed in the legend and table. t = 0 is that upper critical temperature. Filled dots are resolved binodal endpoints; no spinodal overlay is shown. R-S and U-C have two mirrored off-center critical compositions. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "critical_and_triple_events.csv"
@@ -85,7 +85,7 @@
   {
     "id": "07_epsilon_temperature_scaling",
     "title": "Changing the energy scale multiplies physical temperature",
-    "caption": "\u03b5/R=50,100,200 K; all dimensionless parameters fixed. Marker sets show exact temperature-axis scaling. Right panel is their common dimensionless curve; this property follows from F(x,r) and is conditional on the chosen model form.",
+    "caption": "Energy scaling at z = 6. The ordinate is a, the lower-composition endpoint of every coexistence interval, and can exceed 1/2 for a gap entirely on the A-rich side. (a) a versus T (K) for \u03b5/R = 50, 100 and 200 K; circles, dots and crosses mean c = 1/2, 1 and 2 relative to \u03b5/R = 100 K. (b) a versus r = RT/\u03b5 (dimensionless); all three energy scales coincide exactly and are drawn once. Only refined, uncensored endpoints are shown. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy.",
     "data": [
       "epsilon_temperature_scaling.csv"
     ],
@@ -98,7 +98,7 @@
   {
     "id": "08_thermodynamic_components",
     "title": "Thermodynamic components and lever-rule phase averages",
-    "caption": "h=g\u2212Tg_T and s=\u2212g_T include total contact response. Solid: homogeneous; dashed: lever-rule equilibrium on each gap. These quantities obey g=h\u2212Ts by construction and may differ from the formula components.",
+    "caption": "Thermodynamic components versus A fraction x. Panels (a)\u2013(c) are at 100 K and (d)\u2013(f) at 250 K. Columns show g and h in J mol\u207b\u00b9 of sites and s in J mol\u207b\u00b9 of sites K\u207b\u00b9, respectively. Solid lines give homogeneous values; dashed lines give equilibrium endpoint lever-rule averages, with the horizontal coordinate then interpreted as overall composition x\u0304. h = g \u2212 Tg_T and s = \u2212g_T include the contact response at fixed composition. Both homogeneous and equilibrium quantities obey g = h \u2212 Ts. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "free_energy_components_and_equilibrium.csv"
     ],
@@ -111,7 +111,7 @@
   {
     "id": "09_formula_thermodynamic_consistency",
     "title": "Contact components and thermodynamic derivatives",
-    "caption": "Nonzero discrepancies quantify failure of cancellation between temperature-dependent contact energy and combinatorial entropy. MF cancels exactly; these discrepancies are consequences of the specified free energies, not numerical error.",
+    "caption": "Thermodynamic-minus-inserted components versus A fraction x. Columns are 40, 100 and 250 K. Panels (a)\u2013(c) show h \u2212 h_form (J mol\u207b\u00b9 of sites); (d)\u2013(f) show s \u2212 s_form (J mol\u207b\u00b9 of sites K\u207b\u00b9). h and s are total-temperature-derivative quantities, while form denotes the terms inserted into the specified free energy. All curves are homogeneous; no phase averaging is shown. The differences satisfy h \u2212 h_form = T(s \u2212 s_form). MF is zero. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "free_energy_components_and_equilibrium.csv"
     ],
@@ -124,7 +124,7 @@
   {
     "id": "10_binodal_slopes",
     "title": "Coexistence slopes across composition regimes",
-    "caption": "Slopes come from differentiating both common-tangent equations: s_r=\u0394F_r/\u0394x, dx/dr=(s_r\u2212F_xr)/F_xx. Values at exact critical/triple events are excluded; each smooth branch is treated separately. Right view is limited to \u00b1150 K for readable central structure; full data are in CSV.",
+    "caption": "Local slopes along smooth coexistence branches, using resolved endpoints with x < 1/2. (a) dT/dx (K) versus x on a symmetric-logarithmic vertical axis: the interval \u2212100 to +100 K is linear and the larger magnitudes are logarithmic. (b) dT/du (K) versus dimensionless u = ln[x/(1 \u2212 x)], with a linear vertical range \u2212150 to +150 K; the full values remain in the CSV. Dots represent endpoint derivatives, not experimental observations. Exact critical and three-phase events are excluded. Positive and negative values give increasing and decreasing temperature as that endpoint composition increases. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv"
     ],
@@ -137,7 +137,7 @@
   {
     "id": "11_dilute_wings_and_asymptote",
     "title": "Dilute coexistence wings and the mean-field logarithmic limit",
-    "caption": "Only resolved endpoints x<0.02. Dashed MF asymptote follows the stated regular-solution model. No shared low-temperature asymptote is imposed on the other four free energies. Domain-censored intervals are documented in phase_census.csv.",
+    "caption": "Dilute, resolved binodal endpoints with A fraction x < 0.02. (a) T (K) versus x on a logarithmic horizontal axis. (b) r = RT/\u03b5 versus 1/ln(1/x), both dimensionless. Colored dots are numerical binodal endpoints; the black dashed line is the MF leading asymptote r = 6/ln(1/x). It is a mean-field reference, not a fit to the other four models. Cutoff-limited endpoints are omitted. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "phase_census.csv"
@@ -151,7 +151,7 @@
   {
     "id": "12_reentrance_and_offcenter_criticality",
     "title": "Reentrant gaps and off-center criticality",
-    "caption": "Stars denote ordinary critical candidates; diamonds mark local center thresholds or three-phase events from the event CSV. Center curvature zeros with negative fourth derivative are not reported as ordinary critical temperatures.",
+    "caption": "Phase topology versus A fraction x, with absolute temperature T (K) shown in (a) the 12\u201375 K window and (b) the 155\u2013225 K window. Filled dots are resolved binodal endpoints. Open stars mark globally supported ordinary critical points; open diamonds mark center curvature zeros with negative fourth derivative (local thresholds); open triangles mark all three coexisting compositions at each three-phase event. Marker outline color identifies the model: R-S orange, U-S purple, U-C green. A diamond is not an equilibrium critical point. Low-temperature intervals limited by the composition cutoff are omitted. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv",
       "critical_and_triple_events.csv"
@@ -165,7 +165,7 @@
   {
     "id": "13_pairwise_model_comparisons",
     "title": "Pairwise comparisons isolate the entropy and contact-renormalization effects",
-    "caption": "R-S versus R-C and U-S versus U-C vary the entropy expression at fixed contact closure. R versus U comparisons hold the entropy label fixed. These controls apply only to the explicit equations in this package.",
+    "caption": "Controlled comparisons of binodal temperature T (K) versus A fraction x. Panels (a) R-S/R-C and (b) U-S/U-C change entropy at fixed contact rule. Panels (c) R-S/U-S and (d) R-C/U-C change the contact rule within the stated entropy convention. Filled points are refined, uncensored coexistence endpoints; there is no spinodal overlay. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "binodal.csv"
     ],
@@ -178,7 +178,7 @@
   {
     "id": "14_components_low_and_high_temperature",
     "title": "Components below and above all upper critical temperatures",
-    "caption": "At 40 K all five functions lie below their upper critical temperatures, with distinct possible phase topologies. At 330 K all are above them. Solid: homogeneous thermodynamic components; dashed: lever-rule equilibrium. Censored low-temperature intervals remain truncated-domain approximations, explicitly flagged in the CSV. These are total derivative h and s, not the inserted formula ingredients.",
+    "caption": "Thermodynamic components versus A fraction x. Panels (a)\u2013(c) are at 40 K, below every upper critical temperature; (d)\u2013(f) are at 330 K, above all of them. Columns show g and h (J mol\u207b\u00b9 of sites) and s (J mol\u207b\u00b9 of sites K\u207b\u00b9). Solid lines are homogeneous functions; dashed lines are endpoint lever-rule phase averages, whose horizontal coordinate is the overall composition x\u0304. h and s include the full contact-temperature response. At 330 K the solid and dashed curves coincide. At 40 K cutoff-limited gaps use the truncated domain and are flagged in the CSV. Model colors: MF, charcoal, random contacts with ideal site entropy; R-S, orange, reciprocal contacts with ideal site entropy; R-C, teal, reciprocal contacts with conditional-neighbor entropy; U-S, purple, independently normalized contacts with ideal site entropy; U-C, green, independently normalized contacts with conditional-neighbor entropy. Unless an energy scan is specified, z = 6 and \u03b5/R = 100 K; R is the molar gas constant.",
     "data": [
       "free_energy_components_and_equilibrium.csv"
     ],

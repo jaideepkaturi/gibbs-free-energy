@@ -1,0 +1,191 @@
+[
+  {
+    "id": "01_contact_balance_and_dilute_limits",
+    "title": "Contact balance and dilute conditional behavior",
+    "caption": "R closure satisfies reciprocity and both marginals. U normalization fixes center fractions but generally violates neighbor balance and reciprocity. P_AB/x is a diagnostic ratio; for R only it equals C_B|A because reciprocity holds.",
+    "data": [
+      "free_energy_components_and_equilibrium.csv"
+    ],
+    "files": [
+      "figures/01_contact_balance_and_dilute_limits.pdf",
+      "figures/01_contact_balance_and_dilute_limits.svg",
+      "figures/01_contact_balance_and_dilute_limits.png"
+    ]
+  },
+  {
+    "id": "02_free_energy_and_convex_envelopes",
+    "title": "Homogeneous free energy and equilibrium convex envelopes",
+    "caption": "Solid: homogeneous g. Dashed: sampled globally convexified equilibrium g. Low-temperature censored gaps use the truncated numerical domain and are flagged in CSV. All functions share zero pure-component reference.",
+    "data": [
+      "free_energy_components_and_equilibrium.csv"
+    ],
+    "files": [
+      "figures/02_free_energy_and_convex_envelopes.pdf",
+      "figures/02_free_energy_and_convex_envelopes.svg",
+      "figures/02_free_energy_and_convex_envelopes.png"
+    ]
+  },
+  {
+    "id": "03_phase_diagrams_linear",
+    "title": "Global coexistence and local stability",
+    "caption": "Filled points: globally supported coexistence endpoints. Faint crosses: spinodals. Multiple gaps are retained. Censored and unrefined endpoints excluded; absence below the cutoff is not a claim of no coexistence.",
+    "data": [
+      "binodal.csv",
+      "spinodal.csv",
+      "phase_census.csv"
+    ],
+    "files": [
+      "figures/03_phase_diagrams_linear.pdf",
+      "figures/03_phase_diagrams_linear.svg",
+      "figures/03_phase_diagrams_linear.png"
+    ]
+  },
+  {
+    "id": "04_phase_diagrams_logit",
+    "title": "Dilute wings on the natural-logit axis",
+    "caption": "Same data and conventions as Figure 3. The composition domain is 10^-10 to 1\u221210^-10; all mirror compositions are explicitly exported.",
+    "data": [
+      "binodal.csv",
+      "spinodal.csv"
+    ],
+    "files": [
+      "figures/04_phase_diagrams_logit.pdf",
+      "figures/04_phase_diagrams_logit.svg",
+      "figures/04_phase_diagrams_logit.png"
+    ]
+  },
+  {
+    "id": "05_reduced_energy_temperature",
+    "title": "Dimensionless temperature comparison",
+    "caption": "Common energy calibration \u03b5/R=100 K makes T=100r K. Comparing at equal r holds the contact-energy scale fixed.",
+    "data": [
+      "binodal.csv",
+      "spinodal.csv"
+    ],
+    "files": [
+      "figures/05_reduced_energy_temperature.pdf",
+      "figures/05_reduced_energy_temperature.svg",
+      "figures/05_reduced_energy_temperature.png"
+    ]
+  },
+  {
+    "id": "06_each_model_critical_scaling",
+    "title": "Comparison relative to each highest ordinary critical temperature",
+    "caption": "Tc uses the highest globally supported ordinary critical candidate. R-S and U-C have two mirrored off-center critical compositions, and other transitions; scaling does not remove topology differences.",
+    "data": [
+      "binodal.csv",
+      "critical_and_triple_events.csv"
+    ],
+    "files": [
+      "figures/06_each_model_critical_scaling.pdf",
+      "figures/06_each_model_critical_scaling.svg",
+      "figures/06_each_model_critical_scaling.png"
+    ]
+  },
+  {
+    "id": "07_epsilon_temperature_scaling",
+    "title": "Changing the energy scale multiplies physical temperature",
+    "caption": "\u03b5/R=50,100,200 K; all dimensionless parameters fixed. Marker sets show exact temperature-axis scaling. Right panel is their common dimensionless curve; this property follows from F(x,r) and is conditional on the chosen model form.",
+    "data": [
+      "epsilon_temperature_scaling.csv"
+    ],
+    "files": [
+      "figures/07_epsilon_temperature_scaling.pdf",
+      "figures/07_epsilon_temperature_scaling.svg",
+      "figures/07_epsilon_temperature_scaling.png"
+    ]
+  },
+  {
+    "id": "08_thermodynamic_components",
+    "title": "Thermodynamic components and lever-rule phase averages",
+    "caption": "h=g\u2212Tg_T and s=\u2212g_T include total contact response. Solid: homogeneous; dashed: lever-rule equilibrium on each gap. These quantities obey g=h\u2212Ts by construction and may differ from the formula components.",
+    "data": [
+      "free_energy_components_and_equilibrium.csv"
+    ],
+    "files": [
+      "figures/08_thermodynamic_components.pdf",
+      "figures/08_thermodynamic_components.svg",
+      "figures/08_thermodynamic_components.png"
+    ]
+  },
+  {
+    "id": "09_formula_thermodynamic_consistency",
+    "title": "Contact components and thermodynamic derivatives",
+    "caption": "Nonzero discrepancies quantify failure of cancellation between temperature-dependent contact energy and combinatorial entropy. MF cancels exactly; these discrepancies are consequences of the specified free energies, not numerical error.",
+    "data": [
+      "free_energy_components_and_equilibrium.csv"
+    ],
+    "files": [
+      "figures/09_formula_thermodynamic_consistency.pdf",
+      "figures/09_formula_thermodynamic_consistency.svg",
+      "figures/09_formula_thermodynamic_consistency.png"
+    ]
+  },
+  {
+    "id": "10_binodal_slopes",
+    "title": "Coexistence slopes across composition regimes",
+    "caption": "Slopes come from differentiating both common-tangent equations: s_r=\u0394F_r/\u0394x, dx/dr=(s_r\u2212F_xr)/F_xx. Values at exact critical/triple events are excluded; each smooth branch is treated separately. Right view is limited to \u00b1150 K for readable central structure; full data are in CSV.",
+    "data": [
+      "binodal.csv"
+    ],
+    "files": [
+      "figures/10_binodal_slopes.pdf",
+      "figures/10_binodal_slopes.svg",
+      "figures/10_binodal_slopes.png"
+    ]
+  },
+  {
+    "id": "11_dilute_wings_and_asymptote",
+    "title": "Dilute coexistence wings and the mean-field logarithmic limit",
+    "caption": "Only resolved endpoints x<0.02. Dashed MF asymptote follows the stated regular-solution model. No shared low-temperature asymptote is imposed on the other four free energies. Domain-censored intervals are documented in phase_census.csv.",
+    "data": [
+      "binodal.csv",
+      "phase_census.csv"
+    ],
+    "files": [
+      "figures/11_dilute_wings_and_asymptote.pdf",
+      "figures/11_dilute_wings_and_asymptote.svg",
+      "figures/11_dilute_wings_and_asymptote.png"
+    ]
+  },
+  {
+    "id": "12_reentrance_and_offcenter_criticality",
+    "title": "Reentrant gaps and off-center criticality",
+    "caption": "Stars denote ordinary critical candidates; diamonds mark local center thresholds or three-phase events from the event CSV. Center curvature zeros with negative fourth derivative are not reported as ordinary critical temperatures.",
+    "data": [
+      "binodal.csv",
+      "critical_and_triple_events.csv"
+    ],
+    "files": [
+      "figures/12_reentrance_and_offcenter_criticality.pdf",
+      "figures/12_reentrance_and_offcenter_criticality.svg",
+      "figures/12_reentrance_and_offcenter_criticality.png"
+    ]
+  },
+  {
+    "id": "13_pairwise_model_comparisons",
+    "title": "Pairwise comparisons isolate the entropy and contact-renormalization effects",
+    "caption": "R-S versus R-C and U-S versus U-C vary the entropy expression at fixed contact closure. R versus U comparisons hold the entropy label fixed. These controls apply only to the explicit equations in this package.",
+    "data": [
+      "binodal.csv"
+    ],
+    "files": [
+      "figures/13_pairwise_model_comparisons.pdf",
+      "figures/13_pairwise_model_comparisons.svg",
+      "figures/13_pairwise_model_comparisons.png"
+    ]
+  },
+  {
+    "id": "14_components_low_and_high_temperature",
+    "title": "Components below and above all upper critical temperatures",
+    "caption": "At 40 K all five functions lie below their upper critical temperatures, with distinct possible phase topologies. At 330 K all are above them. Solid: homogeneous thermodynamic components; dashed: lever-rule equilibrium. Censored low-temperature intervals remain truncated-domain approximations, explicitly flagged in the CSV. These are total derivative h and s, not the inserted formula ingredients.",
+    "data": [
+      "free_energy_components_and_equilibrium.csv"
+    ],
+    "files": [
+      "figures/14_components_low_and_high_temperature.pdf",
+      "figures/14_components_low_and_high_temperature.svg",
+      "figures/14_components_low_and_high_temperature.png"
+    ]
+  }
+]

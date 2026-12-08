@@ -38,3 +38,8 @@ The current Eric-facing edition is `for-eric/`, packaged as `deliverables/eric-s
 ## Completed undergraduate learning edition
 
 `for-undergrads/` contains the 64-page illustrated learning guide, 24 editable lessons, standalone and chapter HTML, the exact research plots/data, and the offline explorer. It preserves all 69 mathematical lines across 30 research equation groups and adds 30 teaching derivation groups, eight schematics, eight guided experiments and 12 solved exercises. All 82 learning checks pass, every PDF page and schematic has been reviewed, and offline browser checks pass. The complete package is `deliverables/for-undergrads.zip`. Read `for-undergrads/CONTINUE_HERE.md` before continuing. No scientific model change was made.
+
+
+## Completed self-contained report revision, 8 December 2026
+
+Current release: `for-eric/` and `deliverables/eric-science-v3.zip`. Full symbol definitions and units now accompany all equations and figures. All 25 PDF pages and offline browser rendering were checked. The model equations, numerical CSVs, engine and widget are unchanged; see `for-eric/reproducibility/release_validation.json`.

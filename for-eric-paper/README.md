@@ -1,6 +1,6 @@
 # Binary-mixture phase equilibria
 
-Five-model comparison of contact renormalization and entropy choice. Equation set WM-1; 7 December 2026.
+Five-model comparison of contact renormalization and entropy choice. Equation set WM-1; 8 December 2026.
 
 ## Contents
 
@@ -53,4 +53,10 @@ The report's equations are embedded vector graphics, with editable LaTeX in `rep
 
 Figure filenames follow this reading order. The earlier v1 order has been revised, with no changes to any numerical CSV file. Appendix A retains numerical evaluation formulas and independent benchmarks.
 
-This edition has 19 pages, 30 numbered equation groups and 69 rendered mathematical lines. All 14 figure families are supplied in three formats (42 files).
+This edition has 25 pages, 30 numbered equation groups and 69 rendered mathematical lines. All 14 figure families are supplied in three formats (42 files).
+
+## Self-contained paper revision (v3)
+
+The paper now defines every symbol beside its equation group and includes a nomenclature table, a full model key, and independent captions for all 14 figures. Axes have explicit quantities and units; panels have letters; legends distinguish model, temperature, equilibrium state and event type. Figure 1 covers all three plotted temperatures. Figure 12 distinguishes ordinary critical points, local center thresholds and three-phase events, plotting all three triple compositions.
+
+The PDF, standalone HTML, editable LaTeX and Markdown manuscripts contain the same scientific content. Captions are also supplied beside the separate figures and together in `figures/FIGURE_CAPTIONS.md`. All eight CSVs, 69 mathematical lines, numerical engine and widget are unchanged from v2.

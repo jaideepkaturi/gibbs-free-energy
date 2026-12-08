@@ -27,3 +27,8 @@ This GitHub copy omits all original source photographs, including copies inside 
 ## Reproducibility and scientific scope
 
 See the README in each edition for its rebuild and validation commands. The explicit definitions distinguish contact-energy and entropy terms from their full-temperature-derivative thermodynamic components; all coexistence gaps and off-center critical points are retained. Use only research material explicitly supplied or approved by Jaideep. No new literature, experimental fit or physical parameterization is introduced by this upload.
+
+
+## Current Eric report: v3 (8 December 2026)
+
+The [25-page paper](for-eric/report/binary_mixture_report.pdf) now defines all symbols and units beside its equations, with a model key and complete panel-by-panel captions. Standalone figures have explicit labels, legends and event markers. [Complete v3 package](deliverables/eric-science-v3.zip). Model equations and numerical data are unchanged. The previous v2 release remains in `deliverables/eric-science-v2.zip`.

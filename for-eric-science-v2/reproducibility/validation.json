@@ -1,0 +1,717 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Taylor algebra log/exp/inverse through fourth derivative",
+      "max_absolute_error": 4.547473508864641e-13,
+      "tolerance": 1e-10,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "First x and r derivatives versus independent complex step",
+      "max_absolute_error": 7.703413857918222e-15,
+      "tolerance": 2e-12,
+      "passed": true,
+      "detail": "120 model/parameter combinations; relative error scaled by max(1,abs(reference))."
+    },
+    {
+      "name": "Third x derivative versus centered difference of analytic second derivative",
+      "max_absolute_error": 1.6475691274465651e-06,
+      "tolerance": 0.0001,
+      "passed": true,
+      "detail": "Finite-difference error dominates at x=0.01."
+    },
+    {
+      "name": "Contact normalization",
+      "max_absolute_error": 4.440892098500626e-16,
+      "tolerance": 5e-15,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Renormalized contact bulk marginals",
+      "max_absolute_error": 4.440892098500626e-16,
+      "tolerance": 5e-15,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Renormalized contact reciprocity",
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-15,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Renormalized contact odds identity",
+      "max_absolute_error": 7.771561172376096e-16,
+      "tolerance": 5e-14,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Thermodynamic identity F=H_thermo\u2212r*S_thermo",
+      "max_absolute_error": 2.7755575615628914e-17,
+      "tolerance": 3e-15,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Composition symmetry",
+      "max_absolute_error": 4.9509023224501345e-15,
+      "tolerance": 1e-13,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF binodal at x=0.1: r=4.8/ln9",
+      "max_absolute_error": 8.881784197001252e-16,
+      "tolerance": 1e-13,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF spinodal at x=0.1: r=12*x*(1-x)=1.08",
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-13,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF critical r=3",
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF critical free energy benchmark J/mol",
+      "max_absolute_error": 6.917844075360335e-11,
+      "tolerance": 2e-09,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF critical enthalpy benchmark J/mol",
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-09,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF critical entropy benchmark J/mol/K",
+      "max_absolute_error": 0.0,
+      "tolerance": 2e-13,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-C center critical r=z/2\u22121=2",
+      "max_absolute_error": 2.220446049250313e-15,
+      "tolerance": 1e-12,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S independently derived off-center critical Fxx/Fxxx",
+      "max_absolute_error": 2.6645352591003757e-15,
+      "tolerance": 1e-10,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF, r=1: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF, r=2.99: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=0.4: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=1.63: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=1.637: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-C, r=1: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-C, r=1.99: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-S, r=0.4: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-S, r=2.2: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-C, r=1.7: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-C, r=2: hull gap-count refinement",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Tangent endpoint stability under 2x grid refinement",
+      "max_absolute_error": 8.553944219613641e-10,
+      "tolerance": 3e-07,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Resolved tangent residuals in refinement cases",
+      "max_absolute_error": 1.1249273734748044e-10,
+      "tolerance": 2e-07,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Global sampled supporting-tangent violation",
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-09,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=0.4: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=0.5: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=1.63: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "R-S, r=1.64: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-S, r=0.4: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-S, r=0.5: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-S, r=2.23: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-C, r=1.6: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-C, r=1.7: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "U-C, r=2.01: expected multi-gap topology",
+      "max_absolute_error": 0.0,
+      "tolerance": 0.0,
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "MF dilute asymptote at x=1e-10",
+      "max_absolute_error": 1.956570461203455e-10,
+      "tolerance": 1e-08,
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "refinement_cases": [
+    {
+      "model": "MF",
+      "r": 1.0,
+      "coarse_gaps": [
+        {
+          "x_a": 0.0025492357736855284,
+          "x_b": 0.9974507642263144,
+          "slope_F": -3.8359491246180035e-17,
+          "tangent_residual": 2.5718814680057453e-14,
+          "support_min": 3.3340631050773895e-07,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.0025492357736855284,
+          "x_b": 0.9974507642263144,
+          "slope_F": -3.8359491246180035e-17,
+          "tangent_residual": 2.5718814680057453e-14,
+          "support_min": 2.1044938541131541e-07,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "MF",
+      "r": 2.99,
+      "coarse_gaps": [
+        {
+          "x_a": 0.450066704594243,
+          "x_b": 0.5499332954302332,
+          "slope_F": 2.2234122849922123e-15,
+          "tangent_residual": 1.7844944775471786e-11,
+          "support_min": 6.187754753028685e-10,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.450066704594243,
+          "x_b": 0.5499332954302332,
+          "slope_F": 2.2234122849922123e-15,
+          "tangent_residual": 1.7844944775471786e-11,
+          "support_min": 6.187754753028685e-10,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "R-S",
+      "r": 0.4,
+      "coarse_gaps": [
+        {
+          "x_a": 2.243564109570698e-07,
+          "x_b": 0.2995166215466204,
+          "slope_F": -0.1244114116366723,
+          "tangent_residual": 1.8041124150158794e-16,
+          "support_min": 8.115196685076476e-13,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.7004833784533796,
+          "x_b": 0.9999997756435891,
+          "slope_F": 0.12441141163667235,
+          "tangent_residual": 1.1249236264720963e-10,
+          "support_min": 8.115097656866425e-13,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 2.243564109570698e-07,
+          "x_b": 0.2995166215466199,
+          "slope_F": -0.12441141163667223,
+          "tangent_residual": 3.7470027081099033e-16,
+          "support_min": 1.8790946257563994e-12,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.7004833784533798,
+          "x_b": 0.9999997756435891,
+          "slope_F": 0.12441141163667226,
+          "tangent_residual": 1.1249273734748044e-10,
+          "support_min": 1.8790651340147048e-12,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "R-S",
+      "r": 1.63,
+      "coarse_gaps": [
+        {
+          "x_a": 0.21091097163991343,
+          "x_b": 0.43494521028542743,
+          "slope_F": -0.0013332952859469005,
+          "tangent_residual": 4.79697837441756e-11,
+          "support_min": 6.372430361167858e-11,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.565054789788904,
+          "x_b": 0.7890890283988088,
+          "slope_F": 0.0013332952859482089,
+          "tangent_residual": 5.0245764797104964e-11,
+          "support_min": 6.37241648338005e-11,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.21091097245575702,
+          "x_b": 0.4349452101243622,
+          "slope_F": -0.001333295285948857,
+          "tangent_residual": 2.4449626351286113e-14,
+          "support_min": 6.372455341185912e-11,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.5650547898733175,
+          "x_b": 0.7890890275434144,
+          "slope_F": 0.0013332952859479085,
+          "tangent_residual": 7.146280095460256e-14,
+          "support_min": 6.372412320043708e-11,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "R-S",
+      "r": 1.637,
+      "coarse_gaps": [
+        {
+          "x_a": 0.27388299232197505,
+          "x_b": 0.32378483926919555,
+          "slope_F": -0.0037365343350839694,
+          "tangent_residual": 6.357974476761674e-12,
+          "support_min": 1.5740186931623157e-13,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.676215167452605,
+          "x_b": 0.7261170136925266,
+          "slope_F": 0.0037365343350720614,
+          "tangent_residual": 2.0202151149867342e-11,
+          "support_min": 1.5717982471130654e-13,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.27388299232197505,
+          "x_b": 0.32378483926919555,
+          "slope_F": -0.0037365343350839694,
+          "tangent_residual": 6.357974476761674e-12,
+          "support_min": 1.5740186931623157e-13,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.676215167452605,
+          "x_b": 0.7261170136925266,
+          "slope_F": 0.0037365343350720614,
+          "tangent_residual": 2.0202151149867342e-11,
+          "support_min": 1.5717982471130654e-13,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "R-C",
+      "r": 1.0,
+      "coarse_gaps": [
+        {
+          "x_a": 0.003041886115479566,
+          "x_b": 0.9969581138845204,
+          "slope_F": 5.236025212720171e-17,
+          "tangent_residual": 1.515139338702933e-14,
+          "support_min": 4.854804746198815e-07,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.003041886115479566,
+          "x_b": 0.9969581138845204,
+          "slope_F": 5.236025212720171e-17,
+          "tangent_residual": 1.515139338702933e-14,
+          "support_min": 2.158657700160327e-08,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "R-C",
+      "r": 1.99,
+      "coarse_gaps": [
+        {
+          "x_a": 0.40026755128480046,
+          "x_b": 0.5997324487464183,
+          "slope_F": 0.0,
+          "tangent_residual": 2.968625345545206e-12,
+          "support_min": 2.335475368653306e-09,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.40026755122745905,
+          "x_b": 0.5997324487754602,
+          "slope_F": 1.1132014086418207e-15,
+          "tangent_residual": 8.981704269217516e-14,
+          "support_min": 3.8569814009292713e-11,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "U-S",
+      "r": 0.4,
+      "coarse_gaps": [
+        {
+          "x_a": 0.0002366746044785031,
+          "x_b": 0.3977766593265853,
+          "slope_F": -0.1104209139578811,
+          "tangent_residual": 2.3592239273284576e-16,
+          "support_min": 1.428031630446025e-09,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.602223340673415,
+          "x_b": 0.9997633253955216,
+          "slope_F": 0.11042091395788119,
+          "tangent_residual": 1.613570388414587e-13,
+          "support_min": 1.428031630446025e-09,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.00023667460447850268,
+          "x_b": 0.397776659326585,
+          "slope_F": -0.11042091395788124,
+          "tangent_residual": 9.853229343548264e-16,
+          "support_min": 3.3241275027983287e-10,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.6022233406734149,
+          "x_b": 0.9997633253955216,
+          "slope_F": 0.11042091395788121,
+          "tangent_residual": 1.6132928326584306e-13,
+          "support_min": 3.324127543320385e-10,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "U-S",
+      "r": 2.2,
+      "coarse_gaps": [
+        {
+          "x_a": 0.42007070558575005,
+          "x_b": 0.5799292944142398,
+          "slope_F": -1.389006412181332e-15,
+          "tangent_residual": 7.771561172376096e-16,
+          "support_min": 4.913370599268774e-09,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.4200707055860935,
+          "x_b": 0.5799292944145351,
+          "slope_F": -1.3890064121817502e-15,
+          "tangent_residual": 3.824841082973695e-14,
+          "support_min": 1.0372791514612345e-10,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "U-C",
+      "r": 1.7,
+      "coarse_gaps": [
+        {
+          "x_a": 0.02565920024886401,
+          "x_b": 0.45634846920002436,
+          "slope_F": -0.04291674215519454,
+          "tangent_residual": 9.506284648352903e-16,
+          "support_min": 2.611477209479851e-08,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.5436515307999756,
+          "x_b": 0.974340799751136,
+          "slope_F": 0.04291674215519412,
+          "tangent_residual": 5.342948306008566e-16,
+          "support_min": 2.6114771643770407e-08,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.02565920024886413,
+          "x_b": 0.4563484692000249,
+          "slope_F": -0.042916742155194525,
+          "tangent_residual": 2.157996004115148e-15,
+          "support_min": 5.625125656938401e-09,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.5436515307999761,
+          "x_b": 0.974340799751136,
+          "slope_F": 0.042916742155194164,
+          "tangent_residual": 2.0122792321330962e-16,
+          "support_min": 5.62512547652716e-09,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    },
+    {
+      "model": "U-C",
+      "r": 2.0,
+      "coarse_gaps": [
+        {
+          "x_a": 0.14818887884713314,
+          "x_b": 0.16529984456652436,
+          "slope_F": -0.37675010422459304,
+          "tangent_residual": 2.4330482073509074e-11,
+          "support_min": 5.967309979482138e-12,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.8347001542858937,
+          "x_b": 0.8518111201538763,
+          "slope_F": 0.37675010422459154,
+          "tangent_residual": 3.2239100278275146e-11,
+          "support_min": 5.967532024087063e-12,
+          "censored": false,
+          "refined": true
+        }
+      ],
+      "fine_gaps": [
+        {
+          "x_a": 0.14818887884713314,
+          "x_b": 0.16529984456652436,
+          "slope_F": -0.37675010422459304,
+          "tangent_residual": 2.4330482073509074e-11,
+          "support_min": 5.967309979482138e-12,
+          "censored": false,
+          "refined": true
+        },
+        {
+          "x_a": 0.8347001542858937,
+          "x_b": 0.8518111201538763,
+          "slope_F": 0.37675010422459154,
+          "tangent_residual": 3.2239100278275146e-11,
+          "support_min": 5.967532024087063e-12,
+          "censored": false,
+          "refined": true
+        }
+      ]
+    }
+  ],
+  "mf_dilute_asymptote": {
+    "x": [
+      0.001,
+      1e-06,
+      1e-10
+    ],
+    "relative_errors": [
+      0.00185543147760181,
+      1.927617689578831e-06,
+      1.956570461203455e-10
+    ]
+  },
+  "rs_analytic_offcenter_critical": {
+    "r": 1.6374308157841138,
+    "x": 0.29758542963575957,
+    "F_xxxx": 9.794216786974602
+  },
+  "limitations": [
+    "Checks establish mathematical/numerical consistency of the specified functions and their numerical implementation.",
+    "Global support is checked on a finite mirrored grid; tails below x=1e-10 and gaps narrower than the detection grid remain unresolved.",
+    "No claim of third-law behavior or physical low-temperature validity is made."
+  ]
+}
