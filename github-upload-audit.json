@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-08",
+  "source_project": "/Users/jaideepkaturi/projects/gibbs-free-energy",
+  "unique_source_photos": 9,
+  "excluded": [
+    {
+      "file": ".DS_Store",
+      "reason": "temporary/cache file"
+    },
+    {
+      "file": "data/.DS_Store",
+      "reason": "temporary/cache file"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip!gibbs-handoff/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "for-eric/.DS_Store",
+      "reason": "temporary/cache file"
+    },
+    {
+      "file": "for-eric-science-v1/.DS_Store",
+      "reason": "temporary/cache file"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "handoff-original.zip!gibbs-handoff/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "history/handoff-original.zip!gibbs-handoff/sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_6414.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_6415.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_6416.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "reason": "source photo"
+    },
+    {
+      "file": "sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "reason": "source photo"
+    }
+  ],
+  "sanitized_archives": [
+    {
+      "file": "deliverables/eric-research-v1/history/handoff-original.zip",
+      "removed_entries": 9,
+      "original_bytes": 3559444,
+      "upload_bytes": 22167
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip!eric-research-v1/history/handoff-original.zip",
+      "removed_entries": 9,
+      "original_bytes": 3559444,
+      "upload_bytes": 22167
+    },
+    {
+      "file": "deliverables/eric-research-v1.zip",
+      "removed_entries": 9,
+      "original_bytes": 32818647,
+      "upload_bytes": 25742793
+    },
+    {
+      "file": "handoff-original.zip",
+      "removed_entries": 9,
+      "original_bytes": 3559444,
+      "upload_bytes": 22167
+    },
+    {
+      "file": "history/handoff-original.zip",
+      "removed_entries": 9,
+      "original_bytes": 3559444,
+      "upload_bytes": 22167
+    }
+  ],
+  "modified_upload_copies": [
+    "README.md",
+    "deliverables/eric-research-v1/README.md",
+    "deliverables/eric-research-v1/history/handoff-original.zip",
+    "deliverables/eric-research-v1.zip",
+    "handoff-original.zip",
+    "history/handoff-original.zip"
+  ],
+  "local_originals_modified": false
+}

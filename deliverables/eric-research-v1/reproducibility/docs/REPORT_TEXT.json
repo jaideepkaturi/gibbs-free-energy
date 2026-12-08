@@ -1,0 +1,106 @@
+{
+  "title": "Local composition, entropy and phase equilibrium",
+  "subtitle": "Five explicit working models for Eric's requested comparisons",
+  "version": "Research report WM-1 | 7 December 2026",
+  "status": "Working interpretations authorized by Jaideep; model terminology has not been confirmed by Eric.",
+  "sections": [
+    {"title":"Purpose, scope and interpretation status","paragraphs":[
+      "This report turns the photographed local-composition model and Eric's plotting request into five explicit, reproducible scalar free-energy models. Its purpose is to compare how contact renormalization and the chosen entropy expression alter homogeneous free energies, global phase equilibria, critical behavior and dilute limits. The accompanying data files and offline explorer use the same working definitions.",
+      "The source material does not uniquely define the terms single entropy, corrected entropy or NRTL for this comparison. Jaideep authorized best-guess definitions on 7 December 2026, provided they are stated explicitly. WM-1 is that declared interpretation. Results are conditional mathematical predictions of these equations, not confirmation that they are the equations Eric intended or a validated description of an experimental material.",
+      "The five labels are MF (mean field), R-S (renormalized contacts with single-site ideal entropy), R-C (renormalized contacts with conditional neighbor entropy), U-S and U-C (the photographed unbalanced two-fluid construction with the respective entropies). U is called the two-fluid NRTL interpretation throughout. It is not presented as the canonical published NRTL excess-Gibbs model. No undocumented nonrandomness parameter is introduced.",
+      "Only the supplied model photographs, Eric's photographed email and independently derived mathematics are used as research inputs. The literature discussed inside the photographs was not independently consulted. The references section identifies the actual sources used, rather than importing unverified literature claims."
+    ]},
+    {"title":"Background and scientific questions","paragraphs":[
+      "In a randomly mixed equal-size binary system, the probability of finding species i next to species j is the bulk fraction of i. Energetic preferences change local neighbor populations. A local-composition approximation must distinguish normalization of each neighbor distribution from conservation of the bulk composition and reciprocity of physical A-B contacts.",
+      "The photographed model introduces availability corrections to restore the appropriate bulk marginals. It contrasts this construction with a separately normalized two-fluid approximation. It also replaces the bulk ideal entropy with a conditional local-neighbor expression. Those two operations are logically distinct: a balanced contact population does not automatically minimize whichever free-energy function is subsequently assigned to it.",
+      "Eric's central question is how renormalization changes phase-boundary values and slopes across composition regimes. His email also requests five variants, linear and logit composition views, dilute wings, absolute and scaled temperatures, critical-temperature comparisons, energy/entropy decompositions, machine-readable data and a secondary look toward zero temperature. Here both coexistence boundaries and spinodals are included, with their different physical meanings stated."
+    ]},
+    {"title":"Notation, units and reference state","paragraphs":[
+      "x is the mole fraction of A, and 1-x that of B. Equal molecular sizes allow mole, volume and site fractions to coincide in this working example. C(i|j) means the probability of neighbor i conditioned on center j; the second index labels the column. P_ij is the probability of an oriented contact. All logarithms are natural. Endpoint terms use the continuous convention 0 ln 0=0.",
+      "epsilon is the positive unlike-contact energy in joules per mole of contacts. Like-contact energies are explicitly chosen to be zero. z is the number of contacts per site; the default z=6 is an illustrative cube-based choice motivated by the photographed discussion, not a measured parameter. The factor z/2 prevents double counting physical bonds. Self-contact terms have not been discarded from an arbitrary interaction matrix: zero is the specified like-contact reference of this symmetric example.",
+      "The scalar g is a mixing free energy per mole of sites or molecules. Pure-component mixing references are zero. We use Gibbs notation for the equal-size incompressible comparison, with no modeled excess mixing volume or pressure dependence. Under other constraints the appropriate Helmholtz/internal-energy interpretation would need to be specified. No claim about a full pressure-dependent equation of state is made.",
+      "The default contact energy is chosen so that the mean-field critical temperature is 300 K. The same physical epsilon and z are used for all five variants. A separate normalization by each model's upper ordinary critical temperature is a presentation choice, not a recalibration of its interaction energy."
+    ],"equations":[
+      ["E1","x_A=x; x_B=1-x; P_ij=x_j C(i|j)"],
+      ["E2","R=8.31446261815324 J mol^-1 K^-1\nr=RT/epsilon; b=1/r; w=exp(-1/r); F=g/epsilon"],
+      ["E3","z=6; epsilon=100 R=831.446261815324 J/mol contacts\nOmega=z epsilon; T_c,MF=Omega/(2R)=300 K"],
+      ["E4","L=x ln(x)+(1-x) ln(1-x)\nB=sum_ij P_ij ln(P_ij)\nJ=sum_j x_j sum_i C(i|j) ln[C(i|j)]=B-L"]
+    ]},
+    {"title":"Contact models and probability constraints","paragraphs":[
+      "For a reciprocal physical contact population, the conditional probabilities normalize, both marginals of P equal the bulk fractions, and P is symmetric. In the binary case these constraints leave one independent unlike-contact variable q. The random limit is q=x(1-x). The total oriented unlike weight is 2q, which is why a factor-of-two convention must accompany any contact energy.",
+      "WM-1 chooses the symmetric Boltzmann kernel with like weights one and unlike weight exp(-epsilon/RT). A multiplicative renormalization enforcing both marginals gives the binary odds relation below. The rationalized positive root is used; subtracting nearly equal quadratic roots would be inaccurate in dilute or weak-interaction limits. Algebraically equivalent stable formulas evaluate x-q and 1-x-q in the implementation.",
+      "The odds exponent is derived from this declared kernel. It is not asserted to resolve the different Delta and energy-counting conventions on photographed pages 7-8. That convention ambiguity is preserved as a source-to-interpretation distinction.",
+      "For the two-fluid interpretation, each center's neighbor distribution is normalized using bulk availability directly. The columns normalize, but the other bulk marginal and A-B reciprocity generally fail away from the equimolar composition. These failures are diagnostics of the chosen approximation. They are not repaired secretly, since doing so would turn it into a different contact model."
+    ],"equations":[
+      ["E5","sum_i C(i|j)=1; sum_j x_j C(i|j)=x_i\nP_ij=P_ji"],
+      ["E6","P_AA=x-q; P_AB=P_BA=q; P_BB=1-x-q\n0 <= q <= min(x,1-x)"],
+      ["E7","q^2/[(x-q)(1-x-q)]=exp(-2/r)\nK=exp(2/r); D=sqrt[1+4(K-1)x(1-x)]\nq=2x(1-x)/(1+D); C(i|j)=P_ij/x_j"],
+      ["E8","C_U(A|A)=x/[x+(1-x)w]\nC_U(B|A)=(1-x)w/[x+(1-x)w]\nC_U(A|B)=xw/[1-x+xw]\nC_U(B|B)=(1-x)/[1-x+xw]\nP_U,ij=x_j C_U(i|j)"],
+      ["E9","delta_balance=P_AA+P_AB-x\ndelta_reciprocity=P_AB-P_BA"]
+    ]},
+    {"title":"The five complete free-energy definitions","paragraphs":[
+      "Single entropy is interpreted as the ideal one-site mixing entropy -R L. Corrected entropy is interpreted as the conditional neighbor entropy -R J visibly used in the source. This is the closest literal working interpretation of the photographed logarithms. It is not a statement that the entropy has been proved to count the correct configurations of a z=6 lattice.",
+      "The four local-composition potentials combine the same contact-energy rule with one of those two entropy choices. Mean field uses random contacts and ideal entropy. All five are symmetric under exchange of A and B. The table and formulas fully specify the equations used for every default result.",
+      "For balanced R contacts the conditional entropy can be written s_cond=s_ideal-R I with I=B-2L, the pair mutual information. For U contacts J=B-L still holds because the center marginal is x, but I=B-2L is not the corresponding mutual information of a balanced pair population. This distinction matters when interpreting the entropy correction.",
+      "An alternative pair-counting entropy, s_pair/R=-(z/2)B+(z-1)L, would make the chosen R contact closure stationary for the corresponding energy. It is a plausible alternative reading of corrected entropy, but it is not substituted into WM-1. A comparison using that alternative requires a separately named definition/version."
+    ],"equations":[
+      ["E10","h_form=(z epsilon/2)(P_AB+P_BA)\ns_form,S=-R L; s_form,C=-R J\ng=h_form-T s_form"],
+      ["E11","F_MF=z x(1-x)+r L\nF_R-S=z q+r L\nF_R-C=z q+r J_R\nF_U-S=(z/2)(P_U,AB+P_U,BA)+r L\nF_U-C=(z/2)(P_U,AB+P_U,BA)+r J_U"],
+      ["E12","I_R=B_R-2L >= 0\ns_cond,R=s_ideal-R I_R\ns_pair/R=-(z/2)B+(z-1)L  [alternative, not WM-1]"]
+    ]},
+    {"title":"Thermodynamic consistency and reported components","paragraphs":[
+      "The symbols h_form and s_form identify the algebraic ingredients assigned to the free-energy expression. Because the contact probabilities depend on temperature, those ingredients need not equal the thermodynamic enthalpy and entropy obtained by differentiation. Reporting them as interchangeable would conceal a central limitation of the working construction.",
+      "All phase equilibria use g. Thermodynamic entropy and enthalpy are obtained from total derivatives of that same g at fixed composition, epsilon and z. The derivative includes the temperature response of the contact closure. The report and CSVs retain both sets of components, label them distinctly and show their discrepancies. Each pair reconstructs g algebraically, but only h_th and s_th follow the stated thermodynamic derivative definition.",
+      "The R-C contact odds imply that the derivative of F with respect to q, at fixed composition and r, is z-2. Thus the default z=6 contact closure is not stationary for this particular conditional entropy. At z=2 the mismatch vanishes for R-C, but its finite positive demixing critical temperature also disappears. The default choice is retained as a literal source-motivated hypothesis; its inconsistency with a variational contact interpretation is reported rather than suppressed.",
+      "This distinction does not prevent calculation of the convex envelope of the explicit scalar free energy. It limits physical interpretation of contact energy and combinatorial entropy as a temperature-independent microscopic Hamiltonian model. All numerical claims here are conditional on the scalar functions in E11."
+    ],"equations":[
+      ["E13","s_th=-(partial g/partial T)_x,epsilon,z=-R F_r\nh_th=g+T s_th=epsilon(F-r F_r)"],
+      ["E14","F=H+r J; H=h_form/epsilon\n(s_th-s_form)/R=-H_r-r J_r\n(h_th-h_form)/epsilon=-r H_r-r^2 J_r"],
+      ["E15","(partial F_R-C/partial q)_x,r\n = z+r ln[q^2/((x-q)(1-x-q))]=z-2\n(partial F_R-S/partial q)_x,r=z"]
+    ]},
+    {"title":"Equilibrium, stability and temperature scaling","paragraphs":[
+      "A spinodal is a local loss of convexity of homogeneous g. A coexistence boundary is determined by a globally supporting common tangent. These are different constructions. The calculations allow multiple disconnected coexistence intervals and off-center critical points; a symmetric free energy need not have only one symmetric tie line.",
+      "Ordinary critical points require simultaneous vanishing of the second and third composition derivatives with positive fourth derivative, together with consistency with the global phase diagram. A zero of the equimolar curvature with a negative quartic term is a stability threshold, not an ordinary critical temperature. Such thresholds occur in the working single-entropy and two-fluid variants.",
+      "Inside a coexistence interval, equilibrium free energy and thermodynamic components use a lever rule between the endpoint phases. At a triple degeneracy the equilibrium phase fractions are not unique without additional constraints. The supplied tables represent the chosen tie-line decomposition; the report identifies triple events separately.",
+      "Natural-log logit coordinates expose both dilute wings. Slopes in x and logit are different quantities and are labeled separately. The primary comparison keeps epsilon fixed. Since epsilon is the only dimensional energy scale in WM-1, changing it at fixed z scales every temperature multiplicatively. Each model's own critical normalization is displayed separately where an upper ordinary critical point has been identified."
+    ],"equations":[
+      ["E16","mu_A=g+(1-x)g_x; mu_B=g-x g_x\nspinodal: g_xx=0\nordinary critical: g_xx=g_xxx=0, g_xxxx>0"],
+      ["E17","g_x(a)=g_x(b)=[g(b)-g(a)]/(b-a)\ng(x) >= g(a)+g_x(a)(x-a), 0<=x<=1"],
+      ["E18","lambda=(b-xbar)/(b-a)\ng_eq=lambda g(a)+(1-lambda)g(b)\nh_eq=lambda h_th(a)+(1-lambda)h_th(b)\ns_eq=lambda s_th(a)+(1-lambda)s_th(b)"],
+      ["E19","u=ln[x/(1-x)]; dx/du=x(1-x)\ndT/du=x(1-x)dT/dx\nT=(epsilon/R)r; t_reduced=(T-T_c)/T_c"]
+    ]},
+    {"title":"Analytic checks and interpretable limits","paragraphs":[
+      "The mean-field model gives an independent analytic coexistence and spinodal benchmark. Near its ordinary critical point the order parameter 1-2x follows the usual square-root expansion of the stated regular-solution equation. This is a property of the test equation, not an experimental critical exponent claim.",
+      "At fixed positive r and x approaching zero, reciprocal R contacts approach q/x=1. The strongly interacting and dilute limits need not commute. The two-fluid closure instead violates the bulk neighbor marginal in the wings. At very low r its dilute branch can become vastly smaller than any finite composition grid; a boundary reaching the numerical cutoff is censored, not zero solubility.",
+      "The R-S equimolar curvature roots are particularly misleading if interpreted without higher derivatives and a global hull. Both have negative quartic coefficient at z=6. Off-center ordinary critical points and triple transitions govern the global diagram. The following analytic relations independently check the computed critical classification."
+    ],"equations":[
+      ["E20","F_x,MF=z(1-2x)+r ln[x/(1-x)]\nF_xx,MF=-2z+r/[x(1-x)]\nr_c,MF=z/2\nr_spin,MF=2z x(1-x)\nr_bin,MF=z(1-2x)/ln[(1-x)/x]"],
+      ["E21","F_xx,R-S(1/2)=4r-2z exp(-1/r)\nF_xx,R-C(1/2)=exp(-1/r)(4r+4-2z)\nr_c,R-C=z/2-1  [ordinary for z>2]"],
+      ["E22","v=x(1-x); K=exp(2/r)\nR-S off-center critical: v=1/[2(K-1)]\nr[1-exp(-2/r)]=z/(3 sqrt(3))"],
+      ["E23","F_xx,U-S(1/2)=4r-16z w^2/(1+w)^3\nF_xx,U-C(1/2)\n =16w[r(1+w)-(z-2)w]/(1+w)^3"]
+    ]},
+    {"title":"Numerical methods and reproducibility","paragraphs":[
+      "The authoritative Python engine evaluates the five explicit functions and their derivatives using algebraic forward differentiation with truncated Taylor coefficients. It carries fourth-order composition derivatives and the first temperature derivative through the same contact formulas. Independent finite-difference, analytic mean-field and contact-identity checks test these results. Derivative coefficients satisfy a_n=f^(n)/n!, so fourth-order coefficients are multiplied by 24.",
+      "The composition grid combines a linear central region with logarithmic dilute tails and its mirror. At each temperature a lower convex hull brackets all candidate coexistence intervals. Endpoint refinement solves the two common-tangent conditions in bounded logit coordinates, avoiding the trivial a=b root. Each refined tangent is checked against the sampled full domain. A sampled support check and grid-refinement study are numerical evidence, not a formal proof over every real composition.",
+      "Spinodal roots are bracketed by sign changes of the analytic second derivative. Candidate critical points are solved from second and third derivatives and classified with the fourth derivative and the surrounding phase topology. Three-phase events solve equal free energies and slopes between the center phase and a symmetric pair. Critical candidates and central stability thresholds are kept in separate fields.",
+      "Boundary slopes are evaluated only on resolved branches; turning points, critical coalescence, triple events and censored dilute endpoints require separate treatment. Exported data retain branch identity, model version, parameters, solver status and residuals. The report figures are generated from these tables. The offline explorer recalculates the same scalar functions with an explicitly coarser hull grid, discloses that approximation and is checked against shared fixtures.",
+      "Run the reproduction script and tests from the included reproducibility folder using the recorded Python package versions. The HTML explorer requires no network connection or server. Exported configurations store parameters and WM-1 definition status; they make interactive comparisons traceable rather than turning slider positions into undocumented assumptions."
+    ],"equations":[
+      ["E24","f(t+delta)=sum_(n=0)^4 a_n delta^n + O(delta^5)\na_n=f^(n)(t)/n!\n(ab)_n=sum_(k=0)^n a_k b_(n-k)"],
+      ["E25","y=a/b: y_0=a_0/b_0\ny_n=[a_n-sum_(k=1)^n b_k y_(n-k)]/b_0\ny=exp(a): y_0=exp(a_0)\ny_n=(1/n)sum_(k=1)^n k a_k y_(n-k)"],
+      ["E26","y=ln(a): y_0=ln(a_0); y'=a'/a\nsqrt(a)=exp[ln(a)/2]"]
+    ]},
+    {"title":"Interpretation limits and next scientific decisions","paragraphs":[
+      "WM-1 deliberately resolves ambiguity by declared hypotheses. The most consequential decisions are the meaning of corrected entropy, the choice to interpret NRTL as the source's two-fluid closure, the coordination number, and the use of the same Boltzmann contact weights when swapping entropy formulas. Different answers produce different scientific models, not merely different plot styles.",
+      "The observed extra phase regions and derivative-component mismatches are useful diagnostics of these hypotheses. They must not be attributed to Eric's intended model until he confirms the equations. In particular, a central zero-curvature temperature is not enough to identify a critical point, and a dilute branch that leaves the grid is not evidence of exactly pure phases.",
+      "A next model revision should state whether corrected entropy means the conditional expression used here or a coordination-adjusted pair-counting entropy; whether the intended NRTL comparator is the published excess-Gibbs model; and whether its energy parameters are per contact or aggregate interaction energies. The present package supplies equations, data and tools for that review without hiding its assumptions.",
+      "No source was used to infer experimental validity at arbitrarily low temperature. Positive-temperature asymptotic diagnostics are mathematical limits of the chosen functions. The package neither establishes material-specific freezing behavior nor adds new low-temperature physics."
+    ]},
+    {"title":"References and provenance","paragraphs":[
+      "[S1] Eric B. Sirota / supplied local-composition model document, photographed pages 1-16, displayed date 12/7/26. Page 1: contact constraints and availability factors; pages 2-3: conditional entropy, energy counting and surface interpretation; pages 4-8: two-fluid critique and counting; pages 9-12: contact comparisons; pages 13-16: Boltzmann weights, local free energy and availability correction. Six original JPEG files are included in sources and mapped in SOURCE_MODEL.md.",
+      "[S2] Eric B. Sirota to Jaideep Katuri, email subject Things to plot/compute, displayed 3 October 2026, 3:58 PM. Three supplied photographs: IMG_6414.jpeg, IMG_6415.jpeg and IMG_6416.jpeg. This is the source of the five comparison labels and plot/data requirements.",
+      "[D1] WM-1 working definitions and independent mathematical derivations in this package, authorized by Jaideep in the present chat on 7 December 2026. These definitions are interpretations, not another primary research source.",
+      "The referenced earlier ChatGPT conversation did not expose its assistant derivations through the available retrieval interface. No inaccessible numerical claim from that chat is used as evidence. Original source photographs are preserved with hashes; the source-only handoff contains the recovery record. Published papers mentioned inside S1 are not cited here as independently consulted references."
+    ]}
+  ]
+}

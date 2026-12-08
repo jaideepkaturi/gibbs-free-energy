@@ -1,0 +1,43 @@
+PASS: 42/42 checks passed.
+PASS | Taylor algebra log/exp/inverse through fourth derivative | error 4.5474735e-13 | tolerance 1e-10
+PASS | First x and r derivatives versus independent complex step | error 7.7034139e-15 | tolerance 2e-12
+PASS | Third x derivative versus centered difference of analytic second derivative | error 1.6475691e-06 | tolerance 0.0001
+PASS | Contact normalization | error 4.4408921e-16 | tolerance 5e-15
+PASS | Renormalized contact bulk marginals | error 4.4408921e-16 | tolerance 5e-15
+PASS | Renormalized contact reciprocity | error 0 | tolerance 1e-15
+PASS | Renormalized contact odds identity | error 7.7715612e-16 | tolerance 5e-14
+PASS | Thermodynamic identity F=H_thermo−r*S_thermo | error 2.7755576e-17 | tolerance 3e-15
+PASS | Composition symmetry | error 4.9509023e-15 | tolerance 1e-13
+PASS | MF binodal at x=0.1: r=4.8/ln9 | error 8.8817842e-16 | tolerance 1e-13
+PASS | MF spinodal at x=0.1: r=12*x*(1-x)=1.08 | error 0 | tolerance 1e-13
+PASS | MF critical r=3 | error 0 | tolerance 1e-12
+PASS | MF critical free energy benchmark J/mol | error 6.9178441e-11 | tolerance 2e-09
+PASS | MF critical enthalpy benchmark J/mol | error 0 | tolerance 2e-09
+PASS | MF critical entropy benchmark J/mol/K | error 0 | tolerance 2e-13
+PASS | R-C center critical r=z/2−1=2 | error 2.220446e-15 | tolerance 1e-12
+PASS | R-S independently derived off-center critical Fxx/Fxxx | error 2.6645353e-15 | tolerance 1e-10
+PASS | MF, r=1: hull gap-count refinement | error 0 | tolerance 0
+PASS | MF, r=2.99: hull gap-count refinement | error 0 | tolerance 0
+PASS | R-S, r=0.4: hull gap-count refinement | error 0 | tolerance 0
+PASS | R-S, r=1.63: hull gap-count refinement | error 0 | tolerance 0
+PASS | R-S, r=1.637: hull gap-count refinement | error 0 | tolerance 0
+PASS | R-C, r=1: hull gap-count refinement | error 0 | tolerance 0
+PASS | R-C, r=1.99: hull gap-count refinement | error 0 | tolerance 0
+PASS | U-S, r=0.4: hull gap-count refinement | error 0 | tolerance 0
+PASS | U-S, r=2.2: hull gap-count refinement | error 0 | tolerance 0
+PASS | U-C, r=1.7: hull gap-count refinement | error 0 | tolerance 0
+PASS | U-C, r=2: hull gap-count refinement | error 0 | tolerance 0
+PASS | Tangent endpoint stability under 2x grid refinement | error 8.5539442e-10 | tolerance 3e-07
+PASS | Resolved tangent residuals in refinement cases | error 1.1249274e-10 | tolerance 2e-07
+PASS | Global sampled supporting-tangent violation | error 0 | tolerance 1e-09
+PASS | R-S, r=0.4: expected multi-gap topology | error 0 | tolerance 0
+PASS | R-S, r=0.5: expected multi-gap topology | error 0 | tolerance 0
+PASS | R-S, r=1.63: expected multi-gap topology | error 0 | tolerance 0
+PASS | R-S, r=1.64: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-S, r=0.4: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-S, r=0.5: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-S, r=2.23: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-C, r=1.6: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-C, r=1.7: expected multi-gap topology | error 0 | tolerance 0
+PASS | U-C, r=2.01: expected multi-gap topology | error 0 | tolerance 0
+PASS | MF dilute asymptote at x=1e-10 | error 1.9565705e-10 | tolerance 1e-08

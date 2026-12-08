@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "counts": {
+    "files": 2061,
+    "archives": 8,
+    "archive_entries": 916,
+    "embedded_media": 228,
+    "unique_raster_images": 50
+  },
+  "source_photo_hashes_checked": 9,
+  "loose_or_archived_photos_found": 0,
+  "embedded_source_photo_matches": 0,
+  "local_originals_retained": true,
+  "largest_file_bytes": 61849900
+}

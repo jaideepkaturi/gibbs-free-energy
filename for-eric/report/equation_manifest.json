@@ -1,0 +1,347 @@
+[
+  {
+    "group": "notation",
+    "file": "equations/notation_01.svg",
+    "latex": "x_A=x,\\quad x_B=y=1-x,\\qquad P_{ij}=x_j C_{i\\mid j}"
+  },
+  {
+    "group": "notation",
+    "file": "equations/notation_02.svg",
+    "latex": "r=\\frac{RT}{\\epsilon},\\quad b=\\frac{1}{r},\\quad w=e^{-1/r},\\quad F=\\frac{g}{\\epsilon}"
+  },
+  {
+    "group": "notation",
+    "file": "equations/notation_03.svg",
+    "latex": "L=x\\ln x+y\\ln y,\\quad B=\\sum_{ij}P_{ij}\\ln P_{ij},\\quad J=\\sum_{ij}P_{ij}\\ln C_{i\\mid j}=B-L"
+  },
+  {
+    "group": "parameters",
+    "file": "equations/parameters_01.svg",
+    "latex": "z=6,\\quad \\frac{\\epsilon}{R}=100\\ {\\rm K},\\quad \\epsilon=831.446261815324\\ {\\rm J\\ mol^{-1}}"
+  },
+  {
+    "group": "parameters",
+    "file": "equations/parameters_02.svg",
+    "latex": "\\Omega=z\\epsilon,\\qquad T_{c,{\\rm MF}}=\\frac{z\\epsilon}{2R}=300\\ {\\rm K}"
+  },
+  {
+    "group": "constraints",
+    "file": "equations/constraints_01.svg",
+    "latex": "\\sum_i C_{i\\mid j}=1,\\qquad \\sum_j x_j C_{i\\mid j}=x_i,\\qquad P_{ij}=P_{ji}"
+  },
+  {
+    "group": "rcontacts",
+    "file": "equations/rcontacts_01.svg",
+    "latex": "P_{AA}=x-q,\\quad P_{AB}=P_{BA}=q,\\quad P_{BB}=y-q"
+  },
+  {
+    "group": "rcontacts",
+    "file": "equations/rcontacts_02.svg",
+    "latex": "\\frac{q^2}{(x-q)(y-q)}=e^{-2/r},\\qquad 0\\leq q\\leq\\min(x,y)"
+  },
+  {
+    "group": "rcontacts",
+    "file": "equations/rcontacts_03.svg",
+    "latex": "K=e^{2/r},\\quad D=\\sqrt{1+4(K-1)xy},\\qquad q=\\frac{2xy}{1+D}"
+  },
+  {
+    "group": "ucontacts",
+    "file": "equations/ucontacts_01.svg",
+    "latex": "C^U_{A\\mid A}=\\frac{x}{x+yw},\\qquad C^U_{B\\mid A}=\\frac{yw}{x+yw}"
+  },
+  {
+    "group": "ucontacts",
+    "file": "equations/ucontacts_02.svg",
+    "latex": "C^U_{A\\mid B}=\\frac{xw}{y+xw},\\qquad C^U_{B\\mid B}=\\frac{y}{y+xw},\\qquad P^U_{ij}=x_j C^U_{i\\mid j}"
+  },
+  {
+    "group": "entropy",
+    "file": "equations/entropy_01.svg",
+    "latex": "h_{\\rm form}=\\frac{z\\epsilon}{2}(P_{AB}+P_{BA}),\\qquad g=h_{\\rm form}-Ts_{\\rm form}"
+  },
+  {
+    "group": "entropy",
+    "file": "equations/entropy_02.svg",
+    "latex": "s_S=-RL,\\qquad s_C=-RJ"
+  },
+  {
+    "group": "potentials",
+    "file": "equations/potentials_01.svg",
+    "latex": "F_{\\rm MF}=zxy+rL"
+  },
+  {
+    "group": "potentials",
+    "file": "equations/potentials_02.svg",
+    "latex": "F_{\\rm R-S}=zq+rL,\\qquad F_{\\rm R-C}=zq+rJ_R"
+  },
+  {
+    "group": "potentials",
+    "file": "equations/potentials_03.svg",
+    "latex": "F_{\\rm U-S}=\\frac{z}{2}(P^U_{AB}+P^U_{BA})+rL"
+  },
+  {
+    "group": "potentials",
+    "file": "equations/potentials_04.svg",
+    "latex": "F_{\\rm U-C}=\\frac{z}{2}(P^U_{AB}+P^U_{BA})+rJ_U"
+  },
+  {
+    "group": "components",
+    "file": "equations/components_01.svg",
+    "latex": "s=-\\left(\\frac{\\partial g}{\\partial T}\\right)_{x,\\epsilon,z}=-RF_r"
+  },
+  {
+    "group": "components",
+    "file": "equations/components_02.svg",
+    "latex": "h=g+Ts=\\epsilon(F-rF_r),\\qquad g=h-Ts"
+  },
+  {
+    "group": "mismatch",
+    "file": "equations/mismatch_01.svg",
+    "latex": "F=H+r\\mathcal{J},\\quad H=\\frac{h_{\\rm form}}{\\epsilon},\\quad s_{\\rm form}=-R\\mathcal{J}"
+  },
+  {
+    "group": "mismatch",
+    "file": "equations/mismatch_02.svg",
+    "latex": "\\frac{s-s_{\\rm form}}{R}=-H_r-r\\mathcal{J}_r,\\qquad h-h_{\\rm form}=T(s-s_{\\rm form})"
+  },
+  {
+    "group": "stationarity",
+    "file": "equations/stationarity_01.svg",
+    "latex": "\\left(\\frac{\\partial F_{\\rm R-C}}{\\partial q}\\right)_{x,r}=z+r\\ln\\frac{q^2}{(x-q)(y-q)}=z-2"
+  },
+  {
+    "group": "stationarity",
+    "file": "equations/stationarity_02.svg",
+    "latex": "\\left(\\frac{\\partial F_{\\rm R-S}}{\\partial q}\\right)_{x,r}=z"
+  },
+  {
+    "group": "equilibrium",
+    "file": "equations/equilibrium_01.svg",
+    "latex": "g_x(a)=g_x(b)=\\frac{g(b)-g(a)}{b-a}"
+  },
+  {
+    "group": "equilibrium",
+    "file": "equations/equilibrium_02.svg",
+    "latex": "g(x)\\geq g(a)+g_x(a)(x-a),\\qquad 0\\leq x\\leq1"
+  },
+  {
+    "group": "chemical",
+    "file": "equations/chemical_01.svg",
+    "latex": "\\mu_A=g+(1-x)g_x,\\qquad\\mu_B=g-xg_x"
+  },
+  {
+    "group": "critical",
+    "file": "equations/critical_01.svg",
+    "latex": "g_{xx}=0\\quad {\\rm (spinodal)}"
+  },
+  {
+    "group": "critical",
+    "file": "equations/critical_02.svg",
+    "latex": "g_{xx}=g_{xxx}=0,\\quad g_{xxxx}>0\\quad {\\rm (ordinary\\ critical)}"
+  },
+  {
+    "group": "lever",
+    "file": "equations/lever_01.svg",
+    "latex": "\\lambda=\\frac{b-\\bar{x}}{b-a},\\qquad A_{\\rm eq}(\\bar{x})=\\lambda A(a)+(1-\\lambda)A(b)"
+  },
+  {
+    "group": "lever",
+    "file": "equations/lever_02.svg",
+    "latex": "A\\in\\{g,h,s\\}"
+  },
+  {
+    "group": "slopes",
+    "file": "equations/slopes_01.svg",
+    "latex": "\\sigma=\\frac{F(b,r)-F(a,r)}{b-a},\\qquad\\sigma_r=\\frac{F_r(b,r)-F_r(a,r)}{b-a}"
+  },
+  {
+    "group": "slopes",
+    "file": "equations/slopes_02.svg",
+    "latex": "\\frac{da}{dr}=\\frac{\\sigma_r-F_{xr}(a,r)}{F_{xx}(a,r)},\\qquad\\frac{db}{dr}=\\frac{\\sigma_r-F_{xr}(b,r)}{F_{xx}(b,r)}"
+  },
+  {
+    "group": "slopes",
+    "file": "equations/slopes_03.svg",
+    "latex": "\\frac{dT}{dx}=\\frac{\\epsilon/R}{dx/dr},\\qquad u=\\ln\\frac{x}{1-x},\\qquad\\frac{dT}{du}=x(1-x)\\frac{dT}{dx}"
+  },
+  {
+    "group": "scaling",
+    "file": "equations/scaling_01.svg",
+    "latex": "T=\\frac{\\epsilon}{R}r,\\qquad T(c\\epsilon)=cT(\\epsilon),\\qquad t=\\frac{T-T_c}{T_c}"
+  },
+  {
+    "group": "mf",
+    "file": "equations/mf_01.svg",
+    "latex": "F_{x,{\\rm MF}}=z(1-2x)+r\\ln\\frac{x}{1-x},\\qquad F_{xx,{\\rm MF}}=-2z+\\frac{r}{xy}"
+  },
+  {
+    "group": "mf",
+    "file": "equations/mf_02.svg",
+    "latex": "r_{c,{\\rm MF}}=\\frac{z}{2},\\qquad r_{{\\rm sp},{\\rm MF}}=2zxy"
+  },
+  {
+    "group": "mf",
+    "file": "equations/mf_03.svg",
+    "latex": "r_{{\\rm bin},{\\rm MF}}=\\frac{z(1-2x)}{\\ln[(1-x)/x]}\\quad (0<x<1/2)"
+  },
+  {
+    "group": "centercurvature",
+    "file": "equations/centercurvature_01.svg",
+    "latex": "F_{xx,{\\rm R-S}}(1/2)=4r-2zw"
+  },
+  {
+    "group": "centercurvature",
+    "file": "equations/centercurvature_02.svg",
+    "latex": "F_{xx,{\\rm R-C}}(1/2)=w(4r+4-2z),\\qquad r_{c,{\\rm R-C}}=z/2-1\\quad(z>2)"
+  },
+  {
+    "group": "centercurvature",
+    "file": "equations/centercurvature_03.svg",
+    "latex": "F_{xx,{\\rm U-S}}(1/2)=4r-\\frac{16zw^2}{(1+w)^3}"
+  },
+  {
+    "group": "centercurvature",
+    "file": "equations/centercurvature_04.svg",
+    "latex": "F_{xx,{\\rm U-C}}(1/2)=\\frac{16w[r(1+w)-(z-2)w]}{(1+w)^3}"
+  },
+  {
+    "group": "offcenter",
+    "file": "equations/offcenter_01.svg",
+    "latex": "r_c(1-e^{-2/r_c})=\\frac{z}{3\\sqrt{3}},\\qquad v_c=\\frac{1}{2(e^{2/r_c}-1)}"
+  },
+  {
+    "group": "offcenter",
+    "file": "equations/offcenter_02.svg",
+    "latex": "x_c=\\frac{1\\pm\\sqrt{1-4v_c}}{2},\\qquad v_c<1/4\\quad ({\\rm R-S})"
+  },
+  {
+    "group": "tails",
+    "file": "equations/tails_01.svg",
+    "latex": "r_{{\\rm bin},{\\rm MF}}\\sim\\frac{z}{\\ln(1/x)}\\quad (x\\to0)"
+  },
+  {
+    "group": "tails",
+    "file": "equations/tails_02.svg",
+    "latex": "F_{\\rm U-C}\\sim x\\left[\\frac{z(1+w)}{2}-w(1+r)+rw\\ln x\\right]\\quad(x\\ll w)"
+  },
+  {
+    "group": "tails",
+    "file": "equations/tails_03.svg",
+    "latex": "\\ln x_{{\\rm bin},{\\rm U-C}}\\sim\\frac{1}{r}-\\frac{z(1+w)}{2rw}"
+  },
+  {
+    "group": "fd",
+    "file": "equations/fd_01.svg",
+    "latex": "F_{xr}\\simeq\\frac{-F_x(r+2d)+8F_x(r+d)-8F_x(r-d)+F_x(r-2d)}{12d}"
+  },
+  {
+    "group": "fd",
+    "file": "equations/fd_02.svg",
+    "latex": "d=\\max(10^{-5},10^{-4}r)"
+  },
+  {
+    "group": "contact_derivatives",
+    "file": "equations/contact_derivatives_01.svg",
+    "latex": "\\frac{\\partial q}{\\partial b}=-\\frac{2}{2/q+1/(x-q)+1/(y-q)}"
+  },
+  {
+    "group": "contact_derivatives",
+    "file": "equations/contact_derivatives_02.svg",
+    "latex": "u_A=C^U_{B\\mid A},\\quad u_B=C^U_{A\\mid B},\\qquad\\frac{\\partial u_j}{\\partial b}=-u_j(1-u_j)"
+  },
+  {
+    "group": "widget_thermo",
+    "file": "equations/widget_thermo_01.svg",
+    "latex": "s=s_{\\rm form}+\\frac{b}{T}\\frac{\\partial h_{\\rm form}}{\\partial b}-b\\frac{\\partial s_{\\rm form}}{\\partial b}"
+  },
+  {
+    "group": "widget_thermo",
+    "file": "equations/widget_thermo_02.svg",
+    "latex": "h=h_{\\rm form}+b\\frac{\\partial h_{\\rm form}}{\\partial b}-Tb\\frac{\\partial s_{\\rm form}}{\\partial b}"
+  },
+  {
+    "group": "widget_thermo",
+    "file": "equations/widget_thermo_03.svg",
+    "latex": "\\frac{\\partial s_C}{\\partial b}=-R\\sum_{ij}\\frac{\\partial P_{ij}}{\\partial b}\\ln C_{i\\mid j}"
+  },
+  {
+    "group": "grid_curvature",
+    "file": "equations/grid_curvature_01.svg",
+    "latex": "g_{xx,i}\\simeq\\frac{2}{x_{i+1}-x_{i-1}}\\left[\\frac{g_{i+1}-g_i}{x_{i+1}-x_i}-\\frac{g_i-g_{i-1}}{x_i-x_{i-1}}\\right]"
+  },
+  {
+    "group": "stable",
+    "file": "equations/stable_01.svg",
+    "latex": "q=\\frac{2wxy}{w+\\sqrt{w^2+4(1-w^2)xy}}"
+  },
+  {
+    "group": "stable",
+    "file": "equations/stable_02.svg",
+    "latex": "d_0=1+D,\\quad P_{AA}=\\frac{2x^2}{d_0}\\left(1+\\frac{2(K-1)y}{d_0}\\right)"
+  },
+  {
+    "group": "stable",
+    "file": "equations/stable_03.svg",
+    "latex": "P_{BB}=\\frac{2y^2}{d_0}\\left(1+\\frac{2(K-1)x}{d_0}\\right)"
+  },
+  {
+    "group": "ad",
+    "file": "equations/ad_01.svg",
+    "latex": "a_n=\\frac{f^{(n)}}{n!},\\qquad (ab)_n=\\sum_{k=0}^n a_kb_{n-k}"
+  },
+  {
+    "group": "ad",
+    "file": "equations/ad_02.svg",
+    "latex": "c=a/b:\\quad c_0=a_0/b_0,\\quad c_n=\\frac{a_n-\\sum_{k=1}^n b_kc_{n-k}}{b_0}"
+  },
+  {
+    "group": "ad",
+    "file": "equations/ad_03.svg",
+    "latex": "c=e^a:\\quad c_0=e^{a_0},\\quad c_n=\\frac{1}{n}\\sum_{k=1}^n ka_kc_{n-k}"
+  },
+  {
+    "group": "ad",
+    "file": "equations/ad_04.svg",
+    "latex": "c=\\ln a:\\quad c_0=\\ln a_0,\\quad c^{\\prime}=a^{\\prime}/a,\\qquad\\sqrt{a}=e^{(\\ln a)/2}"
+  },
+  {
+    "group": "benchmarks",
+    "file": "equations/benchmarks_01.svg",
+    "latex": "x=0.1:\\quad r_{{\\rm bin},{\\rm MF}}=\\frac{4.8}{\\ln9}=2.18457414390441,\\quad r_{{\\rm sp},{\\rm MF}}=1.08"
+  },
+  {
+    "group": "benchmarks",
+    "file": "equations/benchmarks_02.svg",
+    "latex": "x=0.5,\\ T=300\\ {\\rm K}:\\quad g=-481.774503770208\\ {\\rm J\\ mol^{-1}}"
+  },
+  {
+    "group": "benchmarks",
+    "file": "equations/benchmarks_03.svg",
+    "latex": "h=1247.169392722986\\ {\\rm J\\ mol^{-1}},\\quad s=5.763146321643979\\ {\\rm J\\ mol^{-1}\\ K^{-1}}"
+  },
+  {
+    "group": "logit",
+    "file": "equations/logit_01.svg",
+    "latex": "u=\\ln\\frac{x}{1-x},\\qquad x=\\frac{1}{1+e^{-u}},\\qquad x\\leftrightarrow1-x\\ \\Longleftrightarrow\\ u\\leftrightarrow-u"
+  },
+  {
+    "group": "critical_scale",
+    "file": "equations/critical_scale_01.svg",
+    "latex": "t=\\frac{T-T_c}{T_c}=\\frac{r-r_c}{r_c}"
+  },
+  {
+    "group": "pairwise",
+    "file": "equations/pairwise_01.svg",
+    "latex": "F_{\\rm R-C}-F_{\\rm R-S}=r(J_R-L),\\qquad F_{\\rm U-C}-F_{\\rm U-S}=r(J_U-L)"
+  },
+  {
+    "group": "pairwise",
+    "file": "equations/pairwise_02.svg",
+    "latex": "F_{\\rm R-S}-F_{\\rm U-S}=zq-\\frac{z}{2}(P^U_{AB}+P^U_{BA})"
+  },
+  {
+    "group": "pairwise",
+    "file": "equations/pairwise_03.svg",
+    "latex": "F_{\\rm R-C}-F_{\\rm U-C}=F_{\\rm R-S}-F_{\\rm U-S}+r(J_R-J_U)"
+  }
+]

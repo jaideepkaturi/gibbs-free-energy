@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "edition": "Research paper presentation v2",
+  "equation_set": "WM-1",
+  "PDF_pages": 19,
+  "body_font": "Times New Roman",
+  "math_font": "STIX",
+  "equation_groups": 30,
+  "rendered_math_lines": 69,
+  "figure_families": 14,
+  "separate_figure_files": 42,
+  "CSV_rows": {
+    "binodal.csv": 2840,
+    "critical_and_triple_events.csv": 16,
+    "epsilon_temperature_scaling.csv": 3888,
+    "free_energy_components_and_equilibrium.csv": 75950,
+    "phase_census.csv": 1785,
+    "slope_validation.csv": 30,
+    "spinodal.csv": 3368,
+    "validation_benchmarks.csv": 15
+  },
+  "CSV_SHA256": {
+    "binodal.csv": "5a9b0fbe3fc11c642d5607a8b957f65aafd26445c7a8c6babbf6847ddf740737",
+    "critical_and_triple_events.csv": "74dd83903b9d8b58f829b0a02e2c3d923f2066e9f75776173cc09f6717f7c4bb",
+    "epsilon_temperature_scaling.csv": "31b001e79dac19df71d69261e0e026f2642fc00bab2131f48869445b84c46e1e",
+    "free_energy_components_and_equilibrium.csv": "68e6c09dd4a9201adbbc6036d48f52b6fd57484d545c8309e79eb4cd8b49350a",
+    "phase_census.csv": "92e4b9257de33edbdd170e1d82ef7d5ed3b699689217457693d1fa797bf8f060",
+    "slope_validation.csv": "459a6f4c97ae2c7cbad08598f7653dac844bbcc4155c7bab28fb8d5da44532ba",
+    "spinodal.csv": "bdab85d47af512aeaed95c958e9f6207b0df85aa0a3bc7b51225c2db8a1ac626",
+    "validation_benchmarks.csv": "d1cef19d35f556bffdb37f004f4851903b177c90f51d89bd0c79a7c484ee2e96"
+  },
+  "data_integrity": "All eight CSV files are byte-for-byte identical to v1",
+  "engine_integrity": "Numerical engine byte-for-byte identical to v1",
+  "equation_integrity": "All 64 previously supplied mathematical lines preserved; five explanatory coordinate/comparison identities added",
+  "scientific_validation": "Existing validated numerical results retained for unchanged engine and data",
+  "presentation_validation": "All 19 PDF pages reviewed; no clipped text or missing text glyphs; browser checks pass",
+  "LaTeX_source": "Generated from the same content; not compiled in this environment"
+}

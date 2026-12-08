@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "guide_pages": 64,
+  "chapters": 24,
+  "research_equation_groups": 30,
+  "research_mathematical_lines": 69,
+  "teaching_derivation_groups": 30,
+  "total_rendered_mathematical_lines": 158,
+  "research_figure_families": 14,
+  "teaching_schematics": 8,
+  "solved_exercises": 12,
+  "guided_experiments": 8,
+  "learning_checks_passed": 82,
+  "browser_checks_passed": 17,
+  "PDF_navigation": "24 linked contents entries and bookmarks",
+  "PDF_text": "No missing text glyphs or out-of-page text",
+  "visual_review": "All rendered pages and all eight schematics reviewed; representative pages inspected at full size",
+  "research_assets": "All research CSVs and figure files match the supplied reference",
+  "sources": "Approved project material and local mathematical derivations only"
+}

@@ -1,0 +1,25 @@
+# Source photographs stay local; scientific plots and schematics are retained.
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.dng
+*.cr2
+*.nef
+*.arw
+*.tif
+*.tiff
+IMG_*
+# Local metadata and generated caches
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.matplotlib-cache/
+.playwright-cli/
+*.fragment.html
+# Local environment and credentials
+.env
+.env.*
+.venv/
+venv/

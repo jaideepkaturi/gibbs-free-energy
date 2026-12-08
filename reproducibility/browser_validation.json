@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "date": "2026-12-07",
+  "browser": "Chromium",
+  "delivery_mode": "Self-contained offline HTML, exercised through local HTTP",
+  "checks": [
+    {
+      "name": "default phase populated",
+      "passed": true
+    },
+    {
+      "name": "logit and reduced phase axes",
+      "passed": true
+    },
+    {
+      "name": "spinodal overlay",
+      "passed": true
+    },
+    {
+      "name": "enthalpy equilibrium overlay",
+      "passed": true
+    },
+    {
+      "name": "model toggle",
+      "passed": true
+    },
+    {
+      "name": "reset",
+      "passed": true
+    },
+    {
+      "name": "settings restore",
+      "passed": true
+    },
+    {
+      "name": "CSV export",
+      "passed": true
+    },
+    {
+      "name": "SVG export",
+      "passed": true
+    },
+    {
+      "name": "PNG export",
+      "passed": true
+    },
+    {
+      "name": "invalid energy rejected",
+      "passed": true
+    },
+    {
+      "name": "entropy diagnostic",
+      "passed": true
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "no runtime errors",
+      "passed": true
+    },
+    {
+      "name": "no external requests",
+      "passed": true
+    }
+  ],
+  "note": "UI checks validate interaction and export behavior; scientific precision is documented separately in widget_validation.json."
+}

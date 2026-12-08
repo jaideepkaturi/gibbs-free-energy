@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "equation_set": "WM-1",
+  "CSV_rows": {
+    "binodal.csv": 2840,
+    "critical_and_triple_events.csv": 16,
+    "epsilon_temperature_scaling.csv": 3888,
+    "free_energy_components_and_equilibrium.csv": 75950,
+    "phase_census.csv": 1785,
+    "slope_validation.csv": 30,
+    "spinodal.csv": 3368,
+    "validation_benchmarks.csv": 15
+  },
+  "unchanged_data_fields_compared": 2129332,
+  "mathematical_definition": "Unchanged from the internal WM-1 calculation",
+  "PDF_pages": 27,
+  "rendered_math_lines": 64,
+  "figure_families": 14,
+  "browser": "All recorded rendering and interaction checks pass",
+  "visual_review": "All PDF pages and representative browser equations inspected"
+}

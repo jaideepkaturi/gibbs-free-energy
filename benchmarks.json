@@ -1,0 +1,87 @@
+{
+  "R_J_mol_K": 8.31446261815324,
+  "contact_benchmarks": [
+    {
+      "C_A_given_A": 0.5,
+      "mutual_information": 0.0,
+      "q": 0.25,
+      "s_cond_over_R": 0.6931471805599453,
+      "w_over_t": 0,
+      "x": 0.5
+    },
+    {
+      "C_A_given_A": 0.7310585786300049,
+      "mutual_information": 0.11094407167172737,
+      "q": 0.13447071068499755,
+      "s_cond_over_R": 0.5822031088882179,
+      "w_over_t": 1,
+      "x": 0.5
+    },
+    {
+      "C_A_given_A": 0.3609331581723317,
+      "mutual_information": 0.029074274294759395,
+      "q": 0.06390668418276683,
+      "s_cond_over_R": 0.2960086990966888,
+      "w_over_t": 1,
+      "x": 0.1
+    },
+    {
+      "C_A_given_A": 0.28443803321119426,
+      "mutual_information": 0.007625052093990531,
+      "q": 0.007155619667888058,
+      "s_cond_over_R": 0.04837648226085681,
+      "w_over_t": 2,
+      "x": 0.01
+    },
+    {
+      "C_A_given_A": 7.388961682363183e-06,
+      "mutual_information": 8.388867210476839e-12,
+      "q": 9.999926110383176e-07,
+      "s_cond_over_R": 1.4815501669096895e-05,
+      "w_over_t": 1,
+      "x": 1e-06
+    }
+  ],
+  "conventions": "Independent TEST models only; see THEORY.md",
+  "regular_solution": {
+    "Omega_J_mol": 4988.677570891944,
+    "Tc_K": 300.0,
+    "binodal_at_240K": {
+      "x_high": 0.8552058917439351,
+      "x_low": 0.14479410825606487
+    },
+    "boundary_samples": [
+      {
+        "Tbin_over_Tc": 0.28899245216731984,
+        "Tspin_over_Tc": 0.003996,
+        "x": 0.001
+      },
+      {
+        "Tbin_over_Tc": 0.42653947316359814,
+        "Tspin_over_Tc": 0.0396,
+        "x": 0.01
+      },
+      {
+        "Tbin_over_Tc": 0.7281913813014699,
+        "Tspin_over_Tc": 0.36000000000000004,
+        "x": 0.1
+      },
+      {
+        "Tbin_over_Tc": 0.9102392266268373,
+        "Tspin_over_Tc": 0.75,
+        "x": 0.25
+      },
+      {
+        "Tbin_over_Tc": 0.9998666524414636,
+        "Tspin_over_Tc": 0.9996,
+        "x": 0.49
+      }
+    ],
+    "equimolar_at_Tc": {
+      "g_J_mol": -481.77450377020773,
+      "h_J_mol": 1247.169392722986,
+      "s_J_mol_K": 5.763146321643979
+    },
+    "support_test_min_sampled_gap_J_mol": 1.0651967841113219e-07
+  }
+}

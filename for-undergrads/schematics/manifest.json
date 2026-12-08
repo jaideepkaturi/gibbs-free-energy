@@ -1,0 +1,42 @@
+[
+  {
+    "id": "S01_composition",
+    "title": "Composition counts particles; arrangement counts possibilities",
+    "caption": "Both sketches contain exactly 8 blue A sites and 12 orange B sites. Each has x = 8/20 = 0.4. Changing the arrangement changes contacts without changing the bulk composition. These are illustrative site drawings, not simulated configurations."
+  },
+  {
+    "id": "S02_bond_counting",
+    "title": "Why contact energy contains z/2",
+    "caption": "Counting z neighbors from each of N sites gives Nz directed contact observations. Every undirected physical bond is encountered twice, so there are Nz/2 bonds. The local cartoon uses four drawn neighbors only for visibility; it does not change the calculation parameter z = 6."
+  },
+  {
+    "id": "S03_probability_matrix",
+    "title": "Read the contact matrix by columns and rows",
+    "caption": "Numeric contact probabilities at x = 0.2 and r = 1. Columns are central A/B and rows are neighboring A/B, exactly as in the report. Both matrices have column sums (0.2, 0.8). Only R also has the required row sums (0.2, 0.8) and equal off-diagonal entries."
+  },
+  {
+    "id": "S04_entropy_counting",
+    "title": "Why mixing entropy is largest near equal composition",
+    "caption": "The left curve is the macroscopic ideal-site formula. The right panel counts exactly how many arrangements ten distinguishable sites have at each composition. It peaks at five A and five B. The finite-site count illustrates the origin of the entropy curve; Stirling\u2019s approximation gives the molar expression in the large-system limit."
+  },
+  {
+    "id": "S05_common_tangent",
+    "title": "A straight line describes a physical two-phase mixture",
+    "caption": "An actual mean-field calculation at r = 2, z = 6. The coexisting compositions are a \u2248 0.070720 and b \u2248 0.929280. Between them, splitting into these endpoint compositions has lower free energy than the homogeneous curve. The overall fraction changes the amounts of the two phases, rather than their endpoint compositions."
+  },
+  {
+    "id": "S06_curvature",
+    "title": "Local stability asks about nearby compositions",
+    "caption": "Actual MF curves at r = 2, z = 6. The shaded interval has F_xx < 0, between the spinodal roots x = 0.211325 and 0.788675. This is narrower than the full coexistence interval. Outside the spinodal, local convexity alone does not guarantee global equilibrium."
+  },
+  {
+    "id": "S07_total_derivative",
+    "title": "A temperature derivative must follow the model",
+    "caption": "A dependency diagram, not a new physical model. Temperature changes both the explicit entropy multiplier and the local contacts. The derivative of g with respect to T includes both effects; freezing contacts computes a different derivative."
+  },
+  {
+    "id": "S08_logit",
+    "title": "Changing coordinates does not change the mixture",
+    "caption": "The same seven compositions are shown on linear and natural-logit axes. Equal logit steps correspond to equal ratios of x/(1 \u2212 x). Exchanging A and B changes u to \u2212u, so equimolar composition is at u = 0."
+  }
+]

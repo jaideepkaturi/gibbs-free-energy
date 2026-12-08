@@ -1,0 +1,14 @@
+{
+  "python": "3.9.6 (default, Jan  9 2026, 11:03:41) \n[Clang 17.0.0 (clang-1700.6.4.2)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "execution": "python3 build_assets.py; python3 validate.py",
+  "external_research_used": false,
+  "reportlab": "5.0.0",
+  "Pillow": "11.2.1",
+  "equation_set": "WM-1",
+  "widget_schema": "gibbs-explorer-v1",
+  "entry_point": "python3 reproduce.py [--from-csv]"
+}

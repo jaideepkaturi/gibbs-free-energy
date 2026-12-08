@@ -1,0 +1,1108 @@
+[
+  {
+    "group": "T_fundamental",
+    "label": "T1",
+    "line": 1,
+    "latex": "g=h-Ts,\\qquad \\Delta g=\\Delta h-T\\Delta s\\quad(T\\ {\\rm fixed})",
+    "file": "math/T_fundamental_1.svg"
+  },
+  {
+    "group": "T_fundamental",
+    "label": "T1",
+    "line": 2,
+    "latex": "x=\\frac{N_A}{N_A+N_B},\\qquad y=1-x,\\qquad N=N_A+N_B",
+    "file": "math/T_fundamental_2.svg"
+  },
+  {
+    "group": "T_logs",
+    "label": "T2",
+    "line": 1,
+    "latex": "\\ln(ab)=\\ln a+\\ln b,\\quad \\ln(a^n)=n\\ln a,\\quad \\ln(e^a)=a",
+    "file": "math/T_logs_1.svg"
+  },
+  {
+    "group": "T_logs",
+    "label": "T2",
+    "line": 2,
+    "latex": "\\ln(1)=0,\\quad \\ln(1/2)=-\\ln2=-0.6931471806",
+    "file": "math/T_logs_2.svg"
+  },
+  {
+    "group": "T_scales",
+    "label": "T3",
+    "line": 1,
+    "latex": "RT=(8.31446261815324\\ {\\rm J\\ mol^{-1}K^{-1}})T",
+    "file": "math/T_scales_1.svg"
+  },
+  {
+    "group": "T_scales",
+    "label": "T3",
+    "line": 2,
+    "latex": "r=\\frac{RT}{\\epsilon},\\qquad w=e^{-\\epsilon/(RT)}=e^{-1/r}",
+    "file": "math/T_scales_2.svg"
+  },
+  {
+    "group": "T_scales",
+    "label": "T3",
+    "line": 3,
+    "latex": "T=100\\ {\\rm K}:\\quad r=1,\\quad w=e^{-1}=0.3678794412",
+    "file": "math/T_scales_3.svg"
+  },
+  {
+    "group": "E_notation",
+    "label": "E1",
+    "line": 1,
+    "latex": "x_A=x,\\quad x_B=y=1-x,\\qquad P_{ij}=x_j C_{i\\mid j}",
+    "file": "math/E_notation_1.svg"
+  },
+  {
+    "group": "E_notation",
+    "label": "E1",
+    "line": 2,
+    "latex": "r=\\frac{RT}{\\epsilon},\\quad b=\\frac{1}{r},\\quad w=e^{-1/r},\\quad F=\\frac{g}{\\epsilon}",
+    "file": "math/E_notation_2.svg"
+  },
+  {
+    "group": "E_notation",
+    "label": "E1",
+    "line": 3,
+    "latex": "L=x\\ln x+y\\ln y,\\quad B=\\sum_{ij}P_{ij}\\ln P_{ij},\\quad J=\\sum_{ij}P_{ij}\\ln C_{i\\mid j}=B-L",
+    "file": "math/E_notation_3.svg"
+  },
+  {
+    "group": "T_derivatives",
+    "label": "T4",
+    "line": 1,
+    "latex": "g_x=\\lim_{d\\to0}\\frac{g(x+d)-g(x)}{d},\\qquad F_r=\\left(\\frac{\\partial F}{\\partial r}\\right)_x",
+    "file": "math/T_derivatives_1.svg"
+  },
+  {
+    "group": "T_derivatives",
+    "label": "T4",
+    "line": 2,
+    "latex": "\\frac{d}{dx}(x\\ln x)=\\ln x+1,\\qquad\\frac{d}{dx}(y\\ln y)=-(\\ln y+1)",
+    "file": "math/T_derivatives_2.svg"
+  },
+  {
+    "group": "T_derivatives",
+    "label": "T4",
+    "line": 3,
+    "latex": "L_x=\\ln\\frac{x}{y},\\qquad L_{xx}=\\frac{1}{x}+\\frac{1}{y}=\\frac{1}{xy}",
+    "file": "math/T_derivatives_3.svg"
+  },
+  {
+    "group": "T_bondenergy",
+    "label": "T5",
+    "line": 1,
+    "latex": "N_{\\rm bonds}=\\frac{Nz}{2},\\qquad h_{\\rm form}=\\frac{z\\epsilon}{2}(P_{AB}+P_{BA})",
+    "file": "math/T_bondenergy_1.svg"
+  },
+  {
+    "group": "T_bondenergy",
+    "label": "T5",
+    "line": 2,
+    "latex": "P^{\\rm MF}_{AB}=P^{\\rm MF}_{BA}=xy,\\qquad h_{\\rm MF}=z\\epsilon xy",
+    "file": "math/T_bondenergy_2.svg"
+  },
+  {
+    "group": "E_parameters",
+    "label": "E2",
+    "line": 1,
+    "latex": "z=6,\\quad \\frac{\\epsilon}{R}=100\\ {\\rm K},\\quad \\epsilon=831.446261815324\\ {\\rm J\\ mol^{-1}}",
+    "file": "math/E_parameters_1.svg"
+  },
+  {
+    "group": "E_parameters",
+    "label": "E2",
+    "line": 2,
+    "latex": "\\Omega=z\\epsilon,\\qquad T_{c,{\\rm MF}}=\\frac{z\\epsilon}{2R}=300\\ {\\rm K}",
+    "file": "math/E_parameters_2.svg"
+  },
+  {
+    "group": "T_conditional",
+    "label": "T6",
+    "line": 1,
+    "latex": "C_{A\\mid A}+C_{B\\mid A}=1,\\quad C_{A\\mid B}+C_{B\\mid B}=1",
+    "file": "math/T_conditional_1.svg"
+  },
+  {
+    "group": "T_conditional",
+    "label": "T6",
+    "line": 2,
+    "latex": "P_{AA}+P_{BA}=x,\\quad P_{AB}+P_{BB}=y",
+    "file": "math/T_conditional_2.svg"
+  },
+  {
+    "group": "T_conditional",
+    "label": "T6",
+    "line": 3,
+    "latex": "P_{AA}+P_{AB}=x\\quad{\\rm (bulk\\ neighbor\\ balance)}",
+    "file": "math/T_conditional_3.svg"
+  },
+  {
+    "group": "E_rcontacts",
+    "label": "E3",
+    "line": 1,
+    "latex": "P_{AA}=x-q,\\quad P_{AB}=P_{BA}=q,\\quad P_{BB}=y-q",
+    "file": "math/E_rcontacts_1.svg"
+  },
+  {
+    "group": "E_rcontacts",
+    "label": "E3",
+    "line": 2,
+    "latex": "\\frac{q^2}{(x-q)(y-q)}=e^{-2/r},\\qquad 0\\leq q\\leq\\min(x,y)",
+    "file": "math/E_rcontacts_2.svg"
+  },
+  {
+    "group": "E_rcontacts",
+    "label": "E3",
+    "line": 3,
+    "latex": "K=e^{2/r},\\quad D=\\sqrt{1+4(K-1)xy},\\qquad q=\\frac{2xy}{1+D}",
+    "file": "math/E_rcontacts_3.svg"
+  },
+  {
+    "group": "T_rquadratic",
+    "label": "T7",
+    "line": 1,
+    "latex": "q^2=w^2(x-q)(y-q)=w^2(xy-q+q^2)",
+    "file": "math/T_rquadratic_1.svg"
+  },
+  {
+    "group": "T_rquadratic",
+    "label": "T7",
+    "line": 2,
+    "latex": "(K-1)q^2+q-xy=0,\\qquad K=w^{-2}",
+    "file": "math/T_rquadratic_2.svg"
+  },
+  {
+    "group": "T_rquadratic",
+    "label": "T7",
+    "line": 3,
+    "latex": "q=\\frac{-1+\\sqrt{1+4(K-1)xy}}{2(K-1)}=\\frac{2xy}{1+D}",
+    "file": "math/T_rquadratic_3.svg"
+  },
+  {
+    "group": "T_rquadratic",
+    "label": "T7",
+    "line": 4,
+    "latex": "r\\to\\infty:\\quad w\\to1,\\quad K\\to1,\\quad q\\to xy",
+    "file": "math/T_rquadratic_4.svg"
+  },
+  {
+    "group": "E_ucontacts",
+    "label": "E4",
+    "line": 1,
+    "latex": "C^U_{A\\mid A}=\\frac{x}{x+yw},\\qquad C^U_{B\\mid A}=\\frac{yw}{x+yw}",
+    "file": "math/E_ucontacts_1.svg"
+  },
+  {
+    "group": "E_ucontacts",
+    "label": "E4",
+    "line": 2,
+    "latex": "C^U_{A\\mid B}=\\frac{xw}{y+xw},\\qquad C^U_{B\\mid B}=\\frac{y}{y+xw},\\qquad P^U_{ij}=x_j C^U_{i\\mid j}",
+    "file": "math/E_ucontacts_2.svg"
+  },
+  {
+    "group": "E_constraints",
+    "label": "E5",
+    "line": 1,
+    "latex": "\\sum_i C_{i\\mid j}=1,\\qquad \\sum_j x_j C_{i\\mid j}=x_i,\\qquad P_{ij}=P_{ji}",
+    "file": "math/E_constraints_1.svg"
+  },
+  {
+    "group": "T_equimolar",
+    "label": "T8",
+    "line": 1,
+    "latex": "x=y=\\frac{1}{2}:\\quad q=\\frac{w}{2(1+w)},\\quad C_{B\\mid A}=C_{A\\mid B}=\\frac{w}{1+w}",
+    "file": "math/T_equimolar_1.svg"
+  },
+  {
+    "group": "T_equimolar",
+    "label": "T8",
+    "line": 2,
+    "latex": "r=1:\\quad q=0.1344707107,\\quad C_{B\\mid A}=0.2689414214",
+    "file": "math/T_equimolar_2.svg"
+  },
+  {
+    "group": "T_counting",
+    "label": "T9",
+    "line": 1,
+    "latex": "W=\\frac{N!}{N_A!N_B!},\\qquad S_{\\rm total}=k_B\\ln W,\\qquad R=N_{\\rm Av}k_B",
+    "file": "math/T_counting_1.svg"
+  },
+  {
+    "group": "T_counting",
+    "label": "T9",
+    "line": 2,
+    "latex": "\\ln(N!)\\simeq N\\ln N-N",
+    "file": "math/T_counting_2.svg"
+  },
+  {
+    "group": "T_counting",
+    "label": "T9",
+    "line": 3,
+    "latex": "\\ln W\\simeq-N[x\\ln x+y\\ln y]=-NL",
+    "file": "math/T_counting_3.svg"
+  },
+  {
+    "group": "T_counting",
+    "label": "T9",
+    "line": 4,
+    "latex": "s_S=\\frac{S_{\\rm total}}{N/N_{\\rm Av}}=-RL",
+    "file": "math/T_counting_4.svg"
+  },
+  {
+    "group": "E_entropy",
+    "label": "E6",
+    "line": 1,
+    "latex": "h_{\\rm form}=\\frac{z\\epsilon}{2}(P_{AB}+P_{BA}),\\qquad g=h_{\\rm form}-Ts_{\\rm form}",
+    "file": "math/E_entropy_1.svg"
+  },
+  {
+    "group": "E_entropy",
+    "label": "E6",
+    "line": 2,
+    "latex": "s_S=-RL,\\qquad s_C=-RJ",
+    "file": "math/E_entropy_2.svg"
+  },
+  {
+    "group": "T_entropy_identity",
+    "label": "T10",
+    "line": 1,
+    "latex": "\\ln P_{ij}=\\ln x_j+\\ln C_{i\\mid j}",
+    "file": "math/T_entropy_identity_1.svg"
+  },
+  {
+    "group": "T_entropy_identity",
+    "label": "T10",
+    "line": 2,
+    "latex": "B=\\sum_j x_j\\ln x_j\\sum_i C_{i\\mid j}+\\sum_{ij}P_{ij}\\ln C_{i\\mid j}=L+J",
+    "file": "math/T_entropy_identity_2.svg"
+  },
+  {
+    "group": "T_entropy_identity",
+    "label": "T10",
+    "line": 3,
+    "latex": "I_R=\\sum_{ij}P^R_{ij}\\ln\\frac{P^R_{ij}}{x_ix_j}=B_R-2L",
+    "file": "math/T_entropy_identity_3.svg"
+  },
+  {
+    "group": "T_entropy_identity",
+    "label": "T10",
+    "line": 4,
+    "latex": "s_C^R=s_S-RI_R\\leq s_S",
+    "file": "math/T_entropy_identity_4.svg"
+  },
+  {
+    "group": "E_potentials",
+    "label": "E7",
+    "line": 1,
+    "latex": "F_{\\rm MF}=zxy+rL",
+    "file": "math/E_potentials_1.svg"
+  },
+  {
+    "group": "E_potentials",
+    "label": "E7",
+    "line": 2,
+    "latex": "F_{\\rm R-S}=zq+rL,\\qquad F_{\\rm R-C}=zq+rJ_R",
+    "file": "math/E_potentials_2.svg"
+  },
+  {
+    "group": "E_potentials",
+    "label": "E7",
+    "line": 3,
+    "latex": "F_{\\rm U-S}=\\frac{z}{2}(P^U_{AB}+P^U_{BA})+rL",
+    "file": "math/E_potentials_3.svg"
+  },
+  {
+    "group": "E_potentials",
+    "label": "E7",
+    "line": 4,
+    "latex": "F_{\\rm U-C}=\\frac{z}{2}(P^U_{AB}+P^U_{BA})+rJ_U",
+    "file": "math/E_potentials_4.svg"
+  },
+  {
+    "group": "T_mfwork",
+    "label": "T11",
+    "line": 1,
+    "latex": "x=y=1/2:\\quad h_{\\rm MF}=\\frac{z\\epsilon}{4},\\quad s_{\\rm MF}=R\\ln2",
+    "file": "math/T_mfwork_1.svg"
+  },
+  {
+    "group": "T_mfwork",
+    "label": "T11",
+    "line": 2,
+    "latex": "\\frac{g_{\\rm MF}}{\\epsilon}=\\frac{z}{4}-r\\ln2",
+    "file": "math/T_mfwork_2.svg"
+  },
+  {
+    "group": "T_mfwork",
+    "label": "T11",
+    "line": 3,
+    "latex": "T=100\\ {\\rm K}:\\quad F_{\\rm MF}=1.5-\\ln2=0.8068528194",
+    "file": "math/T_mfwork_3.svg"
+  },
+  {
+    "group": "T_leverderive",
+    "label": "T12",
+    "line": 1,
+    "latex": "\\bar x=\\lambda a+(1-\\lambda)b",
+    "file": "math/T_leverderive_1.svg"
+  },
+  {
+    "group": "T_leverderive",
+    "label": "T12",
+    "line": 2,
+    "latex": "\\lambda=\\frac{b-\\bar x}{b-a},\\qquad1-\\lambda=\\frac{\\bar x-a}{b-a}",
+    "file": "math/T_leverderive_2.svg"
+  },
+  {
+    "group": "T_leverderive",
+    "label": "T12",
+    "line": 3,
+    "latex": "g_{\\rm split}(\\bar x)=\\lambda g(a)+(1-\\lambda)g(b)",
+    "file": "math/T_leverderive_3.svg"
+  },
+  {
+    "group": "T_leverderive",
+    "label": "T12",
+    "line": 4,
+    "latex": "a=0.1,\\quad b=0.9,\\quad\\bar x=0.3:\\quad\\lambda=0.75",
+    "file": "math/T_leverderive_4.svg"
+  },
+  {
+    "group": "E_equilibrium",
+    "label": "E8",
+    "line": 1,
+    "latex": "g_x(a)=g_x(b)=\\frac{g(b)-g(a)}{b-a}",
+    "file": "math/E_equilibrium_1.svg"
+  },
+  {
+    "group": "E_equilibrium",
+    "label": "E8",
+    "line": 2,
+    "latex": "g(x)\\geq g(a)+g_x(a)(x-a),\\qquad 0\\leq x\\leq1",
+    "file": "math/E_equilibrium_2.svg"
+  },
+  {
+    "group": "T_muderive",
+    "label": "T13",
+    "line": 1,
+    "latex": "G=n g(x),\\qquad n=n_A+n_B,\\qquad x=n_A/n",
+    "file": "math/T_muderive_1.svg"
+  },
+  {
+    "group": "T_muderive",
+    "label": "T13",
+    "line": 2,
+    "latex": "\\left(\\frac{\\partial x}{\\partial n_A}\\right)_{n_B}=\\frac{1-x}{n},\\qquad\\left(\\frac{\\partial x}{\\partial n_B}\\right)_{n_A}=-\\frac{x}{n}",
+    "file": "math/T_muderive_2.svg"
+  },
+  {
+    "group": "T_muderive",
+    "label": "T13",
+    "line": 3,
+    "latex": "\\mu_A=\\left(\\frac{\\partial G}{\\partial n_A}\\right)_{T,p,n_B},\\qquad\\mu_B=\\left(\\frac{\\partial G}{\\partial n_B}\\right)_{T,p,n_A}",
+    "file": "math/T_muderive_3.svg"
+  },
+  {
+    "group": "E_chemical",
+    "label": "E9",
+    "line": 1,
+    "latex": "\\mu_A=g+(1-x)g_x,\\qquad\\mu_B=g-xg_x",
+    "file": "math/E_chemical_1.svg"
+  },
+  {
+    "group": "T_localtest",
+    "label": "T14",
+    "line": 1,
+    "latex": "\\frac{g(x+d)+g(x-d)}{2}=g(x)+\\frac{1}{2}g_{xx}(x)d^2+O(d^4)",
+    "file": "math/T_localtest_1.svg"
+  },
+  {
+    "group": "T_localtest",
+    "label": "T14",
+    "line": 2,
+    "latex": "g_{xx}<0\\ \\Longrightarrow\\ \\frac{g(x+d)+g(x-d)}{2}<g(x)\\quad(d\\ {\\rm small})",
+    "file": "math/T_localtest_2.svg"
+  },
+  {
+    "group": "E_critical",
+    "label": "E10",
+    "line": 1,
+    "latex": "g_{xx}=0\\quad {\\rm (spinodal)}",
+    "file": "math/E_critical_1.svg"
+  },
+  {
+    "group": "E_critical",
+    "label": "E10",
+    "line": 2,
+    "latex": "g_{xx}=g_{xxx}=0,\\quad g_{xxxx}>0\\quad {\\rm (ordinary\\ critical)}",
+    "file": "math/E_critical_2.svg"
+  },
+  {
+    "group": "E_mf",
+    "label": "E12",
+    "line": 1,
+    "latex": "F_{x,{\\rm MF}}=z(1-2x)+r\\ln\\frac{x}{1-x},\\qquad F_{xx,{\\rm MF}}=-2z+\\frac{r}{xy}",
+    "file": "math/E_mf_1.svg"
+  },
+  {
+    "group": "E_mf",
+    "label": "E12",
+    "line": 2,
+    "latex": "r_{c,{\\rm MF}}=\\frac{z}{2},\\qquad r_{{\\rm sp},{\\rm MF}}=2zxy",
+    "file": "math/E_mf_2.svg"
+  },
+  {
+    "group": "E_mf",
+    "label": "E12",
+    "line": 3,
+    "latex": "r_{{\\rm bin},{\\rm MF}}=\\frac{z(1-2x)}{\\ln[(1-x)/x]}\\quad (0<x<1/2)",
+    "file": "math/E_mf_3.svg"
+  },
+  {
+    "group": "T_mfcritical",
+    "label": "T15",
+    "line": 1,
+    "latex": "F_{xx}(1/2)=-2z+4r,\\qquad F_{xx}(1/2)=0\\ \\Longrightarrow\\ r_c=z/2",
+    "file": "math/T_mfcritical_1.svg"
+  },
+  {
+    "group": "T_mfcritical",
+    "label": "T15",
+    "line": 2,
+    "latex": "F_{xxx}=r\\left(-\\frac{1}{x^2}+\\frac{1}{y^2}\\right),\\qquad F_{xxxx}=2r\\left(\\frac{1}{x^3}+\\frac{1}{y^3}\\right)",
+    "file": "math/T_mfcritical_2.svg"
+  },
+  {
+    "group": "T_mfcritical",
+    "label": "T15",
+    "line": 3,
+    "latex": "F_{xxxx}(1/2)=32r>0\\quad(r>0)",
+    "file": "math/T_mfcritical_3.svg"
+  },
+  {
+    "group": "T_mfcritical",
+    "label": "T15",
+    "line": 4,
+    "latex": "r=2,\\ z=6:\\quad x_{\\rm sp}=\\frac{1\\pm\\sqrt{1-4r/(2z)}}{2}=0.2113248654,\\ 0.7886751346",
+    "file": "math/T_mfcritical_4.svg"
+  },
+  {
+    "group": "E_benchmarks",
+    "label": "E30",
+    "line": 1,
+    "latex": "x=0.1:\\quad r_{{\\rm bin},{\\rm MF}}=\\frac{4.8}{\\ln9}=2.18457414390441,\\quad r_{{\\rm sp},{\\rm MF}}=1.08",
+    "file": "math/E_benchmarks_1.svg"
+  },
+  {
+    "group": "E_benchmarks",
+    "label": "E30",
+    "line": 2,
+    "latex": "x=0.5,\\ T=300\\ {\\rm K}:\\quad g=-481.774503770208\\ {\\rm J\\ mol^{-1}}",
+    "file": "math/E_benchmarks_2.svg"
+  },
+  {
+    "group": "E_benchmarks",
+    "label": "E30",
+    "line": 3,
+    "latex": "h=1247.169392722986\\ {\\rm J\\ mol^{-1}},\\quad s=5.763146321643979\\ {\\rm J\\ mol^{-1}\\ K^{-1}}",
+    "file": "math/E_benchmarks_3.svg"
+  },
+  {
+    "group": "E_logit",
+    "label": "E11",
+    "line": 1,
+    "latex": "u=\\ln\\frac{x}{1-x},\\qquad x=\\frac{1}{1+e^{-u}},\\qquad x\\leftrightarrow1-x\\ \\Longleftrightarrow\\ u\\leftrightarrow-u",
+    "file": "math/E_logit_1.svg"
+  },
+  {
+    "group": "T_logitderive",
+    "label": "T16",
+    "line": 1,
+    "latex": "\\frac{du}{dx}=\\frac{1}{x}+\\frac{1}{1-x}=\\frac{1}{x(1-x)},\\qquad\\frac{dx}{du}=x(1-x)",
+    "file": "math/T_logitderive_1.svg"
+  },
+  {
+    "group": "T_logitderive",
+    "label": "T16",
+    "line": 2,
+    "latex": "x=0.01:\\ u=\\ln(1/99)=-4.595119850,\\qquad x=1/2:\\ u=0",
+    "file": "math/T_logitderive_2.svg"
+  },
+  {
+    "group": "E_critical_scale",
+    "label": "E13",
+    "line": 1,
+    "latex": "t=\\frac{T-T_c}{T_c}=\\frac{r-r_c}{r_c}",
+    "file": "math/E_critical_scale_1.svg"
+  },
+  {
+    "group": "T_scalingderive",
+    "label": "T17",
+    "line": 1,
+    "latex": "g(x,T;\\epsilon,z)=\\epsilon F\\!\\left(x,\\frac{RT}{\\epsilon},z\\right)",
+    "file": "math/T_scalingderive_1.svg"
+  },
+  {
+    "group": "T_scalingderive",
+    "label": "T17",
+    "line": 2,
+    "latex": "\\epsilon\\to c\\epsilon,\\quad T\\to cT:\\quad r\\to r,\\quad g\\to cg",
+    "file": "math/T_scalingderive_2.svg"
+  },
+  {
+    "group": "T_scalingderive",
+    "label": "T17",
+    "line": 3,
+    "latex": "T_c=\\frac{\\epsilon}{R}r_c,\\qquad \\frac{T-T_c}{T_c}=\\frac{r-r_c}{r_c}",
+    "file": "math/T_scalingderive_3.svg"
+  },
+  {
+    "group": "E_scaling",
+    "label": "E14",
+    "line": 1,
+    "latex": "T=\\frac{\\epsilon}{R}r,\\qquad T(c\\epsilon)=cT(\\epsilon),\\qquad t=\\frac{T-T_c}{T_c}",
+    "file": "math/E_scaling_1.svg"
+  },
+  {
+    "group": "T_chainrule",
+    "label": "T18",
+    "line": 1,
+    "latex": "\\frac{\\partial r}{\\partial T}=\\frac{R}{\\epsilon},\\qquad g_T=\\epsilon F_r\\frac{R}{\\epsilon}=RF_r",
+    "file": "math/T_chainrule_1.svg"
+  },
+  {
+    "group": "T_chainrule",
+    "label": "T18",
+    "line": 2,
+    "latex": "F=H+r\\mathcal{J},\\qquad F_r=H_r+\\mathcal{J}+r\\mathcal{J}_r",
+    "file": "math/T_chainrule_2.svg"
+  },
+  {
+    "group": "T_chainrule",
+    "label": "T18",
+    "line": 3,
+    "latex": "s=-R\\mathcal{J}-RH_r-Rr\\mathcal{J}_r",
+    "file": "math/T_chainrule_3.svg"
+  },
+  {
+    "group": "E_components",
+    "label": "E15",
+    "line": 1,
+    "latex": "s=-\\left(\\frac{\\partial g}{\\partial T}\\right)_{x,\\epsilon,z}=-RF_r",
+    "file": "math/E_components_1.svg"
+  },
+  {
+    "group": "E_components",
+    "label": "E15",
+    "line": 2,
+    "latex": "h=g+Ts=\\epsilon(F-rF_r),\\qquad g=h-Ts",
+    "file": "math/E_components_2.svg"
+  },
+  {
+    "group": "E_lever",
+    "label": "E16",
+    "line": 1,
+    "latex": "\\lambda=\\frac{b-\\bar{x}}{b-a},\\qquad A_{\\rm eq}(\\bar{x})=\\lambda A(a)+(1-\\lambda)A(b)",
+    "file": "math/E_lever_1.svg"
+  },
+  {
+    "group": "E_lever",
+    "label": "E16",
+    "line": 2,
+    "latex": "A\\in\\{g,h,s\\}",
+    "file": "math/E_lever_2.svg"
+  },
+  {
+    "group": "E_mismatch",
+    "label": "E17",
+    "line": 1,
+    "latex": "F=H+r\\mathcal{J},\\quad H=\\frac{h_{\\rm form}}{\\epsilon},\\quad s_{\\rm form}=-R\\mathcal{J}",
+    "file": "math/E_mismatch_1.svg"
+  },
+  {
+    "group": "E_mismatch",
+    "label": "E17",
+    "line": 2,
+    "latex": "\\frac{s-s_{\\rm form}}{R}=-H_r-r\\mathcal{J}_r,\\qquad h-h_{\\rm form}=T(s-s_{\\rm form})",
+    "file": "math/E_mismatch_2.svg"
+  },
+  {
+    "group": "T_contactchain",
+    "label": "T19",
+    "line": 1,
+    "latex": "F_{\\rm R-C}(x,r)=zq(x,r)+rJ(x,q(x,r))",
+    "file": "math/T_contactchain_1.svg"
+  },
+  {
+    "group": "T_contactchain",
+    "label": "T19",
+    "line": 2,
+    "latex": "F_r=J+\\left(z+rJ_q\\right)q_r",
+    "file": "math/T_contactchain_2.svg"
+  },
+  {
+    "group": "T_contactchain",
+    "label": "T19",
+    "line": 3,
+    "latex": "J_q=\\ln\\frac{q^2}{(x-q)(y-q)}=-2/r",
+    "file": "math/T_contactchain_3.svg"
+  },
+  {
+    "group": "T_contactchain",
+    "label": "T19",
+    "line": 4,
+    "latex": "F_r=J+(z-2)q_r",
+    "file": "math/T_contactchain_4.svg"
+  },
+  {
+    "group": "E_stationarity",
+    "label": "E18",
+    "line": 1,
+    "latex": "\\left(\\frac{\\partial F_{\\rm R-C}}{\\partial q}\\right)_{x,r}=z+r\\ln\\frac{q^2}{(x-q)(y-q)}=z-2",
+    "file": "math/E_stationarity_1.svg"
+  },
+  {
+    "group": "E_stationarity",
+    "label": "E18",
+    "line": 2,
+    "latex": "\\left(\\frac{\\partial F_{\\rm R-S}}{\\partial q}\\right)_{x,r}=z",
+    "file": "math/E_stationarity_2.svg"
+  },
+  {
+    "group": "T_slopederive",
+    "label": "T20",
+    "line": 1,
+    "latex": "F_x(a,r)=\\sigma(r),\\qquad F_x(b,r)=\\sigma(r)",
+    "file": "math/T_slopederive_1.svg"
+  },
+  {
+    "group": "T_slopederive",
+    "label": "T20",
+    "line": 2,
+    "latex": "F_{xx}(a,r)a_r+F_{xr}(a,r)=\\sigma_r",
+    "file": "math/T_slopederive_2.svg"
+  },
+  {
+    "group": "T_slopederive",
+    "label": "T20",
+    "line": 3,
+    "latex": "\\frac{d}{dr}[F(b,r)-F(a,r)]=F_r(b,r)-F_r(a,r)+\\sigma(b_r-a_r)",
+    "file": "math/T_slopederive_3.svg"
+  },
+  {
+    "group": "T_slopederive",
+    "label": "T20",
+    "line": 4,
+    "latex": "\\frac{d}{dr}[\\sigma(b-a)]=\\sigma_r(b-a)+\\sigma(b_r-a_r)",
+    "file": "math/T_slopederive_4.svg"
+  },
+  {
+    "group": "E_slopes",
+    "label": "E19",
+    "line": 1,
+    "latex": "\\sigma=\\frac{F(b,r)-F(a,r)}{b-a},\\qquad\\sigma_r=\\frac{F_r(b,r)-F_r(a,r)}{b-a}",
+    "file": "math/E_slopes_1.svg"
+  },
+  {
+    "group": "E_slopes",
+    "label": "E19",
+    "line": 2,
+    "latex": "\\frac{da}{dr}=\\frac{\\sigma_r-F_{xr}(a,r)}{F_{xx}(a,r)},\\qquad\\frac{db}{dr}=\\frac{\\sigma_r-F_{xr}(b,r)}{F_{xx}(b,r)}",
+    "file": "math/E_slopes_2.svg"
+  },
+  {
+    "group": "E_slopes",
+    "label": "E19",
+    "line": 3,
+    "latex": "\\frac{dT}{dx}=\\frac{\\epsilon/R}{dx/dr},\\qquad u=\\ln\\frac{x}{1-x},\\qquad\\frac{dT}{du}=x(1-x)\\frac{dT}{dx}",
+    "file": "math/E_slopes_3.svg"
+  },
+  {
+    "group": "T_mftailderive",
+    "label": "T21",
+    "line": 1,
+    "latex": "0=F_x=z(1-2x)+r\\ln[x/(1-x)]\\quad{\\rm (symmetric\\ outer\\ tangent)}",
+    "file": "math/T_mftailderive_1.svg"
+  },
+  {
+    "group": "T_mftailderive",
+    "label": "T21",
+    "line": 2,
+    "latex": "x\\ll1:\\quad1-2x\\simeq1,\\quad\\ln[x/(1-x)]\\simeq\\ln x",
+    "file": "math/T_mftailderive_2.svg"
+  },
+  {
+    "group": "T_mftailderive",
+    "label": "T21",
+    "line": 3,
+    "latex": "r_{\\rm bin}\\simeq\\frac{z}{\\ln(1/x)},\\qquad x_{\\rm bin}\\simeq e^{-z/r}",
+    "file": "math/T_mftailderive_3.svg"
+  },
+  {
+    "group": "T_uctailderive",
+    "label": "T22",
+    "line": 1,
+    "latex": "x\\ll w:\\quad F_{\\rm U-C}\\simeq x[A(r)+rw\\ln x]",
+    "file": "math/T_uctailderive_1.svg"
+  },
+  {
+    "group": "T_uctailderive",
+    "label": "T22",
+    "line": 2,
+    "latex": "A(r)=\\frac{z(1+w)}{2}-w(1+r)",
+    "file": "math/T_uctailderive_2.svg"
+  },
+  {
+    "group": "T_uctailderive",
+    "label": "T22",
+    "line": 3,
+    "latex": "F_x\\simeq A(r)+rw(\\ln x+1)=0",
+    "file": "math/T_uctailderive_3.svg"
+  },
+  {
+    "group": "T_uctailderive",
+    "label": "T22",
+    "line": 4,
+    "latex": "\\ln x\\simeq-1-\\frac{A(r)}{rw}=\\frac{1}{r}-\\frac{z(1+w)}{2rw}",
+    "file": "math/T_uctailderive_4.svg"
+  },
+  {
+    "group": "E_tails",
+    "label": "E20",
+    "line": 1,
+    "latex": "r_{{\\rm bin},{\\rm MF}}\\sim\\frac{z}{\\ln(1/x)}\\quad (x\\to0)",
+    "file": "math/E_tails_1.svg"
+  },
+  {
+    "group": "E_tails",
+    "label": "E20",
+    "line": 2,
+    "latex": "F_{\\rm U-C}\\sim x\\left[\\frac{z(1+w)}{2}-w(1+r)+rw\\ln x\\right]\\quad(x\\ll w)",
+    "file": "math/E_tails_2.svg"
+  },
+  {
+    "group": "E_tails",
+    "label": "E20",
+    "line": 3,
+    "latex": "\\ln x_{{\\rm bin},{\\rm U-C}}\\sim\\frac{1}{r}-\\frac{z(1+w)}{2rw}",
+    "file": "math/E_tails_3.svg"
+  },
+  {
+    "group": "T_landau",
+    "label": "T23",
+    "line": 1,
+    "latex": "\\delta=x-1/2,\\qquad g(x)=g(1/2)+\\frac{g_{xx}}{2}\\delta^2+\\frac{g_{xxxx}}{24}\\delta^4+\\cdots",
+    "file": "math/T_landau_1.svg"
+  },
+  {
+    "group": "T_landau",
+    "label": "T23",
+    "line": 2,
+    "latex": "g_{xx}=0,\\quad g_{xxxx}<0\\quad\\Longrightarrow\\quad{\\rm not\\ an\\ ordinary\\ critical\\ point}",
+    "file": "math/T_landau_2.svg"
+  },
+  {
+    "group": "T_center_steps",
+    "label": "T24",
+    "line": 1,
+    "latex": "q_x(1/2)=0,\\qquad q_{xx}(1/2)=-2w",
+    "file": "math/T_center_steps_1.svg"
+  },
+  {
+    "group": "T_center_steps",
+    "label": "T24",
+    "line": 2,
+    "latex": "J_{R,xx}(1/2)=4w+\\left(-\\frac{2}{r}\\right)(-2w)=4w+\\frac{4w}{r}",
+    "file": "math/T_center_steps_2.svg"
+  },
+  {
+    "group": "T_center_steps",
+    "label": "T24",
+    "line": 3,
+    "latex": "Z_A=x+yw,\\quad Z_B=y+xw,\\quad Q=P^U_{AB}+P^U_{BA}=\\frac{wxy(1+w)}{Z_AZ_B}",
+    "file": "math/T_center_steps_3.svg"
+  },
+  {
+    "group": "T_center_steps",
+    "label": "T24",
+    "line": 4,
+    "latex": "M_A=P^U_{AA}+P^U_{AB},\\quad J_U=M_A\\ln x+(1-M_A)\\ln y-x\\ln Z_A-y\\ln Z_B-\\frac{Q}{r}",
+    "file": "math/T_center_steps_4.svg"
+  },
+  {
+    "group": "T_center_steps",
+    "label": "T24",
+    "line": 5,
+    "latex": "Q_{xx}(1/2)=-\\frac{32w^2}{(1+w)^3},\\quad J_{U,xx}(1/2)=\\frac{16w}{(1+w)^2}+\\frac{32w^2}{r(1+w)^3}",
+    "file": "math/T_center_steps_5.svg"
+  },
+  {
+    "group": "E_centercurvature",
+    "label": "E21",
+    "line": 1,
+    "latex": "F_{xx,{\\rm R-S}}(1/2)=4r-2zw",
+    "file": "math/E_centercurvature_1.svg"
+  },
+  {
+    "group": "E_centercurvature",
+    "label": "E21",
+    "line": 2,
+    "latex": "F_{xx,{\\rm R-C}}(1/2)=w(4r+4-2z),\\qquad r_{c,{\\rm R-C}}=z/2-1\\quad(z>2)",
+    "file": "math/E_centercurvature_2.svg"
+  },
+  {
+    "group": "E_centercurvature",
+    "label": "E21",
+    "line": 3,
+    "latex": "F_{xx,{\\rm U-S}}(1/2)=4r-\\frac{16zw^2}{(1+w)^3}",
+    "file": "math/E_centercurvature_3.svg"
+  },
+  {
+    "group": "E_centercurvature",
+    "label": "E21",
+    "line": 4,
+    "latex": "F_{xx,{\\rm U-C}}(1/2)=\\frac{16w[r(1+w)-(z-2)w]}{(1+w)^3}",
+    "file": "math/E_centercurvature_4.svg"
+  },
+  {
+    "group": "T_offcenterderive",
+    "label": "T25",
+    "line": 1,
+    "latex": "v=xy,\\quad D=\\sqrt{1+4(K-1)v},\\quad F_{xx,{\\rm R-S}}=-\\frac{2zK}{D^3}+\\frac{r}{v}",
+    "file": "math/T_offcenterderive_1.svg"
+  },
+  {
+    "group": "T_offcenterderive",
+    "label": "T25",
+    "line": 2,
+    "latex": "F_{xxx,{\\rm R-S}}=(1-2x)\\left[\\frac{12zK(K-1)}{D^5}-\\frac{r}{v^2}\\right]",
+    "file": "math/T_offcenterderive_2.svg"
+  },
+  {
+    "group": "T_offcenterderive",
+    "label": "T25",
+    "line": 3,
+    "latex": "x\\neq1/2:\\quad D^2=6(K-1)v\\quad\\Longrightarrow\\quad v_c=\\frac{1}{2(K-1)}",
+    "file": "math/T_offcenterderive_3.svg"
+  },
+  {
+    "group": "E_offcenter",
+    "label": "E22",
+    "line": 1,
+    "latex": "r_c(1-e^{-2/r_c})=\\frac{z}{3\\sqrt{3}},\\qquad v_c=\\frac{1}{2(e^{2/r_c}-1)}",
+    "file": "math/E_offcenter_1.svg"
+  },
+  {
+    "group": "E_offcenter",
+    "label": "E22",
+    "line": 2,
+    "latex": "x_c=\\frac{1\\pm\\sqrt{1-4v_c}}{2},\\qquad v_c<1/4\\quad ({\\rm R-S})",
+    "file": "math/E_offcenter_2.svg"
+  },
+  {
+    "group": "E_pairwise",
+    "label": "E23",
+    "line": 1,
+    "latex": "F_{\\rm R-C}-F_{\\rm R-S}=r(J_R-L),\\qquad F_{\\rm U-C}-F_{\\rm U-S}=r(J_U-L)",
+    "file": "math/E_pairwise_1.svg"
+  },
+  {
+    "group": "E_pairwise",
+    "label": "E23",
+    "line": 2,
+    "latex": "F_{\\rm R-S}-F_{\\rm U-S}=zq-\\frac{z}{2}(P^U_{AB}+P^U_{BA})",
+    "file": "math/E_pairwise_2.svg"
+  },
+  {
+    "group": "E_pairwise",
+    "label": "E23",
+    "line": 3,
+    "latex": "F_{\\rm R-C}-F_{\\rm U-C}=F_{\\rm R-S}-F_{\\rm U-S}+r(J_R-J_U)",
+    "file": "math/E_pairwise_3.svg"
+  },
+  {
+    "group": "T_differenceexample",
+    "label": "T26",
+    "line": 1,
+    "latex": "T_{c,{\\rm U-S}}-T_{c,{\\rm R-S}}=58.4078538823\\ {\\rm K}",
+    "file": "math/T_differenceexample_1.svg"
+  },
+  {
+    "group": "T_differenceexample",
+    "label": "T26",
+    "line": 2,
+    "latex": "T_{c,{\\rm U-C}}-T_{c,{\\rm R-C}}=0.0585924988\\ {\\rm K}",
+    "file": "math/T_differenceexample_2.svg"
+  },
+  {
+    "group": "E_stable",
+    "label": "E24",
+    "line": 1,
+    "latex": "q=\\frac{2wxy}{w+\\sqrt{w^2+4(1-w^2)xy}}",
+    "file": "math/E_stable_1.svg"
+  },
+  {
+    "group": "E_stable",
+    "label": "E24",
+    "line": 2,
+    "latex": "d_0=1+D,\\quad P_{AA}=\\frac{2x^2}{d_0}\\left(1+\\frac{2(K-1)y}{d_0}\\right)",
+    "file": "math/E_stable_2.svg"
+  },
+  {
+    "group": "E_stable",
+    "label": "E24",
+    "line": 3,
+    "latex": "P_{BB}=\\frac{2y^2}{d_0}\\left(1+\\frac{2(K-1)x}{d_0}\\right)",
+    "file": "math/E_stable_3.svg"
+  },
+  {
+    "group": "T_qdifferentiate",
+    "label": "T27",
+    "line": 1,
+    "latex": "2\\ln q-\\ln(x-q)-\\ln(y-q)=-2b",
+    "file": "math/T_qdifferentiate_1.svg"
+  },
+  {
+    "group": "T_qdifferentiate",
+    "label": "T27",
+    "line": 2,
+    "latex": "\\left(\\frac{2}{q}+\\frac{1}{x-q}+\\frac{1}{y-q}\\right)q_b=-2",
+    "file": "math/T_qdifferentiate_2.svg"
+  },
+  {
+    "group": "T_qdifferentiate",
+    "label": "T27",
+    "line": 3,
+    "latex": "\\frac{db}{dT}=-\\frac{b}{T},\\qquad\\frac{db}{dr}=-\\frac{1}{r^2}",
+    "file": "math/T_qdifferentiate_3.svg"
+  },
+  {
+    "group": "E_contact_derivatives",
+    "label": "E26",
+    "line": 1,
+    "latex": "\\frac{\\partial q}{\\partial b}=-\\frac{2}{2/q+1/(x-q)+1/(y-q)}",
+    "file": "math/E_contact_derivatives_1.svg"
+  },
+  {
+    "group": "E_contact_derivatives",
+    "label": "E26",
+    "line": 2,
+    "latex": "u_A=C^U_{B\\mid A},\\quad u_B=C^U_{A\\mid B},\\qquad\\frac{\\partial u_j}{\\partial b}=-u_j(1-u_j)",
+    "file": "math/E_contact_derivatives_2.svg"
+  },
+  {
+    "group": "E_widget_thermo",
+    "label": "E27",
+    "line": 1,
+    "latex": "s=s_{\\rm form}+\\frac{b}{T}\\frac{\\partial h_{\\rm form}}{\\partial b}-b\\frac{\\partial s_{\\rm form}}{\\partial b}",
+    "file": "math/E_widget_thermo_1.svg"
+  },
+  {
+    "group": "E_widget_thermo",
+    "label": "E27",
+    "line": 2,
+    "latex": "h=h_{\\rm form}+b\\frac{\\partial h_{\\rm form}}{\\partial b}-Tb\\frac{\\partial s_{\\rm form}}{\\partial b}",
+    "file": "math/E_widget_thermo_2.svg"
+  },
+  {
+    "group": "E_widget_thermo",
+    "label": "E27",
+    "line": 3,
+    "latex": "\\frac{\\partial s_C}{\\partial b}=-R\\sum_{ij}\\frac{\\partial P_{ij}}{\\partial b}\\ln C_{i\\mid j}",
+    "file": "math/E_widget_thermo_3.svg"
+  },
+  {
+    "group": "T_fdwhy",
+    "label": "T28",
+    "line": 1,
+    "latex": "f(r+d)=f(r)+d f^{\\prime}(r)+\\frac{d^2}{2}f^{\\prime\\prime}(r)+\\cdots",
+    "file": "math/T_fdwhy_1.svg"
+  },
+  {
+    "group": "T_fdwhy",
+    "label": "T28",
+    "line": 2,
+    "latex": "\\frac{f(r+d)-f(r-d)}{2d}=f^{\\prime}(r)+O(d^2)",
+    "file": "math/T_fdwhy_2.svg"
+  },
+  {
+    "group": "T_fdwhy",
+    "label": "T28",
+    "line": 3,
+    "latex": "\\frac{-f(r+2d)+8f(r+d)-8f(r-d)+f(r-2d)}{12d}=f^{\\prime}(r)+O(d^4)",
+    "file": "math/T_fdwhy_3.svg"
+  },
+  {
+    "group": "E_fd",
+    "label": "E25",
+    "line": 1,
+    "latex": "F_{xr}\\simeq\\frac{-F_x(r+2d)+8F_x(r+d)-8F_x(r-d)+F_x(r-2d)}{12d}",
+    "file": "math/E_fd_1.svg"
+  },
+  {
+    "group": "E_fd",
+    "label": "E25",
+    "line": 2,
+    "latex": "d=\\max(10^{-5},10^{-4}r)",
+    "file": "math/E_fd_2.svg"
+  },
+  {
+    "group": "E_grid_curvature",
+    "label": "E28",
+    "line": 1,
+    "latex": "g_{xx,i}\\simeq\\frac{2}{x_{i+1}-x_{i-1}}\\left[\\frac{g_{i+1}-g_i}{x_{i+1}-x_i}-\\frac{g_i-g_{i-1}}{x_i-x_{i-1}}\\right]",
+    "file": "math/E_grid_curvature_1.svg"
+  },
+  {
+    "group": "T_jetexample",
+    "label": "T29",
+    "line": 1,
+    "latex": "f(x+d)=a_0+a_1d+a_2d^2+\\cdots,\\quad a_0=f(x),\\quad a_1=f_x(x),\\quad a_2=f_{xx}(x)/2",
+    "file": "math/T_jetexample_1.svg"
+  },
+  {
+    "group": "T_jetexample",
+    "label": "T29",
+    "line": 2,
+    "latex": "(1+2d)(3+4d)=3+10d+8d^2",
+    "file": "math/T_jetexample_2.svg"
+  },
+  {
+    "group": "E_ad",
+    "label": "E29",
+    "line": 1,
+    "latex": "a_n=\\frac{f^{(n)}}{n!},\\qquad (ab)_n=\\sum_{k=0}^n a_kb_{n-k}",
+    "file": "math/E_ad_1.svg"
+  },
+  {
+    "group": "E_ad",
+    "label": "E29",
+    "line": 2,
+    "latex": "c=a/b:\\quad c_0=a_0/b_0,\\quad c_n=\\frac{a_n-\\sum_{k=1}^n b_kc_{n-k}}{b_0}",
+    "file": "math/E_ad_2.svg"
+  },
+  {
+    "group": "E_ad",
+    "label": "E29",
+    "line": 3,
+    "latex": "c=e^a:\\quad c_0=e^{a_0},\\quad c_n=\\frac{1}{n}\\sum_{k=1}^n ka_kc_{n-k}",
+    "file": "math/E_ad_3.svg"
+  },
+  {
+    "group": "E_ad",
+    "label": "E29",
+    "line": 4,
+    "latex": "c=\\ln a:\\quad c_0=\\ln a_0,\\quad c^{\\prime}=a^{\\prime}/a,\\qquad\\sqrt{a}=e^{(\\ln a)/2}",
+    "file": "math/E_ad_4.svg"
+  },
+  {
+    "group": "T_error",
+    "label": "T30",
+    "line": 1,
+    "latex": "e_{\\rm abs}=|v_{\\rm computed}-v_{\\rm reference}|,\\qquad e_{\\rm scaled}=\\frac{|v_{\\rm computed}-v_{\\rm reference}|}{\\max(1,|v_{\\rm reference}|)}",
+    "file": "math/T_error_1.svg"
+  }
+]

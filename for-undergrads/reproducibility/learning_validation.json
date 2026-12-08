@@ -1,0 +1,560 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Ten-site equimolar arrangement count",
+      "passed": true,
+      "detail": {
+        "actual": 252,
+        "expected": 252,
+        "absolute_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "MF worked h at equimolar composition",
+      "passed": true,
+      "detail": {
+        "actual": 1247.169392722986,
+        "expected": 1247.169392722986,
+        "absolute_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "MF worked s at equimolar composition",
+      "passed": true,
+      "detail": {
+        "actual": 5.763146321643979,
+        "expected": 5.763146321643979,
+        "absolute_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "MF worked g at 100K",
+      "passed": true,
+      "detail": {
+        "actual": 670.854760558588,
+        "expected": 670.854760558588,
+        "absolute_tolerance": 1e-06
+      }
+    },
+    {
+      "name": "MF worked g at 300K",
+      "passed": true,
+      "detail": {
+        "actual": -481.7745037702077,
+        "expected": -481.774503770208,
+        "absolute_tolerance": 1e-09
+      }
+    },
+    {
+      "name": "MF binodal benchmark at x .1",
+      "passed": true,
+      "detail": {
+        "actual": 2.1845741439044093,
+        "expected": 2.18457414390441,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "MF spinodal benchmark at x .1",
+      "passed": true,
+      "detail": {
+        "actual": 1.0800000000000003,
+        "expected": 1.08,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "MF200K spinodal example",
+      "passed": true,
+      "detail": {
+        "actual": 0.21132486540518708,
+        "expected": 0.21132486540518713,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "Lever-rule worked example",
+      "passed": true,
+      "detail": {
+        "actual": 0.7500000000000001,
+        "expected": 0.75,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "Logit worked example",
+      "passed": true,
+      "detail": {
+        "actual": -4.59511985013459,
+        "expected": -4.59511985013459,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "Equimolar reciprocal q",
+      "passed": true,
+      "detail": {
+        "actual": 0.13447071068499755,
+        "expected": 0.13447071068499755,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "U central columns x=0.2,r=1.0",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0.20000000000000004,
+          0.8
+        ],
+        "expected": [
+          0.2,
+          0.8
+        ],
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "U collected J identity x=0.2,r=1.0",
+      "passed": true,
+      "detail": {
+        "actual": -0.3661401637123345,
+        "expected": -0.3661401637123344,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "R-S analytic second and third derivatives x=0.2,r=1.0",
+      "passed": true,
+      "detail": {
+        "actual": [
+          -1.4736406208656874,
+          11.470836919104805
+        ],
+        "expected": [
+          -1.4736406208656856,
+          11.470836919104787
+        ],
+        "absolute_tolerance": 2e-10
+      }
+    },
+    {
+      "name": "U central columns x=0.13,r=0.7",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0.13,
+          0.8700000000000001
+        ],
+        "expected": [
+          0.13,
+          0.87
+        ],
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "U collected J identity x=0.13,r=0.7",
+      "passed": true,
+      "detail": {
+        "actual": -0.21733557152800947,
+        "expected": -0.2173355715280093,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "R-S analytic second and third derivatives x=0.13,r=0.7",
+      "passed": true,
+      "detail": {
+        "actual": [
+          -2.3554373792224848,
+          33.410560783550764
+        ],
+        "expected": [
+          -2.3554373792224856,
+          33.4105607835508
+        ],
+        "absolute_tolerance": 2e-10
+      }
+    },
+    {
+      "name": "U central columns x=0.37,r=2.1",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0.37,
+          0.6300000000000001
+        ],
+        "expected": [
+          0.37,
+          0.63
+        ],
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "U collected J identity x=0.37,r=2.1",
+      "passed": true,
+      "detail": {
+        "actual": -0.6220635814900477,
+        "expected": -0.6220635814900477,
+        "absolute_tolerance": 1e-12
+      }
+    },
+    {
+      "name": "R-S analytic second and third derivatives x=0.37,r=2.1",
+      "passed": true,
+      "detail": {
+        "actual": [
+          1.0657498197409678,
+          -2.1084058140139375
+        ],
+        "expected": [
+          1.065749819740967,
+          -2.108405814013934
+        ],
+        "absolute_tolerance": 2e-10
+      }
+    },
+    {
+      "name": "R centered entropy curvature r=0.5",
+      "passed": true,
+      "detail": {
+        "actual": -0.8120116994196762,
+        "expected": -0.8120116994196762,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "U centered entropy curvature r=0.5",
+      "passed": true,
+      "detail": {
+        "actual": 0.03895398411274131,
+        "expected": 0.038953984112741535,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "R centered entropy curvature r=1.0",
+      "passed": true,
+      "detail": {
+        "actual": -1.4715177646857693,
+        "expected": -1.4715177646857693,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "U centered entropy curvature r=1.0",
+      "passed": true,
+      "detail": {
+        "actual": -0.23834300632936145,
+        "expected": -0.23834300632936056,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "R centered entropy curvature r=2.0",
+      "passed": true,
+      "detail": {
+        "actual": 8.881784197001252e-16,
+        "expected": 0.0,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "U centered entropy curvature r=2.0",
+      "passed": true,
+      "detail": {
+        "actual": 1.8418174352742636,
+        "expected": 1.8418174352742636,
+        "absolute_tolerance": 1e-11
+      }
+    },
+    {
+      "name": "All 69 research mathematical lines retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Every research line matches its source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 30 equation groups explained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 14 research figures included once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 8 teaching schematics included",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: binodal.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: critical_and_triple_events.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: epsilon_temperature_scaling.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: free_energy_components_and_equilibrium.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: phase_census.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: slope_validation.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: spinodal.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research data unchanged: validation_benchmarks.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 01_contact_balance_and_dilute_limits.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 01_contact_balance_and_dilute_limits.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 01_contact_balance_and_dilute_limits.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 02_free_energy_and_convex_envelopes.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 02_free_energy_and_convex_envelopes.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 02_free_energy_and_convex_envelopes.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 03_phase_diagrams_linear.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 03_phase_diagrams_linear.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 03_phase_diagrams_linear.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 04_phase_diagrams_logit.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 04_phase_diagrams_logit.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 04_phase_diagrams_logit.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 05_reduced_energy_temperature.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 05_reduced_energy_temperature.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 05_reduced_energy_temperature.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 06_each_model_critical_scaling.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 06_each_model_critical_scaling.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 06_each_model_critical_scaling.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 07_epsilon_temperature_scaling.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 07_epsilon_temperature_scaling.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 07_epsilon_temperature_scaling.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 08_thermodynamic_components.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 08_thermodynamic_components.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 08_thermodynamic_components.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 09_formula_thermodynamic_consistency.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 09_formula_thermodynamic_consistency.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 09_formula_thermodynamic_consistency.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 10_binodal_slopes.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 10_binodal_slopes.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 10_binodal_slopes.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 11_dilute_wings_and_asymptote.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 11_dilute_wings_and_asymptote.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 11_dilute_wings_and_asymptote.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 12_reentrance_and_offcenter_criticality.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 12_reentrance_and_offcenter_criticality.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 12_reentrance_and_offcenter_criticality.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 13_pairwise_model_comparisons.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 13_pairwise_model_comparisons.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 13_pairwise_model_comparisons.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 14_components_low_and_high_temperature.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 14_components_low_and_high_temperature.png",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: 14_components_low_and_high_temperature.svg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Research figure unchanged: manifest.json",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 82,
+  "research_lines": 69,
+  "research_equation_groups": 30,
+  "research_figures": 14,
+  "teaching_schematics": 8
+}

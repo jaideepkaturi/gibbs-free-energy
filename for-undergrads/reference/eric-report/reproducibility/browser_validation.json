@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "widget vector equations present",
+      "passed": true
+    },
+    {
+      "name": "widget equations have nonzero geometry",
+      "passed": true
+    },
+    {
+      "name": "thermodynamic entropy view recalculates",
+      "passed": true
+    },
+    {
+      "name": "CSV download",
+      "passed": true
+    },
+    {
+      "name": "mobile page fits",
+      "passed": true
+    },
+    {
+      "name": "report has all 69 vector math lines",
+      "passed": true
+    },
+    {
+      "name": "report has all 14 figure images",
+      "passed": true
+    },
+    {
+      "name": "report uses Times New Roman",
+      "passed": true
+    },
+    {
+      "name": "figure captions follow the new order",
+      "passed": true
+    },
+    {
+      "name": "report equations have nonzero geometry",
+      "passed": true
+    },
+    {
+      "name": "mobile report fits",
+      "passed": true
+    },
+    {
+      "name": "no runtime errors",
+      "passed": true
+    },
+    {
+      "name": "no external requests",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "final_inline_check": {
+    "status": "PASS",
+    "result": {
+      "math": 69,
+      "figures": 14,
+      "subscripts": 13,
+      "superscripts": 9,
+      "rawVariableTokens": false,
+      "font": "\"Times New Roman\", Times, serif"
+    },
+    "errors": []
+  }
+}

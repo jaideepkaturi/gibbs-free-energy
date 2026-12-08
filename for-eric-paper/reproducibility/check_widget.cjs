@@ -1,0 +1,7 @@
+const fs=require('fs'),vm=require('vm'),path=require('path');process.chdir(path.join(__dirname,'..')); 
+const html=fs.readFileSync('widgets/index.html','utf8');const code=html.match(/<script>([\s\S]*)<\/script>/)[1];
+const ctx={console};vm.createContext(ctx);vm.runInContext(code,ctx);const E=ctx.GibbsExplorer;
+const fixtures=JSON.parse(fs.readFileSync('reproducibility/widget_fixtures.json'));
+let worst=0,count=0;for(const f of fixtures){const v=E.evaluate(f.model,f.x,f.T_K,f.z,f.epsilon_J_mol);for(const [key,ref] of Object.entries({g:f.g_J_mol,h_form:f.h_form_J_mol,s_form:f.s_form_J_mol_K,h_thermo:f.h_thermo_J_mol,s_thermo:f.s_thermo_J_mol_K,P_AA:f.P_AA_AB_BA_BB[0],P_AB:f.P_AA_AB_BA_BB[1],P_BA:f.P_AA_AB_BA_BB[2],P_BB:f.P_AA_AB_BA_BB[3]})){const err=Math.abs(v[key]-ref)/Math.max(1,Math.abs(ref));worst=Math.max(worst,err);if(err>1e-10)throw Error(f.model+' '+key+' mismatch '+err);count++;}}
+const topology=[];for(const [m,T,n] of [['R-S',40,2],['R-S',100,1],['R-S',163,2],['R-S',164,0],['U-C',170,2],['U-S',40,2]]){const x=E.grid(),g=x.map(x=>E.evaluate(m,x,T,6,831.446261815324).g),gaps=E.hullGaps(x,g);if(gaps.length!==n)throw Error('Topology '+m+' '+T+': '+gaps.length+' vs '+n);topology.push({model:m,T,gaps:gaps.length});}
+const result={status:'PASS',comparison_count:count,max_scaled_error:worst,tolerance:1e-10,topology};fs.writeFileSync('reproducibility/widget_validation.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

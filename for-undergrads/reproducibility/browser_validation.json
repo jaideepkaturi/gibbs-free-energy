@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "All 24 chapters linked",
+      "passed": true
+    },
+    {
+      "name": "Full guide opens",
+      "passed": true
+    },
+    {
+      "name": "All 24 chapter sections present",
+      "passed": true
+    },
+    {
+      "name": "All 14 research figures and 8 schematics embedded",
+      "passed": true
+    },
+    {
+      "name": "Every rendered equation has visible geometry",
+      "passed": true
+    },
+    {
+      "name": "All research equation groups present",
+      "passed": true
+    },
+    {
+      "name": "Teaching derivations present",
+      "passed": true
+    },
+    {
+      "name": "SVG identifiers are unique",
+      "passed": true
+    },
+    {
+      "name": "Times typography",
+      "passed": true
+    },
+    {
+      "name": "No unresolved insertion directives",
+      "passed": true
+    },
+    {
+      "name": "Contents links resolve",
+      "passed": true
+    },
+    {
+      "name": "Mobile guide has no page overflow",
+      "passed": true
+    },
+    {
+      "name": "Individual chapter opens",
+      "passed": true
+    },
+    {
+      "name": "Individual chapter embeds figures",
+      "passed": true
+    },
+    {
+      "name": "Included explorer calculates offline",
+      "passed": true
+    },
+    {
+      "name": "No runtime errors",
+      "passed": true
+    },
+    {
+      "name": "No external requests",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "external": []
+}

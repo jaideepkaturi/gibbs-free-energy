@@ -1,0 +1,51 @@
+{
+  "prepared_date": "2026-12-07",
+  "source_thread_id": "6b160185-6d68-83ea-93fa-46b469a612fa",
+  "originals": [
+    {
+      "file": "sources/IMG_1B37A706-5E76-46A1-8FAE-89471B179468.jpeg",
+      "bytes": 323767,
+      "sha256": "a388bfd49efbb2e11eb7a966196ba3f9d3713167c0ce067d3443c86efd930cd4"
+    },
+    {
+      "file": "sources/IMG_21C59DF0-C591-45D3-8E1E-A6623950A67F.jpeg",
+      "bytes": 285974,
+      "sha256": "5fadb0bf10a4e9565b9a3bc90abb35857f7cea792a49ef9ca55b6e8103c5f1d4"
+    },
+    {
+      "file": "sources/IMG_21EF968F-368F-45C7-A65E-051400D5E2AD.jpeg",
+      "bytes": 238409,
+      "sha256": "6458ef9d7a114f1b15e4fc0b7c5cb50072498018c3ab4b565e0f3a0dbf380f70"
+    },
+    {
+      "file": "sources/IMG_520B0AEA-DB43-49E7-8B16-5033729AA097.jpeg",
+      "bytes": 365806,
+      "sha256": "e99d3395b2da2f3bc66ee3b58ab9e91c92b1ddff0f7974fd3a286b8f80b9d264"
+    },
+    {
+      "file": "sources/IMG_6414.jpeg",
+      "bytes": 512599,
+      "sha256": "dc202e6b0558b61e10b79b158d2c8de2d8f748a68685a3a19de57cf4a07c6a8a"
+    },
+    {
+      "file": "sources/IMG_6415.jpeg",
+      "bytes": 569812,
+      "sha256": "185cf9361d7aa745daee24e3d06fc07d8e49ea892917d2063f89fded1c40df6d"
+    },
+    {
+      "file": "sources/IMG_6416.jpeg",
+      "bytes": 512148,
+      "sha256": "ad69c677a6a2f6aec3989e7626639b1b31fc9a14e1e1fcc7a5ad35f10abbb520"
+    },
+    {
+      "file": "sources/IMG_8B99BED0-D35B-44D7-8BAA-B19E22C055FC.jpeg",
+      "bytes": 353382,
+      "sha256": "6790d7267a9d42b62554b20f1895e145a715ed588edf03beead9863823088020"
+    },
+    {
+      "file": "sources/IMG_C671A070-D696-46E7-846A-678CAE313DD2.jpeg",
+      "bytes": 384900,
+      "sha256": "2f55f552120c93821f5511eb15e81ba2caeab8f1ae6df038cfe80a3cb8d311fc"
+    }
+  ]
+}

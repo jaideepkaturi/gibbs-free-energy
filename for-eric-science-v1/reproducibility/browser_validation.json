@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "widget vector equations present",
+      "passed": true
+    },
+    {
+      "name": "widget equations have nonzero geometry",
+      "passed": true
+    },
+    {
+      "name": "thermodynamic entropy view recalculates",
+      "passed": true
+    },
+    {
+      "name": "CSV download",
+      "passed": true
+    },
+    {
+      "name": "mobile page fits",
+      "passed": true
+    },
+    {
+      "name": "report has all 64 vector math lines",
+      "passed": true
+    },
+    {
+      "name": "report has all 14 figure images",
+      "passed": true
+    },
+    {
+      "name": "report equations have nonzero geometry",
+      "passed": true
+    },
+    {
+      "name": "no runtime errors",
+      "passed": true
+    },
+    {
+      "name": "no external requests",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "externalRequests": []
+}

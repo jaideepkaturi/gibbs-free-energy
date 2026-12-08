@@ -1,0 +1,203 @@
+{
+  "version": "WM-1",
+  "constants": {
+    "R_J_mol_K": 8.31446261815324,
+    "epsilon_J_mol": 831.446261815324,
+    "epsilon_over_R_K": 100,
+    "z": 6
+  },
+  "numerics": {
+    "composition_min": 1e-10,
+    "composition_max": 0.9999999999,
+    "temperature_min_K": 15,
+    "temperature_max_K": 360,
+    "grid_note": "Union of linear interior and logarithmic tails, mirrored about 0.5. Global hull detection on sampled domain followed by bounded tangent refinement. Censored endpoints retained and flagged. Very narrow gaps smaller than grid spacing can be missed.",
+    "temperature_sample_count": 357,
+    "censored_gap_count": 112,
+    "resolved_tangent_max_residual": 1.5048913434845268e-07,
+    "sampled_support_min": -1.5797934778238141e-18,
+    "unrefined_uncensored_endpoint_rows": 24
+  },
+  "models": {
+    "MF": {
+      "center_thresholds": [
+        {
+          "x": 0.5,
+          "r": 3.0,
+          "T_K": 300.0,
+          "F_xxxx": 95.99999999999997,
+          "support_min": 0.0,
+          "classification": "ordinary critical candidate with global sampled support"
+        }
+      ],
+      "offcenter_candidates": [],
+      "triple_events": [],
+      "highest_ordinary_critical_r": 3.0
+    },
+    "R-S": {
+      "center_thresholds": [
+        {
+          "x": 0.5,
+          "r": 0.6613168113271669,
+          "T_K": 66.1316811327167,
+          "F_xxxx": -9.038561009874751,
+          "support_min": -0.08355568877956632,
+          "classification": "center local-stability threshold; not ordinary critical"
+        },
+        {
+          "x": 0.5,
+          "r": 1.6153489507841576,
+          "T_K": 161.53489507841576,
+          "F_xxxx": -3.365506457992204,
+          "support_min": -0.001058659993747324,
+          "classification": "center local-stability threshold; not ordinary critical"
+        }
+      ],
+      "offcenter_candidates": [
+        {
+          "x": 0.29758542963575785,
+          "r": 1.6374308157841118,
+          "T_K": 163.74308157841116,
+          "F_xxxx": 9.794216786974836,
+          "support_min": 2.498001805406602e-16,
+          "classification": "ordinary critical candidate with global sampled support"
+        }
+      ],
+      "triple_events": [
+        {
+          "x_a": 3.837806877595925e-06,
+          "x_middle": 0.5,
+          "x_b": 0.9999961621931224,
+          "r": 0.48089521815246694,
+          "T_K": 48.08952181524669,
+          "support_min": 9.664984741350469e-17
+        },
+        {
+          "x_a": 0.19221121806162578,
+          "x_middle": 0.5,
+          "x_b": 0.8077887819383742,
+          "r": 1.625618163823994,
+          "T_K": 162.5618163823994,
+          "support_min": -2.220446049250313e-16
+        }
+      ],
+      "highest_ordinary_critical_r": 1.6374308157841118
+    },
+    "R-C": {
+      "center_thresholds": [
+        {
+          "x": 0.5,
+          "r": 1.9999999999999978,
+          "T_K": 199.99999999999977,
+          "F_xxxx": 14.28033024949939,
+          "support_min": 0.0,
+          "classification": "ordinary critical candidate with global sampled support"
+        }
+      ],
+      "offcenter_candidates": [],
+      "triple_events": [],
+      "highest_ordinary_critical_r": 1.9999999999999978
+    },
+    "U-S": {
+      "center_thresholds": [
+        {
+          "x": 0.5,
+          "r": 0.6787809787765451,
+          "T_K": 67.87809787765451,
+          "F_xxxx": -29.529517650131453,
+          "support_min": -0.09212260026278746,
+          "classification": "center local-stability threshold; not ordinary critical"
+        },
+        {
+          "x": 0.5,
+          "r": 2.221509354607136,
+          "T_K": 222.15093546071358,
+          "F_xxxx": 50.190662610066646,
+          "support_min": 0.0,
+          "classification": "ordinary critical candidate with global sampled support"
+        }
+      ],
+      "offcenter_candidates": [],
+      "triple_events": [
+        {
+          "x_a": 0.000977625204305853,
+          "x_middle": 0.5,
+          "x_b": 0.9990223747956941,
+          "r": 0.4801389237186068,
+          "T_K": 48.01389237186068,
+          "support_min": -1.235990476633475e-16
+        }
+      ],
+      "highest_ordinary_critical_r": 2.221509354607136
+    },
+    "U-C": {
+      "center_thresholds": [
+        {
+          "x": 0.5,
+          "r": 0.5357187167428924,
+          "T_K": 53.57187167428924,
+          "F_xxxx": -25.84230299237209,
+          "support_min": -0.19082880761330195,
+          "classification": "center local-stability threshold; not ordinary critical"
+        },
+        {
+          "x": 0.5,
+          "r": 1.2277069621305683,
+          "T_K": 122.77069621305682,
+          "F_xxxx": -54.88461814864391,
+          "support_min": -0.16419669127892736,
+          "classification": "center local-stability threshold; not ordinary critical"
+        }
+      ],
+      "offcenter_candidates": [
+        {
+          "x": 0.1566063374065477,
+          "r": 2.0005859249878784,
+          "T_K": 200.05859249878785,
+          "F_xxxx": 296.94379778906614,
+          "support_min": 6.50868248186498e-15,
+          "classification": "ordinary critical candidate with global sampled support"
+        }
+      ],
+      "triple_events": [
+        {
+          "x_a": 0.020318963570751244,
+          "x_middle": 0.5,
+          "x_b": 0.9796810364292488,
+          "r": 1.6512237768143636,
+          "T_K": 165.12237768143635,
+          "support_min": -4.85722573273506e-16
+        }
+      ],
+      "highest_ordinary_critical_r": 2.0005859249878784
+    }
+  },
+  "consistency": {
+    "MF": {
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 7.042623776290045e-19,
+      "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 0.0,
+      "at_T100K_max_abs_reciprocity": 0.0
+    },
+    "R-S": {
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 490.4167707657422,
+      "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 4.904167707657423,
+      "at_T100K_max_abs_reciprocity": 0.0
+    },
+    "R-C": {
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 326.944513843828,
+      "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 3.2694451384382806,
+      "at_T100K_max_abs_reciprocity": 0.0
+    },
+    "U-S": {
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 490.41677076574234,
+      "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 4.9041677076574235,
+      "at_T100K_max_abs_reciprocity": 0.051712708833707405
+    },
+    "U-C": {
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 326.94451384382825,
+      "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 3.2694451384382823,
+      "at_T100K_max_abs_reciprocity": 0.051712708833707405
+    }
+  },
+  "figures": 14
+}
