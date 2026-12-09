@@ -11,12 +11,22 @@
     "composition_max": 0.9999999999,
     "temperature_min_K": 15,
     "temperature_max_K": 360,
-    "grid_note": "Union of linear interior and logarithmic tails, mirrored about 0.5. Global hull detection on sampled domain followed by bounded tangent refinement. Censored endpoints retained and flagged. Very narrow gaps smaller than grid spacing can be missed.",
-    "temperature_sample_count": 357,
-    "censored_gap_count": 112,
-    "resolved_tangent_max_residual": 1.5048913434845268e-07,
-    "sampled_support_min": -1.5797934778238141e-18,
-    "unrefined_uncensored_endpoint_rows": 24
+    "grid_note": "Linear/logarithmic seed grid with local critical augmentation; position-converged tangent refinement and endpoint-reinserted hull. Finite searches can still miss arbitrarily narrow gaps.",
+    "temperature_sample_count": 6429,
+    "censored_gap_count": 598,
+    "resolved_tangent_max_residual": 5.328117973010585e-21,
+    "sampled_support_min": -8.881784197001252e-16,
+    "unrefined_uncensored_endpoint_rows": 0,
+    "temperature_sample_count_by_model": {
+      "MF": 1027,
+      "R-S": 1524,
+      "R-C": 1003,
+      "U-S": 1363,
+      "U-C": 1512
+    },
+    "composition_snapshot_nodes": 2251,
+    "solver": "50-digit position-converged tangents; independent 75-digit residual/curvature check",
+    "sampling": "event-separated adaptive temperature refinement; midpoint checks for phase and component curves"
   },
   "models": {
     "MF": {
@@ -174,7 +184,7 @@
   },
   "consistency": {
     "MF": {
-      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 7.042623776290045e-19,
+      "at_T100K_max_abs_h_thermo_minus_form_J_mol": 5.634099021032036e-18,
       "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 0.0,
       "at_T100K_max_abs_reciprocity": 0.0
     },
@@ -191,12 +201,12 @@
     "U-S": {
       "at_T100K_max_abs_h_thermo_minus_form_J_mol": 490.41677076574234,
       "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 4.9041677076574235,
-      "at_T100K_max_abs_reciprocity": 0.051712708833707405
+      "at_T100K_max_abs_reciprocity": 0.05171289526733433
     },
     "U-C": {
       "at_T100K_max_abs_h_thermo_minus_form_J_mol": 326.94451384382825,
       "at_T100K_max_abs_s_thermo_minus_form_J_mol_K": 3.2694451384382823,
-      "at_T100K_max_abs_reciprocity": 0.051712708833707405
+      "at_T100K_max_abs_reciprocity": 0.05171289526733433
     }
   },
   "figures": 14

@@ -4,19 +4,19 @@
   "checks": [
     {
       "name": "scaled_F_xr_error",
-      "max_error": 3.741812445315047e-12,
+      "max_error": 5.541789249718931e-12,
       "tolerance": 1e-08,
       "passed": true
     },
     {
       "name": "scaled_step_change",
-      "max_error": 3.368140344718766e-11,
+      "max_error": 2.8988055113657046e-11,
       "tolerance": 1e-08,
       "passed": true
     },
     {
       "name": "scaled_endpoint_derivative_error",
-      "max_error": 2.295253741381804e-06,
+      "max_error": 8.181603664882288e-07,
       "tolerance": 2e-05,
       "passed": true
     }

@@ -91,37 +91,90 @@ def hull_indices(x,y):
         stack.append(k)
     return np.array(stack,dtype=int)
 
-def phase_gaps(model,r,z=6,grid=None,refine=True):
-    """Global sampled convex hull followed by bounded common-tangent solves.
+def resolution_grid(model,r,z=6,grid=None):
+    """Refine the hull/root search around known ordinary critical compositions."""
+    from pathlib import Path
+    import json
+    from functools import lru_cache
+    x=xgrid() if grid is None else np.asarray(grid)
+    if z!=6:return x
+    path=Path(__file__).with_name('results_summary.json')
+    if not path.exists():return x
+    if not hasattr(resolution_grid,'events'):
+        resolution_grid.events=json.loads(path.read_text())['models']
+    info=resolution_grid.events[model];rc=info['highest_ordinary_critical_r']
+    if not (0<rc-r<.03):return x
+    centers=[.5] if not info['offcenter_candidates'] else [v for c in info['offcenter_candidates'] for v in (c['x'],1-c['x']) if abs(c['r']-rc)<1e-6]
+    additions=[]
+    for xc in centers:
+        offsets=np.r_[0,np.geomspace(1e-5,.08,80),np.linspace(0,.08,161)]
+        additions.extend(xc+offsets);additions.extend(xc-offsets)
+    a=np.asarray(additions);a=a[(a>=x[0])&(a<=x[-1])]
+    xx=np.unique(np.r_[x,a,1-a]);return xx[np.r_[True,np.diff(logit(xx))>1e-9]]
 
-    Endpoint contacts with numerical domain boundaries are explicitly censored.
-    The sampled support residual is a necessary numerical check, not a proof.
+def _phase_gaps_once(model,r,z=6,grid=None,refine=True):
+    """Global hull seeds plus 50-digit, position-converged common tangents.
+
+    Refined means distinct locally stable endpoints, converged Newton position
+    corrections, and a supporting line on an augmented stationary-point grid.
+    Censored/rejected intervals remain explicit diagnostic records.
     """
-    x=xgrid() if grid is None else grid;y=F(model,x,r,z);ix=hull_indices(x,y);out=[]
+    from precision import polish,check_pair
+    x=resolution_grid(model,r,z,grid);y=F(model,x,r,z);ix=hull_indices(x,y);out=[];curvature=derivatives(model,x,r,z,order=2)[2]
     for i,j in zip(ix[:-1],ix[1:]):
-        if j-i<3 or x[j]-x[i]<1e-6:continue
+        if j-i<3 or x[j]-x[i]<1e-7:continue
+        if not np.any(curvature[i:j+1]<-1e-12):continue
         a,b=float(x[i]),float(x[j]);censored=i==0 or j==len(x)-1
-        def residual(v):
-            aa,bb=expit(v);fa,da=derivatives(model,aa,r,z,order=1);fb,db=derivatives(model,bb,r,z,order=1);s=(fb-fa)/(bb-aa)
-            return np.array([da-s,db-s],float)
-        converged=False
+        converged=False;info={};error='';support_points=x
         if refine and not censored:
-            # Bind each endpoint near its own hull seed to avoid the a=b root.
-            width=b-a;lo=np.array([max(x[0],a-width*.15),max(a+width*.3,b-width*.15)])
-            hi=np.array([min(a+width*.15,b-width*.3),min(x[-1],b+width*.15)])
             try:
-                sol=least_squares(residual,logit([a,b]),bounds=(logit(lo),logit(hi)),xtol=2e-13,ftol=2e-13,gtol=2e-13,max_nfev=120)
-                a,b=map(float,expit(sol.x));converged=bool(sol.success and max(abs(residual(sol.x)))<2e-7)
-            except (ValueError,FloatingPointError):pass
-        fa,fb=F(model,a,r,z),F(model,b,r,z);s=float((fb-fa)/(b-a));gap=y-(fa+s*(x-a));res=float(np.max(np.abs(residual(logit([a,b])))))
-        out.append(dict(x_a=a,x_b=b,slope_F=s,tangent_residual=res,support_min=float(np.min(gap)),censored=censored,refined=converged))
+                info=polish(model,r,a,b,z);a,b=info['a'],info['b']
+                independent=check_pair(model,r,info['a_decimal'],info['b_decimal'],z)
+                converged=independent['estimated_x_error']<1e-18 and independent['min_curvature']>0
+            except (ValueError,ZeroDivisionError,OverflowError) as ex:error=str(ex)
+        fa,fb=F(model,a,r,z),F(model,b,r,z);s=float((fb-fa)/(b-a))
+        # Refine stationary points of F minus the trial line, in addition to the hull grid.
+        if converged:
+            vals=derivatives(model,x,r,z,order=1)[1]-s
+            stationary=[]
+            for k in np.where(vals[:-1]*vals[1:]<0)[0]:
+                try:stationary.append(brentq(lambda v:float(derivatives(model,v,r,z,order=1)[1]-s),x[k],x[k+1],xtol=5e-15))
+                except ValueError:pass
+            support_points=np.r_[x,stationary,a,b]
+        support=float(np.min(F(model,support_points,r,z)-(fa+s*(support_points-a))))
+        converged=converged and support>=-1e-11
+        res=info.get('residual',float(max(abs(derivatives(model,a,r,z,order=1)[1]-s),abs(derivatives(model,b,r,z,order=1)[1]-s))))
+        out.append(dict(x_a=a,x_b=b,slope_F=s,tangent_residual=res,support_min=support,censored=censored,refined=bool(converged),
+                        endpoint_error_estimate=independent['estimated_x_error'] if info else float('nan'),
+                        endpoint_correction=info.get('correction',float('nan')),precision_digits=info.get('dps',0),
+                        x_a_decimal=info.get('a_decimal',str(a)),x_b_decimal=info.get('b_decimal',str(b)),solver_note=error))
     return out
+
+def phase_gaps(model,r,z=6,grid=None,refine=True):
+    # A sampled hull can choose the wrong topology just beside a triple event.
+    # Reinsert polished contact points and rebuild it until globally supported.
+    search=resolution_grid(model,r,z,grid)
+    result=[]
+    for pass_number in range(4):
+        result=_phase_gaps_once(model,r,z,search,refine)
+        for g in result:g['hull_refinement_passes']=pass_number
+        bad=any(not g['refined'] and not g['censored'] for g in result)
+        overlap=any(a['x_b']>b['x_a']+1e-12 for a,b in zip(result[:-1],result[1:]))
+        if not refine or not (bad or overlap):break
+        knots=[v for g in result for v in (g['x_a'],g['x_b'])]
+        if not knots:break
+        search=np.unique(np.r_[search,knots,1-np.asarray(knots)])
+    return result
 
 def spinodals(model,r,z=6,grid=None):
-    x=xgrid(n=601,tail=220) if grid is None else grid;y=derivatives(model,x,r,z,order=2)[2];out=[]
+    # Solve on the left half in logit coordinates, then enforce exact symmetry.
+    x=resolution_grid(model,r,z,xgrid(n=1201,tail=440) if grid is None else grid)
+    x=x[x<=.5];y=derivatives(model,x,r,z,order=2)[2];out=[]
     for i in np.where(y[:-1]*y[1:]<0)[0]:
-        out.append(float(brentq(lambda v:float(derivatives(model,v,r,z,order=2)[2]),x[i],x[i+1],xtol=1e-14)))
-    return out
+        u=brentq(lambda v:float(derivatives(model,expit(v),r,z,order=2)[2]),logit(x[i]),logit(x[i+1]),xtol=2e-13)
+        xx=float(expit(u));out.extend([xx,1-xx])
+    if abs(float(y[-1]))<1e-12:out.append(.5)
+    return sorted(set(out))
 
 def center_thresholds(model,z=6):
     rr=np.geomspace(.12,8,400);v=np.array([derivatives(model,.5,r,z,order=2)[2] for r in rr]);out=[]

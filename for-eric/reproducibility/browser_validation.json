@@ -2,7 +2,7 @@
   "status": "PASS",
   "checks": [
     {
-      "name": "all 69 vector equation lines present",
+      "name": "all 72 vector equation lines present",
       "passed": true
     },
     {
@@ -10,7 +10,7 @@
       "passed": true
     },
     {
-      "name": "30 equation groups each followed by definitions",
+      "name": "32 equation groups each followed by definitions",
       "passed": true
     },
     {

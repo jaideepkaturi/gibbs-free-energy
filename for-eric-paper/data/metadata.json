@@ -1,15 +1,19 @@
 {
   "equation_set": "WM-1",
-  "run_id": "wm1-z6-eps100R-20261207",
+  "run_id": "wm1-resolution-v4",
   "counts": {
-    "binodal.csv": 2840,
-    "slope_validation.csv": 30,
+    "binodal.csv": 13882,
+    "component_sampling_audit.csv": 50,
     "critical_and_triple_events.csv": 16,
-    "free_energy_components_and_equilibrium.csv": 75950,
-    "phase_census.csv": 1785,
-    "spinodal.csv": 3368,
-    "validation_benchmarks.csv": 15,
-    "epsilon_temperature_scaling.csv": 3888
+    "epsilon_temperature_scaling.csv": 19029,
+    "free_energy_components_and_equilibrium.csv": 112550,
+    "phase_census.csv": 6429,
+    "sampling_resolution_audit.csv": 6424,
+    "sampling_validation.csv": 105,
+    "slope_validation.csv": 30,
+    "spinodal.csv": 16660,
+    "v3_endpoint_comparison.csv": 2616,
+    "validation_benchmarks.csv": 15
   },
   "columns": {
     "binodal.csv": [
@@ -34,7 +38,114 @@
       "dT_dx_K",
       "dT_dlogit_K",
       "definition_id",
+      "run_id",
+      "branch_segment",
+      "endpoint_error_estimate",
+      "endpoint_correction",
+      "precision_digits",
+      "hull_refinement_passes",
+      "x_a_decimal",
+      "x_b_decimal",
+      "solver_note"
+    ],
+    "component_sampling_audit.csv": [
+      "model",
+      "T_K",
+      "composition_nodes",
+      "max_scaled_midpoint_error",
+      "tolerance",
+      "passed"
+    ],
+    "critical_and_triple_events.csv": [
+      "model",
+      "event",
+      "x",
+      "r",
+      "T_K",
+      "F_xxxx",
+      "support_min",
+      "definition_id",
+      "run_id",
+      "mirror_x",
+      "triple_middle_x"
+    ],
+    "epsilon_temperature_scaling.csv": [
+      "model",
+      "z",
+      "epsilon_J_mol",
+      "epsilon_over_R_K",
+      "r",
+      "T_K",
+      "x",
+      "x_partner",
+      "gap_id",
+      "branch_segment",
+      "definition_id",
       "run_id"
+    ],
+    "free_energy_components_and_equilibrium.csv": [
+      "model",
+      "model_version",
+      "definition_id",
+      "z",
+      "epsilon_J_mol",
+      "T_K",
+      "r",
+      "x",
+      "ln_x_over_one_minus_x",
+      "g_hom_J_mol",
+      "h_form_J_mol",
+      "s_form_J_mol_K",
+      "h_thermo_J_mol",
+      "s_thermo_J_mol_K",
+      "g_eq_J_mol",
+      "h_eq_J_mol",
+      "s_eq_J_mol_K",
+      "gap_id",
+      "phase_fraction_a",
+      "equilibrium_censored",
+      "equilibrium_unrefined",
+      "P_AA",
+      "P_AB",
+      "P_BA",
+      "P_BB",
+      "bulk_A_neighbor_residual",
+      "reciprocity_residual",
+      "run_id"
+    ],
+    "phase_census.csv": [
+      "model",
+      "r",
+      "T_K",
+      "gap_count",
+      "censored_gap_count",
+      "unrefined_gap_count",
+      "definition_id",
+      "run_id"
+    ],
+    "sampling_resolution_audit.csv": [
+      "model",
+      "r_left",
+      "r_right",
+      "delta_T_K",
+      "same_topology_and_status",
+      "max_endpoint_step",
+      "max_logit_step",
+      "status"
+    ],
+    "sampling_validation.csv": [
+      "check",
+      "model",
+      "r",
+      "T_K",
+      "gap",
+      "error",
+      "accepted_pair",
+      "normal_gap_count",
+      "dense_gap_count",
+      "x",
+      "value",
+      "reference"
     ],
     "slope_validation.csv": [
       "definition_id",
@@ -54,58 +165,6 @@
       "scaled_endpoint_derivative_error",
       "delta_r"
     ],
-    "critical_and_triple_events.csv": [
-      "model",
-      "event",
-      "x",
-      "r",
-      "T_K",
-      "F_xxxx",
-      "support_min",
-      "definition_id",
-      "run_id",
-      "mirror_x",
-      "triple_middle_x"
-    ],
-    "free_energy_components_and_equilibrium.csv": [
-      "model",
-      "model_version",
-      "z",
-      "epsilon_J_mol",
-      "T_K",
-      "r",
-      "x",
-      "ln_x_over_one_minus_x",
-      "g_hom_J_mol",
-      "h_form_J_mol",
-      "s_form_J_mol_K",
-      "h_thermo_J_mol",
-      "s_thermo_J_mol_K",
-      "g_eq_J_mol",
-      "h_eq_J_mol",
-      "s_eq_J_mol_K",
-      "gap_id",
-      "phase_fraction_a",
-      "equilibrium_censored",
-      "P_AA",
-      "P_AB",
-      "P_BA",
-      "P_BB",
-      "bulk_A_neighbor_residual",
-      "reciprocity_residual",
-      "definition_id",
-      "run_id"
-    ],
-    "phase_census.csv": [
-      "model",
-      "r",
-      "T_K",
-      "gap_count",
-      "censored_gap_count",
-      "unrefined_gap_count",
-      "definition_id",
-      "run_id"
-    ],
     "spinodal.csv": [
       "model",
       "model_version",
@@ -118,7 +177,19 @@
       "ln_x_over_one_minus_x",
       "F_xx",
       "definition_id",
-      "run_id"
+      "run_id",
+      "branch_segment"
+    ],
+    "v3_endpoint_comparison.csv": [
+      "model",
+      "T_K",
+      "side",
+      "old_x",
+      "new_x",
+      "absolute_change",
+      "old_refined",
+      "old_censored",
+      "new_refined"
     ],
     "validation_benchmarks.csv": [
       "model",
@@ -137,19 +208,6 @@
       "P_BA",
       "P_BB",
       "definition_id"
-    ],
-    "epsilon_temperature_scaling.csv": [
-      "model",
-      "epsilon_J_mol",
-      "epsilon_over_R_K",
-      "r",
-      "T_K",
-      "x",
-      "x_partner",
-      "gap_id",
-      "z",
-      "definition_id",
-      "run_id"
     ]
   },
   "missing_values": [
@@ -168,5 +226,8 @@
     200,
     250,
     330
-  ]
+  ],
+  "resolution": "50-digit position-converged tangents with 75-digit verification; adaptive event-separated temperature and component grids.",
+  "branch_plotting": "Group by model and branch_segment (also energy scale when applicable), sort by r, retain invalid rows as line breaks. Never connect across different segments or filtered gaps.",
+  "validation": "reproducibility/sampling_validation.json"
 }

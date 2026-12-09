@@ -1,20 +1,23 @@
 # Start here
 
-## Current research paper for Eric
+## Current research paper for Eric — v4, sampling audited
 
-- [Research paper (PDF, 25 pages)](for-eric/report/binary_mixture_report.pdf)
-- [Research paper (offline HTML)](for-eric/report/binary_mixture_report.html)
+- [Research paper (PDF, 28 pages)](for-eric/report/binary_mixture_report.pdf)
+- [Offline HTML paper](for-eric/report/binary_mixture_report.html)
 - [Editable LaTeX manuscript](for-eric/report/binary_mixture_report.tex)
-- [Interactive parameter explorer](for-eric/widgets/index.html)
-- [Separate numbered figures](for-eric/figures/)
-- [CSV data and dictionary](for-eric/data/DATA_DICTIONARY.md)
-- [Complete v3 package ZIP](deliverables/eric-science-v3.zip)
+- [Interactive explorer](for-eric/widgets/index.html)
+- [Separate figures](for-eric/figures/)
+- [CSV data dictionary](for-eric/data/DATA_DICTIONARY.md)
+- [Numerical corrections and remaining limits](for-eric/NUMERICAL_RESOLUTION.md)
+- [Complete v4 ZIP](deliverables/eric-science-v4.zip)
 - [Continuation status](PAPER_REVISION_STATUS.md)
-- [Draft clarification email (not sent)](eric-clarification-email.md)
+- [Clarification email draft (not sent)](eric-clarification-email.md)
 
-This edition uses Times New Roman and serif mathematics and develops each figure with its governing equations and scientific interpretation. It includes 14 figure families, eight CSV tables and 30 numbered equation groups. PDF layout and offline rendering have been checked. Numerical data and model definitions are unchanged. The prior science v1 edition is preserved in `for-eric-science-v1/`; the internal reference follows below.
+All 14 figures use refined v4 data, with figure-specific sampling notes. The report contains 32 numbered equation groups, 72 mathematical lines and 12 CSV tables. WM-1 physics is unchanged; numerical endpoint positions and sampling are corrected. The previous local paper is preserved in `for-eric-science-v3/`.
 
 ## Undergraduate learning edition
+
+This guide retains the earlier numerical edition. For corrected precision plots/data, use the current v4 Eric report above. Its conceptual derivations remain applicable.
 
 - [Start the illustrated learning resource](for-undergrads/index.html)
 - [Complete guide (PDF, 64 pages)](for-undergrads/guide/from_mixing_to_phase_diagrams.pdf)

@@ -1,6 +1,8 @@
 from pathlib import Path
 import csv,json
 from figure_presentation import decorate
+from plot_sampling import equilibrium
+import numpy as np
 from report_definitions import CAPTIONS
 import matplotlib
 matplotlib.use('Agg')
@@ -14,7 +16,7 @@ for i,T in enumerate([40,330]):
   rr=[r for r in rows if r['model']==m and float(r['T_K'])==T];x=[float(r['x']) for r in rr]
   for j,(a,b,label) in enumerate([('g_hom_J_mol','g_eq_J_mol',r'$g$ (J mol$^{-1}$)'),('h_thermo_J_mol','h_eq_J_mol',r'$h$ (J mol$^{-1}$)'),('s_thermo_J_mol_K','s_eq_J_mol_K',r'$s$ (J mol$^{-1}$ K$^{-1}$)')]):
    axs[i,j].plot(x,[float(r[a]) for r in rr],color=col,label=m,lw=1.2)
-   axs[i,j].plot(x,[float(r[b]) for r in rr],color=col,ls='--',lw=1)
+   equilibrium(axs[i,j],np.array(x),{'value':np.array([float(r[b]) for r in rr]),'censored':np.array([r['equilibrium_censored']=='True' for r in rr])},'value',1,col)
    axs[i,j].set_title(f'T = {T} K');axs[i,j].set_ylabel(label);axs[i,j].set_xlabel('x')
 axs[0,0].legend(ncols=2)
 fig.suptitle('Components below and above all upper critical temperatures',fontsize=13,fontweight='bold');decorate(fig,14)

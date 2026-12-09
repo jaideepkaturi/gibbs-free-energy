@@ -8,7 +8,7 @@ Five-model comparison of contact renormalization and entropy choice. Equation se
 - **report/binary_mixture_report.html** — standalone report; equations and figures are embedded and display offline.
 - **report/binary_mixture_report.tex** — editable full manuscript for XeLaTeX or LuaLaTeX, using Times New Roman and STIX Two Math installed on the compiling machine. This source has not been compiled in this environment; the checked PDF and HTML were generated from the same content.
 - **figures/** — each plot separately as vector PDF/SVG and 320-dpi PNG. `manifest.json` maps figures to CSV inputs.
-- **data/** — eight CSV tables, column dictionary, parameter metadata and numerical flags.
+- **data/** — twelve CSV tables, column dictionary, parameter metadata and numerical flags.
 - **widgets/index.html** — offline parameter explorer with phase, energy/component and contact/entropy views. Open directly in a browser.
 - **reproducibility/** — numerical definitions, validation benchmarks and figure/report builders.
 
@@ -30,7 +30,7 @@ The explorer uses a 65-temperature, 999-composition grid. The report and CSV bou
 
 ## Reproduce
 
-From `reproducibility/`, run `python3 reproduce.py --from-csv` to redraw the figures and report. Omit `--from-csv` to recalculate the production datasets first. Required versions are in `requirements.txt`. Run `python3 validate.py`, `python3 validate_slopes.py` and `node check_widget.cjs` for the scientific checks.
+From `reproducibility/`, run `python3 reproduce.py --from-csv` to redraw the figures and report. Omit `--from-csv` to recalculate the production datasets first. Required versions are in `requirements.txt`. Run `python3 validate.py`, `python3 validate_slopes.py`, `python3 validate_sampling.py` and `node check_widget.cjs` for the scientific checks.
 
 The report's equations are embedded vector graphics, with editable LaTeX in `report/equations.tex`. No network or mathematical typesetting service is needed to view the PDF, HTML report or explorer.
 
@@ -51,12 +51,18 @@ The report's equations are embedded vector graphics, with editable LaTeX in `rep
 13. Pairwise contact/entropy comparisons
 14. Components below and above all upper critical temperatures
 
-Figure filenames follow this reading order. The earlier v1 order has been revised, with no changes to any numerical CSV file. Appendix A retains numerical evaluation formulas and independent benchmarks.
+Figure filenames follow this reading order. The figure order follows the paper. Appendix A retains numerical evaluation formulas and independent benchmarks.
 
-This edition has 25 pages, 30 numbered equation groups and 69 rendered mathematical lines. All 14 figure families are supplied in three formats (42 files).
+This resolution-audited edition has 28 pages, 32 numbered equation groups and 72 rendered mathematical lines. All 14 figure families are supplied in three formats (42 files). See `reproducibility/release_validation.json` for the verified page count.
 
-## Self-contained paper revision (v3)
+## Sampling revision (v4)
 
-The paper now defines every symbol beside its equation group and includes a nomenclature table, a full model key, and independent captions for all 14 figures. Axes have explicit quantities and units; panels have letters; legends distinguish model, temperature, equilibrium state and event type. Figure 1 covers all three plotted temperatures. Figure 12 distinguishes ordinary critical points, local center thresholds and three-phase events, plotting all three triple compositions.
+The five WM-1 potentials are unchanged. This edition corrects near-critical endpoint positions, refines temperature/composition sampling, and rebuilds the hull after tangent refinement near branch mergers. Phase lines are connected only within event-separated branches; ordinary critical events are marked separately. Dotted component segments identify cutoff-limited equilibrium estimates. Every figure caption includes its numerical-resolution convention.
 
-The PDF, standalone HTML, editable LaTeX and Markdown manuscripts contain the same scientific content. Captions are also supplied beside the separate figures and together in `figures/FIGURE_CAPTIONS.md`. All eight CSVs, 69 mathematical lines, numerical engine and widget are unchanged from v2.
+The package contains 6,429 sampled model/temperature states, 13,882 binodal endpoint records, 16,660 spinodal records and 112,550 component rows. All uncensored phase endpoints pass refinement; 598 sampled censored intervals remain explicitly flagged. These are record counts, not physical branch counts.
+
+Use `branch_segment` and the status fields when plotting; do not simply connect all rows with the same `gap_id`. Preserve invalid rows as line breaks. Numeric x columns use double precision; the `x_a_decimal` and `x_b_decimal` strings preserve high-precision endpoints.
+
+The live widget still uses its coarser interactive grid. Visible notices and CSV/SVG/PNG exports identify that resolution and direct precision work to the report data.
+
+`NUMERICAL_RESOLUTION.md` explains corrections, remaining limits, independent benchmarks and reproducible checks. All report, data, figure and widget files operate offline. Only supplied/approved research material was used; no new model physics or unapproved references were introduced.

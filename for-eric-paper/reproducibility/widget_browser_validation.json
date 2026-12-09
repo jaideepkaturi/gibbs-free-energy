@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "visible live-grid caveat",
+      "passed": true
+    },
+    {
+      "name": "phase chart populated",
+      "passed": true
+    },
+    {
+      "name": "Download CSV succeeds",
+      "passed": true
+    },
+    {
+      "name": "Export SVG succeeds",
+      "passed": true
+    },
+    {
+      "name": "Export PNG succeeds",
+      "passed": true
+    },
+    {
+      "name": "parameter change reflected in energy chart",
+      "passed": true
+    },
+    {
+      "name": "contact chart populated",
+      "passed": true
+    },
+    {
+      "name": "mobile layout fits",
+      "passed": true
+    },
+    {
+      "name": "no runtime errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

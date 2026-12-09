@@ -230,6 +230,21 @@
     "latex": "\\ln x_{{\\rm bin},{\\rm U-C}}\\sim\\frac{1}{r}-\\frac{z(1+w)}{2rw}"
   },
   {
+    "group": "complex_step",
+    "file": "equations/complex_step_01.svg",
+    "latex": "F_{xr}(x,r)\\simeq\\frac{\\operatorname{Im}F_x(x,r+i\\delta)}{\\delta},\\qquad\\delta=10^{-25}"
+  },
+  {
+    "group": "resolution",
+    "file": "equations/resolution_01.svg",
+    "latex": "x_m=\\frac{x_i+x_{i+1}}{2},\\quad E_A=\\frac{|A(x_m)-[A(x_i)+A(x_{i+1})]/2|}{\\max(1,|A(x_m)|)}"
+  },
+  {
+    "group": "resolution",
+    "file": "equations/resolution_02.svg",
+    "latex": "\\max E_A\\leq2\\times10^{-5}"
+  },
+  {
     "group": "fd",
     "file": "equations/fd_01.svg",
     "latex": "F_{xr}\\simeq\\frac{-F_x(r+2d)+8F_x(r+d)-8F_x(r-d)+F_x(r-2d)}{12d}"

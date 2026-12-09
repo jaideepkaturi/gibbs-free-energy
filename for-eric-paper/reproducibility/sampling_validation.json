@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "uncensored unrefined endpoint rows",
+      "max_error": 0.0,
+      "tolerance": 0,
+      "count": 13882,
+      "passed": true
+    },
+    {
+      "name": "accepted 75-digit endpoint error estimates",
+      "max_error": 9.991246472443295e-25,
+      "tolerance": 1e-18,
+      "count": 12686,
+      "passed": true
+    },
+    {
+      "name": "accepted global support deficit",
+      "max_error": 8.881784197001252e-16,
+      "tolerance": 1e-11,
+      "count": 12686,
+      "passed": true
+    },
+    {
+      "name": "adjacent endpoint movement",
+      "max_error": 0.004033486774217665,
+      "tolerance": 0.008,
+      "count": 6424,
+      "passed": true
+    },
+    {
+      "name": "adjacent logit movement",
+      "max_error": 0.09061169732396746,
+      "tolerance": 0.18,
+      "count": 6424,
+      "passed": true
+    },
+    {
+      "name": "component midpoint interpolation scaled error",
+      "max_error": 1.8982705388248533e-05,
+      "tolerance": 2e-05,
+      "count": 50,
+      "passed": true
+    },
+    {
+      "name": "MF analytic binodal endpoint error estimate",
+      "max_error": 5.234430908435862e-17,
+      "tolerance": 2e-13,
+      "count": 929,
+      "passed": true
+    },
+    {
+      "name": "MF analytic spinodal endpoint error",
+      "max_error": 8.919523053488083e-14,
+      "tolerance": 2e-11,
+      "count": 1912,
+      "passed": true
+    },
+    {
+      "name": "event-neighborhood doubled-grid gap count",
+      "max_error": 0.0,
+      "tolerance": 0,
+      "count": 25,
+      "passed": true
+    },
+    {
+      "name": "event-neighborhood doubled-grid endpoint movement",
+      "max_error": 0.0,
+      "tolerance": 1e-09,
+      "count": 35,
+      "passed": true
+    },
+    {
+      "name": "independent near-event slope scaled error",
+      "max_error": 8.468753856220457e-09,
+      "tolerance": 2e-06,
+      "count": 70,
+      "passed": true
+    },
+    {
+      "name": "Figure 1 logit ratio midpoint absolute error",
+      "max_error": 2.028926221497862e-05,
+      "tolerance": 0.0002,
+      "count": 6,
+      "passed": true
+    },
+    {
+      "name": "selected branch midpoint composition interpolation error",
+      "max_error": 2.3206377527618116e-05,
+      "tolerance": 0.0001,
+      "count": 574,
+      "passed": true
+    },
+    {
+      "name": "selected branch midpoint logit interpolation error",
+      "max_error": 0.000223724531826619,
+      "tolerance": 0.005,
+      "count": 574,
+      "passed": true
+    },
+    {
+      "name": "selected branch midpoint slope interpolation scaled error",
+      "max_error": 0.0010739801401631333,
+      "tolerance": 0.01,
+      "count": 574,
+      "passed": true
+    }
+  ],
+  "scope": "Finite sampled domain and selected independent midpoint/grid-doubling probes; not a proof of all possible gaps or singular limits.",
+  "cases": 25
+}

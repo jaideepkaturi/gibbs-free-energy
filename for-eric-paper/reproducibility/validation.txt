@@ -27,9 +27,9 @@ PASS | U-S, r=0.4: hull gap-count refinement | error 0 | tolerance 0
 PASS | U-S, r=2.2: hull gap-count refinement | error 0 | tolerance 0
 PASS | U-C, r=1.7: hull gap-count refinement | error 0 | tolerance 0
 PASS | U-C, r=2: hull gap-count refinement | error 0 | tolerance 0
-PASS | Tangent endpoint stability under 2x grid refinement | error 8.5539442e-10 | tolerance 3e-07
-PASS | Resolved tangent residuals in refinement cases | error 1.1249274e-10 | tolerance 2e-07
-PASS | Global sampled supporting-tangent violation | error 0 | tolerance 1e-09
+PASS | Tangent endpoint stability under 2x grid refinement | error 0 | tolerance 3e-07
+PASS | Resolved tangent residuals in refinement cases | error 1.1790578e-23 | tolerance 2e-07
+PASS | Global sampled supporting-tangent violation | error 4.4408921e-16 | tolerance 1e-09
 PASS | R-S, r=0.4: expected multi-gap topology | error 0 | tolerance 0
 PASS | R-S, r=0.5: expected multi-gap topology | error 0 | tolerance 0
 PASS | R-S, r=1.63: expected multi-gap topology | error 0 | tolerance 0

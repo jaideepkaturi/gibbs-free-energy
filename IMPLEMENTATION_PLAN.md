@@ -43,3 +43,8 @@ The current Eric-facing edition is `for-eric/`, packaged as `deliverables/eric-s
 ## Completed self-contained report revision, 8 December 2026
 
 Current release: `for-eric/` and `deliverables/eric-science-v3.zip`. Full symbol definitions and units now accompany all equations and figures. All 25 PDF pages and offline browser rendering were checked. The model equations, numerical CSVs, engine and widget are unchanged; see `for-eric/reproducibility/release_validation.json`.
+
+
+## Completed sampling audit, 8 December 2026
+
+Current release v4 is saved in `for-eric/` and `for-eric-paper/`, with `deliverables/eric-science-v4.zip`. High-precision tangent refinement, adaptive sampling, topology rebuilding and figure-by-figure numerical notes are complete. All numerical and presentation checks pass; see `PAPER_REVISION_STATUS.md`. The older undergraduate guide retains the earlier numerical edition and is labeled accordingly in START_HERE. No unresolved numerical failures remain within the accepted finite-domain phase records. Censored tails and finite-search limitations remain explicit.

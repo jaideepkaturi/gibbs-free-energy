@@ -10,6 +10,7 @@ import matplotlib.pyplot as plt
 from scipy.special import expit,logit
 import engine as e
 from figure_presentation import decorate
+from plot_sampling import curves,equilibrium
 from report_definitions import CAPTIONS
 warnings.filterwarnings('ignore',category=RuntimeWarning)
 HERE=Path(__file__).resolve().parent
@@ -51,6 +52,8 @@ def triplets(model):
  return sorted(out,key=lambda q:q['r'])
 
 def main():
+ if '--from-csv' not in sys.argv:
+  raise SystemExit('Use reproduce.py to recompute adaptive v4 data, or build_assets.py --from-csv to redraw.')
  if '--from-csv' in sys.argv:
   summary=json.loads((REP/'results_summary.json').read_text())
   def readrows(name):
@@ -69,7 +72,7 @@ def main():
     cc=[c for c in components if c['model']==m and c['T_K']==T];x=np.array([c['x'] for c in cc])
     arr=lambda key:np.array([c[key] for c in cc])
     t={'F':arr('g_hom_J_mol')/e.EPSILON,'H_form':arr('h_form_J_mol')/e.EPSILON,'S_form':arr('s_form_J_mol_K')/e.R,'H_thermo':arr('h_thermo_J_mol')/e.EPSILON,'S_thermo':arr('s_thermo_J_mol_K')/e.R,'P':tuple(arr('P_'+key) for key in ('AA','AB','BA','BB'))}
-    eq={'F':arr('g_eq_J_mol')/e.EPSILON,'H_thermo':arr('h_eq_J_mol')/e.EPSILON,'S_thermo':arr('s_eq_J_mol_K')/e.R}
+    eq={'F':arr('g_eq_J_mol')/e.EPSILON,'H_thermo':arr('h_eq_J_mol')/e.EPSILON,'S_thermo':arr('s_eq_J_mol_K')/e.R,'censored':arr('equilibrium_censored').astype(bool)}
     snapshots[(m,T)]=(t,eq,arr('gap_id'),[])
  else:
   summary={'interpretation_status':'Five scalar potentials defined by WM-1.','version':e.VERSION,'constants':{'R_J_mol_K':e.R,'epsilon_J_mol':e.EPSILON,'epsilon_over_R_K':100,'z':6},'numerics':{'composition_min':1e-10,'composition_max':1-1e-10,'temperature_min_K':15,'temperature_max_K':360,'grid_note':'Union of linear interior and logarithmic tails, mirrored about 0.5. Global hull detection on sampled domain followed by bounded tangent refinement. Censored endpoints retained and flagged. Very narrow gaps smaller than grid spacing can be missed.'},'models':{}}
@@ -134,14 +137,16 @@ def main():
   csvsave('epsilon_temperature_scaling.csv',scaling)
  # Figure helpers, scatter avoids incorrectly connecting separate branches/events.
  def boundary(ax,transform=lambda x:x,yt=lambda p:p['T_K'],spin=True):
-  for m in e.MODELS:
-   p=[v for v in phase if v['model']==m and not v['censored'] and v['refined']];ax.scatter([transform(v['x']) for v in p],[yt(v) for v in p],s=3,c=COLORS[m],label=m,rasterized=False)
-   if spin:
-    p=[v for v in spins if v['model']==m];ax.scatter([transform(v['x']) for v in p],[yt(v) for v in p],s=2,c=COLORS[m],alpha=.24,marker='x')
   from matplotlib.lines import Line2D
+  for m in e.MODELS:
+   p=[v for v in phase if v['model']==m]
+   curves(ax,p,lambda v:transform(v['x']),yt,COLORS[m],m)
+   if spin:curves(ax,[v for v in spins if v['model']==m],lambda v:transform(v['x']),yt,COLORS[m],ls=':',lw=.8,alpha=.5)
+   for ev in events:
+    if ev['model']==m and ev['F_xxxx']!='' and ev['F_xxxx']>0:
+     ax.scatter([transform(ev['x'])],[yt(ev)],marker='*',s=32,facecolors='white',edgecolors=COLORS[m],zorder=5)
   hh,ll=ax.get_legend_handles_labels()
-  hh.extend([Line2D([0],[0],marker='o',color='none',markerfacecolor='#444',markersize=4),Line2D([0],[0],marker='x',color='#888',linestyle='none',markersize=4)])
-  ll.extend(['Coexistence','Spinodal'])
+  hh.extend([Line2D([],[],color='#444'),Line2D([],[],color='#888',ls=':'),Line2D([],[],marker='*',color='#444',markerfacecolor='white',ls='')]);ll.extend(['Binodal','Spinodal','Ordinary critical'])
   ax.legend(hh,ll,ncols=3);ax.set_ylabel('Temperature T (K)')
  fig,ax=plt.subplots(figsize=(7.4,5));boundary(ax);ax.set_xlabel('A mole fraction x');ax.set_xlim(0,1)
  savefig('03_phase_diagrams_linear','Global coexistence and local stability','Filled points: globally supported coexistence endpoints. Faint crosses: spinodals. Multiple gaps are retained. Censored and unrefined endpoints excluded; absence below the cutoff is not a claim of no coexistence.',['binodal.csv','spinodal.csv','phase_census.csv'])
@@ -151,20 +156,30 @@ def main():
  savefig('05_reduced_energy_temperature','Dimensionless temperature comparison','Common energy calibration ε/R=100 K makes T=100r K. Comparing at equal r holds the contact-energy scale fixed.',['binodal.csv','spinodal.csv'])
  fig,ax=plt.subplots(figsize=(7.4,5))
  for m in e.MODELS:
-  rc=summary['models'][m]['highest_ordinary_critical_r'];p=[v for v in phase if v['model']==m and not v['censored'] and v['refined']];ax.scatter([v['x'] for v in p],[(v['r']-rc)/rc for v in p],s=4,c=COLORS[m],label=f'{m}: $T_c$={100*rc:.2f} K')
+  rc=summary['models'][m]['highest_ordinary_critical_r'];p=[v for v in phase if v['model']==m];curves(ax,p,lambda v:v['x'],lambda v:(v['r']-rc)/rc,COLORS[m],f'{m}: $T_c$={100*rc:.2f} K')
+  for ev in events:
+   if ev['model']==m and ev['F_xxxx']!='' and ev['F_xxxx']>0:ax.scatter([ev['x']],[0],marker='*',s=32,facecolors='white',edgecolors=COLORS[m],zorder=5)
  ax.set_xlabel('A mole fraction x');ax.set_ylabel(r'$t=(T-T_c)/T_c$ (dimensionless)');ax.legend(fontsize=7)
  savefig('06_each_model_critical_scaling','Comparison relative to each highest ordinary critical temperature','Tc uses the highest globally supported ordinary critical candidate. R-S and U-C have two mirrored off-center critical compositions, and other transitions; scaling does not remove topology differences.',['binodal.csv','critical_and_triple_events.csv'])
  fig,axes=plt.subplots(1,2,figsize=(10,4.5))
+ from matplotlib.lines import Line2D
  for scale,style in ((.5,':'),(1.,'-'),(2.,'--')):
   for m in e.MODELS:
-   p=[v for v in phase if v['model']==m and not v['censored'] and v['refined'] and v['side']=='a'];axes[0].scatter([v['T_K']*scale for v in p],[v['x'] for v in p],s=2*scale,c=COLORS[m],marker={.5:'o',1.:'.',2.:'x'}[scale],label=f'{m}, ε×{scale:g}')
-   if scale==1:axes[1].scatter([v['r'] for v in p],[v['x'] for v in p],s=3,c=COLORS[m],label=m)
- axes[0].set_xlabel('Temperature T (K)');axes[0].set_ylabel('Left endpoint $a$ (dimensionless)');axes[0].legend(handles=[__import__('matplotlib').lines.Line2D([],[],color=COLORS[m],marker='o',ls='',label=m) for m in e.MODELS]+[__import__('matplotlib').lines.Line2D([],[],color='#444',marker=mk,ls='',label=label) for mk,label in [('o','energy × 0.5'),('.','energy × 1'),('x','energy × 2')]],fontsize=7.5,ncols=2);axes[1].set_xlabel(r'$r=RT/\epsilon$ (dimensionless)');axes[1].set_ylabel('Left endpoint $a$ (dimensionless)');axes[1].legend()
+   p=[v for v in phase if v['model']==m and v['side']=='a']
+   curves(axes[0],p,lambda v:v['T_K']*scale,lambda v:v['x'],COLORS[m],ls=style)
+   if scale==1:curves(axes[1],p,lambda v:v['r'],lambda v:v['x'],COLORS[m],m)
+   for ev in events:
+    if ev['model']==m and ev['F_xxxx']!='' and ev['F_xxxx']>0:
+     axes[0].scatter([ev['T_K']*scale],[ev['x']],marker='*',s=24,facecolors='white',edgecolors=COLORS[m],zorder=5)
+     if scale==1:axes[1].scatter([ev['r']],[ev['x']],marker='*',s=24,facecolors='white',edgecolors=COLORS[m],zorder=5)
+ axes[0].set_xlabel('Temperature T (K)');axes[0].set_ylabel('Left endpoint $a$ (dimensionless)')
+ fig.legend(handles=[Line2D([],[],color=COLORS[m],label=m) for m in e.MODELS]+[Line2D([],[],color='#444',ls=style,label=f'energy × {c:g}') for c,style in ((.5,':'),(1.,'-'),(2.,'--'))]+[Line2D([],[],marker='*',color='#444',markerfacecolor='white',ls='',label='Ordinary critical')],fontsize=7,ncols=5,loc='upper center',bbox_to_anchor=(.5,.91))
+ axes[1].set_xlabel(r'$r=RT/\epsilon$ (dimensionless)');axes[1].set_ylabel('Left endpoint $a$ (dimensionless)')
  savefig('07_epsilon_temperature_scaling','Changing the energy scale multiplies physical temperature','ε/R=50,100,200 K; all dimensionless parameters fixed. Marker sets show exact temperature-axis scaling. Right panel is their common dimensionless curve; this property follows from F(x,r) and is conditional on the chosen model form.',['epsilon_temperature_scaling.csv'])
  fig,axes=plt.subplots(2,3,figsize=(11,7))
  for ax,T in zip(axes.flat,[40,100,160,200,250,330]):
   for m in e.MODELS:
-   t,eq,labels,gaps=snapshots[(m,T)];ax.plot(x,e.EPSILON*t['F'],color=COLORS[m],lw=1,label=m);ax.plot(x,e.EPSILON*eq['F'],color=COLORS[m],lw=1,ls='--')
+   t,eq,labels,gaps=snapshots[(m,T)];ax.plot(x,e.EPSILON*t['F'],color=COLORS[m],lw=1,label=m);equilibrium(ax,x,eq,'F',e.EPSILON,COLORS[m])
   ax.set_title(f'T = {T} K');ax.set_xlabel('x');ax.set_ylabel(r'$g$ (J mol$^{-1}$)')
  axes[0,0].legend(ncols=2)
  savefig('02_free_energy_and_convex_envelopes','Homogeneous free energy and equilibrium convex envelopes','Solid: homogeneous g. Dashed: sampled globally convexified equilibrium g. Low-temperature censored gaps use the truncated numerical domain and are flagged in CSV. All functions share zero pure-component reference.',['free_energy_components_and_equilibrium.csv'])
@@ -173,7 +188,7 @@ def main():
   for m in e.MODELS:
    t,eq,_,_=snapshots[(m,T)]
    for col,(key,unit) in enumerate((('F',r'$g$ (J mol$^{-1}$)'),('H_thermo',r'$h$ (J mol$^{-1}$)'),('S_thermo',r'$s$ (J mol$^{-1}$ K$^{-1}$)'))):
-    scale=e.R if col==2 else e.EPSILON;axes[row,col].plot(x,scale*t[key],color=COLORS[m],label=m);axes[row,col].plot(x,scale*eq[key],color=COLORS[m],ls='--',lw=1);axes[row,col].set_title(f'T = {T} K');axes[row,col].set_ylabel(unit);axes[row,col].set_xlabel('x')
+    scale=e.R if col==2 else e.EPSILON;axes[row,col].plot(x,scale*t[key],color=COLORS[m],label=m);equilibrium(axes[row,col],x,eq,key,scale,COLORS[m]);axes[row,col].set_title(f'T = {T} K');axes[row,col].set_ylabel(unit);axes[row,col].set_xlabel('x')
  axes[0,0].legend(ncols=2)
  savefig('08_thermodynamic_components','Thermodynamic components and lever-rule phase averages','h=g−Tg_T and s=−g_T include total contact response. Solid: homogeneous; dashed: lever-rule equilibrium on each gap. These quantities obey g=h−Ts by construction and may differ from the formula components.',['free_energy_components_and_equilibrium.csv'])
  fig,axes=plt.subplots(2,3,figsize=(11,6.8))
@@ -193,17 +208,17 @@ def main():
  fig,axes=plt.subplots(1,2,figsize=(10,4.5))
  for m in e.MODELS:
   p=[v for v in phase if v['model']==m and v['refined'] and not v['censored'] and v['refined'] and v['x']<.5 and np.isfinite(v['dT_dx_K'])]
-  axes[0].scatter([v['x'] for v in p],[v['dT_dx_K'] for v in p],s=3,c=COLORS[m],label=m);axes[1].scatter([v['ln_x_over_one_minus_x'] for v in p],[v['dT_dlogit_K'] for v in p],s=3,c=COLORS[m],label=m)
+  curves(axes[0],p,lambda v:v['x'],lambda v:v['dT_dx_K'],COLORS[m],m);curves(axes[1],p,lambda v:v['ln_x_over_one_minus_x'],lambda v:v['dT_dlogit_K'],COLORS[m],m)
  axes[0].set_yscale('symlog',linthresh=100);axes[0].set_xlabel('x, coexistence endpoint x<0.5');axes[0].set_ylabel(r'$dT/dx$ (K)');axes[1].set_xlabel(r'$u=\ln[x/(1-x)]$ (dimensionless)');axes[1].set_ylabel(r'$dT/du$ (K)');axes[1].set_ylim(-150,150);axes[0].legend()
  savefig('10_binodal_slopes','Coexistence slopes across composition regimes','Slopes come from differentiating both common-tangent equations: s_r=ΔF_r/Δx, dx/dr=(s_r−F_xr)/F_xx. Values at exact critical/triple events are excluded; each smooth branch is treated separately. Right view is limited to ±150 K for readable central structure; full data are in CSV.',['binodal.csv'])
  fig,axes=plt.subplots(1,2,figsize=(10,4.5))
  for m in e.MODELS:
-  p=[v for v in phase if v['model']==m and not v['censored'] and v['refined'] and v['x']<.02];axes[0].scatter([v['x'] for v in p],[v['T_K'] for v in p],s=4,c=COLORS[m],label=m);axes[1].scatter([1/np.log(1/v['x']) for v in p],[v['r'] for v in p],s=4,c=COLORS[m],label=m)
+  p=[v for v in phase if v['model']==m and not v['censored'] and v['refined'] and v['x']<.02];curves(axes[0],p,lambda v:v['x'],lambda v:v['T_K'],COLORS[m],m);curves(axes[1],p,lambda v:1/np.log(1/v['x']),lambda v:v['r'],COLORS[m],m)
  axes[0].set_xscale('log');axes[0].set_xlabel('Dilute composition x');axes[0].set_ylabel('T (K)');axes[0].legend();u=np.linspace(0,.26,100);axes[1].plot(u,6*u,c='black',lw=1,ls='--',label='MF asymptote r≈6/ln(1/x)');axes[1].set_xlabel(r'$1/\ln(1/x)$ (dimensionless)');axes[1].set_ylabel(r'$r=RT/\epsilon$ (dimensionless)');axes[1].legend(fontsize=6)
  savefig('11_dilute_wings_and_asymptote','Dilute coexistence wings and the mean-field logarithmic limit','Only resolved endpoints x<0.02. Dashed MF asymptote follows the stated regular-solution model. No shared low-temperature asymptote is imposed on the other four free energies. Domain-censored intervals are documented in phase_census.csv.',['binodal.csv','phase_census.csv'])
  fig,axes=plt.subplots(1,2,figsize=(10,4.5))
  for m in ('R-S','U-S','U-C'):
-  p=[v for v in phase if v['model']==m and not v['censored'] and v['refined']];axes[0].scatter([v['x'] for v in p],[v['T_K'] for v in p],s=4,c=COLORS[m],label=m);axes[1].scatter([v['x'] for v in p],[v['T_K'] for v in p],s=4,c=COLORS[m],label=m)
+  p=[v for v in phase if v['model']==m];curves(axes[0],p,lambda v:v['x'],lambda v:v['T_K'],COLORS[m],m);curves(axes[1],p,lambda v:v['x'],lambda v:v['T_K'],COLORS[m],m)
  axes[0].set_ylim(12,75);axes[1].set_ylim(155,225)
  for ax in axes:ax.set_xlabel('x');ax.set_ylabel('T (K)');ax.legend()
  for ev in events:
@@ -221,7 +236,7 @@ def main():
  fig,axes=plt.subplots(2,2,figsize=(10,7))
  for ax,(ma,mb) in zip(axes.flat,(('R-S','R-C'),('U-S','U-C'),('R-S','U-S'),('R-C','U-C'))):
   for m in (ma,mb):
-   p=[v for v in phase if v['model']==m and not v['censored'] and v['refined']];ax.scatter([v['x'] for v in p],[v['T_K'] for v in p],s=4,c=COLORS[m],label=m)
+   p=[v for v in phase if v['model']==m];curves(ax,p,lambda v:v['x'],lambda v:v['T_K'],COLORS[m],m)
   ax.set_title(f'{ma} compared with {mb}');ax.set_xlabel('x');ax.set_ylabel('T (K)');ax.legend()
  savefig('13_pairwise_model_comparisons','Pairwise comparisons isolate the entropy and contact-renormalization effects','R-S versus R-C and U-S versus U-C vary the entropy expression at fixed contact closure. R versus U comparisons hold the entropy label fixed. These controls apply only to the explicit equations in this package.',['binodal.csv'])
  # Diagnostics for publication reporting.

@@ -4,7 +4,7 @@ Five explicitly defined binary-mixture potentials (WM-1), their phase diagrams, 
 
 ## Start here
 
-- [Research paper for Eric — PDF, 19 pages](for-eric/report/binary_mixture_report.pdf)
+- [Research paper for Eric — PDF, 28 pages](for-eric/report/binary_mixture_report.pdf)
 - [Research paper — offline HTML](for-eric/report/binary_mixture_report.html)
 - [Undergraduate learning resource — start page](for-undergrads/index.html)
 - [Illustrated undergraduate guide — PDF, 64 pages](for-undergrads/guide/from_mixing_to_phase_diagrams.pdf)
@@ -29,6 +29,8 @@ This GitHub copy omits all original source photographs, including copies inside 
 See the README in each edition for its rebuild and validation commands. The explicit definitions distinguish contact-energy and entropy terms from their full-temperature-derivative thermodynamic components; all coexistence gaps and off-center critical points are retained. Use only research material explicitly supplied or approved by Jaideep. No new literature, experimental fit or physical parameterization is introduced by this upload.
 
 
-## Current Eric report: v3 (8 December 2026)
+## Current Eric report: v4 (8 December 2026)
 
-The [25-page paper](for-eric/report/binary_mixture_report.pdf) now defines all symbols and units beside its equations, with a model key and complete panel-by-panel captions. Standalone figures have explicit labels, legends and event markers. [Complete v3 package](deliverables/eric-science-v3.zip). Model equations and numerical data are unchanged. The previous v2 release remains in `deliverables/eric-science-v2.zip`.
+The [28-page paper](for-eric/report/binary_mixture_report.pdf) now uses position-converged tangents and adaptive sampling throughout all 14 figure families. Every figure states its numerical-resolution limits. [Complete v4 package](deliverables/eric-science-v4.zip) · [Corrections and validation](for-eric/NUMERICAL_RESOLUTION.md). The five WM-1 potentials are unchanged. Previous release ZIPs remain in `deliverables/`.
+
+The undergraduate guide and older internal reports retain earlier numerical editions; use v4 for corrected precision comparisons. The live widget is intentionally coarser and identifies that resolution in its interface and exports.
